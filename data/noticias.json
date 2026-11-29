@@ -1,7 +1,119 @@
 {
-  "actualizado": "2026-11-29T00:19:07.313Z",
+  "actualizado": "2026-11-29T08:29:14.457Z",
   "total": 99,
   "noticias": [
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Muere Mike Love, cofundador y cantante de The Beach Boys, a los 85 años",
+      "link": "https://www.prensalibre.com/internacional/bbc-news-mundo-internacional/muere-mike-love-cofundador-y-cantante-de-the-beach-boys-a-los-85-anos/",
+      "fecha": "Sun, 29 Nov 2026 07:31:06 +0000",
+      "categoria": "BBC News Mundo",
+      "resumen": "Era conocido por los éxitos de la banda estadounidense, entre los que se incluyen \"California Girls\", \"Good Vibrations\" y \"I Get Around\"."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "El Día de Gracias",
+      "link": "https://www.prensalibre.com/opinion/caricatura/el-dia-de-gracias/",
+      "fecha": "Sun, 29 Nov 2026 06:06:00 +0000",
+      "categoria": "Caricatura",
+      "resumen": "Caricatura de Fo"
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Como única bandera",
+      "link": "https://www.prensalibre.com/opinion/editorial/como-unica-bandera/",
+      "fecha": "Sun, 29 Nov 2026 06:05:00 +0000",
+      "categoria": "Editorial",
+      "resumen": "El periodismo siempre tiene una misma bandera."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Bukele en Haití: ¿lección para la ONU?",
+      "link": "https://www.prensalibre.com/opinion/columnasdiarias/bukele-en-haiti-leccion-para-la-onu/",
+      "fecha": "Sun, 29 Nov 2026 06:04:00 +0000",
+      "categoria": "Columnas Diarias",
+      "resumen": "¿Se puede sostener Haití a mediano y largo plazo sin Estado, sin justicia, sin debido proceso y sin elecciones?"
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "La seguridad como moneda de cambio",
+      "link": "https://www.prensalibre.com/opinion/columnasdiarias/la-seguridad-como-moneda-de-cambio/",
+      "fecha": "Sun, 29 Nov 2026 06:03:00 +0000",
+      "categoria": "Columnas Diarias",
+      "resumen": "La responsabilidad fiscal no consiste únicamente en reducir el gasto."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "¿Por dónde queda Roma, muchá?",
+      "link": "https://www.prensalibre.com/opinion/columnasdiarias/por-donde-queda-roma-mucha/",
+      "fecha": "Sun, 29 Nov 2026 06:02:00 +0000",
+      "categoria": "Columnas Diarias",
+      "resumen": "En Guatemala, el debate ideológico —que puede ser fascinante— suena a miedo."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Nuestro Caribe",
+      "link": "https://www.prensalibre.com/opinion/columnasdiarias/nuestro-caribe/",
+      "fecha": "Sun, 29 Nov 2026 06:01:00 +0000",
+      "categoria": "Columnas Diarias",
+      "resumen": "La importancia ambiental, turística, económica y de seguridad de nuestra costa Caribe."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Horóscopo de hoy domingo 29 de noviembre de 2026",
+      "link": "https://www.prensalibre.com/vida/horoscopo-de-hoy-domingo-29-de-noviembre-de-2026/",
+      "fecha": "Sun, 29 Nov 2026 06:01:00 +0000",
+      "categoria": "Vida",
+      "resumen": "Conozca su horóscopo del día según su signo zodiacal: Aries, Tauro, Géminis, Cáncer, Leo, Virgo, Libra, Escorpio, Sagitario, Capricornio, Acuario, Piscis."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Capturan al coronel retirado Otto Guillermo Eduardo Noack Sierra, señalado de genocidio y desaparición forzada",
+      "link": "https://www.prensalibre.com/guatemala/justicia/pnc-captura-en-el-aeropuerto-la-aurora-a-senalado-de-genocidio-y-desaparicion-forzada-breaking/",
+      "fecha": "Sun, 29 Nov 2026 03:44:51 +0000",
+      "categoria": "Justicia",
+      "resumen": "Otto Guillermo Eduardo Noack Sierra fue capturado cuando ingresó al país, procedente de Nicaragua."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Jornada violenta: tres ataques armados dejan tres fallecidos en Guatemala",
+      "link": "https://www.prensalibre.com/guatemala/sucesos/jornada-violenta-tres-ataques-armados-dejan-tres-fallecidos-en-guatemala-breaking/",
+      "fecha": "Sun, 29 Nov 2026 02:35:59 +0000",
+      "categoria": "Sucesos",
+      "resumen": "Tres ataques armados ocurrieron este sábado en Sacatepéquez, Quetzaltenango y Jalapa."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Perú y Guatemala avanzan en la implementación de su tratado de libre comercio y discuten compromisos acordados",
+      "link": "https://www.prensalibre.com/economia/peru-y-guatemala-avanzan-en-la-implementacion-de-su-tratado-de-libre-comercio-y-discuten-compromisos-acordados/",
+      "fecha": "Sun, 29 Nov 2026 02:18:43 +0000",
+      "categoria": "Economía",
+      "resumen": "Los gobiernos de Perú y Guatemala celebraron la primera reunión de la Comisión de Libre Comercio del Tratado de Libre Comercio (TLC) entre ambos países, vigente desde julio de este año, informó este viernes el Ministerio de Comercio Exterior y Turismo de Perú."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Roberto Montoya: &#8220;Es un fracaso que Comunicaciones no esté en la liguilla&#8221;",
+      "link": "https://www.prensalibre.com/deportes/futbol-nacional/roberto-montoya-es-un-fracaso-que-comunicaciones-no-este-en-la-liguilla-breaking/",
+      "fecha": "Sun, 29 Nov 2026 01:37:00 +0000",
+      "categoria": "Fútbol Nacional",
+      "resumen": "El técnico de Comunicaciones, Roberto Montoya, dijo que el cambio de formato, de ocho a seis clasificados, les pasó factura. Comunicaciones terminó octavo con 29 puntos, a tres del último boleto a la fase final."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Estado de Sitio: ministro de Gobernación explica las acciones implementadas contra la criminalidad",
+      "link": "https://www.prensalibre.com/guatemala/justicia/estado-de-sitio-ministro-de-gobernacion-explica-las-acciones-implementadas-contra-la-criminalidad/",
+      "fecha": "Sun, 29 Nov 2026 01:30:00 +0000",
+      "categoria": "Guatemala",
+      "resumen": "El ministro de Gobernación, Marco Antonio Villeda, detalla las medidas de seguridad en Izabal y Zacapa, así como los retos operativos y presupuestarios de la institución."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Unas 150 bandas musicales de todo el país participan en desfile navideño en la zona 1",
+      "link": "https://www.prensalibre.com/vida/escenario/unas-150-bandas-musicales-de-todo-el-pais-participan-en-desfile-navideno-en-la-zona-1/",
+      "fecha": "Sun, 29 Nov 2026 00:46:45 +0000",
+      "categoria": "Escenario",
+      "resumen": "Al ritmo de villancicos y otras melodías festivas, músicos de los 22 departamentos de Guatemala recorren la Sexta Avenida en la 13 edición de este tradicional desfile."
+    },
     {
       "fuente": "Prensa Libre",
       "titulo": "Actividad sísmica y volcánica mantiene el monitoreo en el territorio nacional",
@@ -41,6 +153,14 @@
       "fecha": "Sat, 28 Nov 2026 23:00:00 +0000",
       "categoria": "Fútbol Nacional",
       "resumen": "Antigua cerró en el primer lugar con 41 puntos y Municipal en el segundo con 40, y ambos avanzan directo a semifinales. Mixco, Xelajú, Guastatoya y San Pedro jugarán la ronda previa."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Accidentes de tránsito: atención médica puede costar hasta Q253 mil por paciente en el IGSS",
+      "link": "https://www.prensalibre.com/guatemala/comunitario/accidentes-de-transito-atencion-medica-puede-costar-hasta-q253-mil-por-paciente-en-el-igss-breaking/",
+      "fecha": "Sat, 28 Nov 2026 22:12:22 +0000",
+      "categoria": "Comunitario",
+      "resumen": "El costo de atender a una víctima de un accidente de tránsito puede superar los Q250 mil."
     },
     {
       "fuente": "Prensa Libre",
@@ -673,126 +793,6 @@
       "fecha": "Fri, 27 Nov 2026 15:31:36 +0000",
       "categoria": "Internacional",
       "resumen": "En El Salvador, Jose Luis Rosales Ayala tiene órdenes de detención por otros delitos, entre ellos homicidio, extorsión, tráfico de drogas, privación ilegal de libertad y robo."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Liga Nacional: día, horarios, partidos y lo que está en juego en la última jornada del Apertura 2026",
-      "link": "https://www.prensalibre.com/deportes/futbol-nacional/liga-nacional-dia-horarios-partidos-y-lo-que-esta-en-juego-en-la-ultima-jornada-del-apertura-2026/",
-      "fecha": "Fri, 27 Nov 2026 15:26:43 +0000",
-      "categoria": "Fútbol Nacional",
-      "resumen": "La fase de clasificación del Torneo Apertura 2026 llega a su desenlace este sábado con una última jornada de alta tensión, en la que se definen los boletos directos a semifinales y el último clasificado a la liguilla."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "&#8220;Puerta cerrada&#8221;: Mourinho es contundente sobre el mercado de fichajes del Real Madrid",
-      "link": "https://www.prensalibre.com/deportes/futbol-internacional/puerta-cerrada-mourinho-es-contundente-sobre-el-mercado-de-fichajes-del-real-madrid/",
-      "fecha": "Fri, 27 Nov 2026 15:07:43 +0000",
-      "categoria": "Fútbol Internacional",
-      "resumen": "José Mourinho cerró de forma tajante la puerta a cualquier movimiento en el mercado de enero y pone el foco en mantener la competitividad del Real Madrid, tanto en LaLiga como en la Champions League."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Trabajos en la calle Martí: cuándo comenzarán, cuánto durarán y qué cambios habrá en la circulación vehicular",
-      "link": "https://www.prensalibre.com/guatemala/comunitario/trabajos-en-la-calle-marti-cuando-comenzaran-cuanto-duraran-y-que-cambios-habra-en-la-circulacion-vehicular-breaking/",
-      "fecha": "Fri, 27 Nov 2026 14:55:17 +0000",
-      "categoria": "Comunitario",
-      "resumen": "Un tramo de la calle Martí será intervenido y la comuna capitalina explica cuál es el plan de movilidad mientras duren los trabajos"
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "&#8220;No estaría aquí si no fuera por usted&#8221;: el conmovedor encuentro de una joven con el hombre que la salvó de un ataque con cuchillo en un tren",
-      "link": "https://www.prensalibre.com/guatemala/no-estaria-aqui-si-no-fuera-por-usted-el-conmovedor-encuentro-de-una-joven-con-el-hombre-que-la-salvo-de-un-ataque-con-cuchillo-en-un-tren/",
-      "fecha": "Fri, 27 Nov 2026 13:39:22 +0000",
-      "categoria": "Guatemala",
-      "resumen": "Crean y Astrid se conocieron en medio de una emergencia: un ataque con cuchillo en un tren."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Sheinbaum cuestiona a la DEA: ¿Qué hay detrás de los canales para denunciar narcos en México?",
-      "link": "https://www.prensalibre.com/internacional/sheinbaum-cuestiona-a-la-dea-que-hay-detras-de-los-canales-para-denunciar-narcos-en-mexico/",
-      "fecha": "Fri, 27 Nov 2026 13:35:33 +0000",
-      "categoria": "Internacional",
-      "resumen": "Sheinbaum habló sobre la apertura de canales de la DEA para recibir información acerca de miembros y socios del cartel de Sinaloa, así como de funcionarios presuntamente vinculados con la organización."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Lionel Messi se prepara para jugar en Argentina, estos son los detalles",
-      "link": "https://www.prensalibre.com/deportes/futbol-internacional/lionel-messi-se-prepara-jugar-en-argentina-estos-son-los-detalles-breaking/",
-      "fecha": "Fri, 27 Nov 2026 13:00:00 +0000",
-      "categoria": "Fútbol Internacional",
-      "resumen": "La Bombonera reunirá a grandes figuras del futbol mundial el próximo 20 de diciembre, en una jornada especial que marcará el regreso de Messi a Argentina."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Entre calor y frío: así estará el clima en Guatemala este 28 y 29 de noviembre",
-      "link": "https://www.prensalibre.com/guatemala/comunitario/entre-calor-y-frio-asi-estara-el-clima-en-guatemala-este-28-y-29-de-noviembre-breaking/",
-      "fecha": "Fri, 27 Nov 2026 12:53:43 +0000",
-      "categoria": "Comunitario",
-      "resumen": "Para el fin de semana, Guatemala tendrá tiempo cálido en algunas regiones y frío en otras, según el pronóstico del Insivumeh."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Tres sismos se registran en menos de cinco horas en Guatemala y frente a las costas de México",
-      "link": "https://www.prensalibre.com/guatemala/comunitario/temblor-de-hoy-27-de-noviembre-en-guatemala-breaking/",
-      "fecha": "Fri, 27 Nov 2026 12:17:43 +0000",
-      "categoria": "Comunitario",
-      "resumen": "Izabal, Escuintla y el océano Pacífico fueron los escenarios de tres sismos registrados entre la noche del jueves 26 de noviembre y la madrugada de este viernes."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "IA agéntica: por qué las empresas siguen sin obtener los resultados que esperan de esta tecnología",
-      "link": "https://www.prensalibre.com/economia/ia-agentica-por-que-las-empresas-siguen-sin-obtener-los-resultados-que-esperan-de-esta-tecnologia/",
-      "fecha": "Fri, 27 Nov 2026 12:00:00 +0000",
-      "categoria": "Economía",
-      "resumen": "La adaptación de agentes de IA requiere una transformación profunda y superar obstáculos como el temor e incluso el saboteo de los propios colaboradores, aseguran los expertos."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Festival de danza japonesa en el Centro Histórico",
-      "link": "https://www.prensalibre.com/vida/escenario/festival-de-danza-japonesa-en-el-centro-historico/",
-      "fecha": "Fri, 27 Nov 2026 10:00:00 +0000",
-      "categoria": "Escenario",
-      "resumen": "Será una jornada en la que los guatemaltecos podrán disfrutar de diversas presentaciones de danza y una exposición de trajes tradicionales, entre otras actividades."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "&#8220;Ahora tenemos que esperar el milagro&#8221;: Dairon Reyes analiza el panorama de Comunicaciones",
-      "link": "https://www.prensalibre.com/deportes/futbol-nacional/ahora-tenemos-que-esperar-el-milagro-dairon-reyes-analiza-el-panorama-de-comunicaciones/",
-      "fecha": "Fri, 27 Nov 2026 10:00:00 +0000",
-      "categoria": "Fútbol Nacional",
-      "resumen": "\"Tenemos que esperar el milagro\", admitió Dairon Reyes, mientras Comunicaciones llega a la última jornada obligado a ganar y a esperar combinaciones."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Autopista Escuintla-Puerto Quetzal: Convía confirma fase de recepción y explica qué falta para iniciar el cobro de peaje",
-      "link": "https://www.prensalibre.com/economia/autopista-escuintla-puerto-quetzal-convia-confirma-fase-de-recepcion-y-explica-que-falta-para-iniciar-el-cobro-de-peaje/",
-      "fecha": "Fri, 27 Nov 2026 10:00:00 +0000",
-      "categoria": "Economía",
-      "resumen": "Dos nuevas controversias surgieron en torno a la entrega de las obras de construcción y rehabilitación de la autopista Escuintla-Puerto Quetzal (AEPQ), prevista para el 11 de noviembre. Mientras tanto, las partes involucradas coordinan la recepción de la obra, prevista para los próximos días."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Cruces escolares, curvas peligrosas y paradas de buses: cómo es la nueva guía de seguridad vial",
-      "link": "https://www.prensalibre.com/guatemala/comunitario/cruces-escolares-curvas-peligrosas-y-paradas-de-buses-como-es-la-nueva-guia-de-seguridad-vial/",
-      "fecha": "Fri, 27 Nov 2026 10:00:00 +0000",
-      "categoria": "Comunitario",
-      "resumen": "Herramientas técnicas plantean medidas para reducir los riesgos en las carreteras. El Automóvil Club de Guatemala busca que su aplicación sea obligatoria y que se evalúen los avances cada seis meses."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "¿En qué debería invertir Guatemala los Q172 mil 420 millones del presupuesto 2027? Estas son las prioridades, según sectores y analistas",
-      "link": "https://www.prensalibre.com/economia/en-que-deberia-invertir-guatemala-los-q172-mil-420-millones-del-presupuesto-2027-estas-son-las-prioridades-segun-sectores-y-analistas/",
-      "fecha": "Fri, 27 Nov 2026 06:10:00 +0000",
-      "categoria": "Economía",
-      "resumen": "El presupuesto del 2027, aprobado por el Congreso de la República por Q172 mil 420 millones, representa una oportunidad para priorizar la inversión en infraestructura, según los sectores consultados."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Viernes negro",
-      "link": "https://www.prensalibre.com/opinion/caricatura/viernes-negro-2/",
-      "fecha": "Fri, 27 Nov 2026 06:06:00 +0000",
-      "categoria": "Caricatura",
-      "resumen": "Caricatura de Fo"
     }
   ]
 }
