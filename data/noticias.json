@@ -1,7 +1,119 @@
 {
-  "actualizado": "2026-11-29T17:33:12.349Z",
+  "actualizado": "2026-11-29T23:52:09.052Z",
   "total": 99,
   "noticias": [
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "&#8220;Suelten las armas y huyan&#8221;: Bukele califica de cobardes a las pandillas de Haití y pide liberación de aerotécnicos",
+      "link": "https://www.prensalibre.com/internacional/suelten-las-armas-y-huyan-bukele-califica-de-cobardes-a-las-pandillas-de-haiti-y-pide-liberacion-de-aerotecnicos/",
+      "fecha": "Sun, 29 Nov 2026 23:20:43 +0000",
+      "categoria": "Internacional",
+      "resumen": "Nayib Bukele trata de cobardes a los pandilleros de Haití y les propone que dejen las armas y huyan."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Mictlán vence 1-0 a Nueva Santa Rosa con gol de José Lemus en la final de ida de la Primera División",
+      "link": "https://www.prensalibre.com/deportes/futbol-nacional/mictlan-vence-1-0-a-nueva-santa-rosa-con-gol-de-jose-lemus-en-la-final-de-ida-de-la-primera-division-breaking/",
+      "fecha": "Sun, 29 Nov 2026 23:04:00 +0000",
+      "categoria": "Fútbol Nacional",
+      "resumen": "En el último minuto del tiempo añadido, José Miguel Lemus marcó el 1-0 con el que los conejos de Atlético Mictlán vencieron a Nueva Santa Rosa en la final de ida del Apertura 2026."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "El conservador PP, liderado por Alberto Núñez Feijóo, gana las elecciones en España",
+      "link": "https://www.prensalibre.com/internacional/el-conservador-pp-liderado-por-alberto-nunez-feijoo-gana-las-elecciones-en-espana-breaking/",
+      "fecha": "Sun, 29 Nov 2026 22:24:21 +0000",
+      "categoria": "Internacional",
+      "resumen": "La victoria de Alberto Núñez Feijóo pone fin a ocho años de mandato del presidente socialista Pedro Sánchez."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "LaLiga: así marcha la tabla de posiciones tras la victoria del Barcelona y la derrota del Real Madrid",
+      "link": "https://www.prensalibre.com/deportes/la-liga/laliga-asi-marcha-la-tabla-de-posiciones-tras-la-victoria-del-barcelona-y-la-derrota-del-real-madrid-breaking/",
+      "fecha": "Sun, 29 Nov 2026 21:20:00 +0000",
+      "categoria": "La Liga",
+      "resumen": "El Barcelona lidera con 39 puntos después de golear 1-5 al Deportivo La Coruña, mientras el Real Madrid cayó 1-2 ante el Alavés y quedó tercero con 33 unidades."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Con drones y operativo interinstitucional evitan ascensos no autorizados al volcán Santiaguito",
+      "link": "https://www.prensalibre.com/guatemala/comunitario/con-drones-y-operativo-interinstitucional-evitan-ascensos-no-autorizados-al-volcan-santiaguito/",
+      "fecha": "Sun, 29 Nov 2026 20:46:03 +0000",
+      "categoria": "Comunitario",
+      "resumen": "Ante el aumento de visitantes a los volcanes de Guatemala, las autoridades intensificaron los operativos de seguridad en el Volcán Santiaguito, para prevenir ascensos no autorizados. Mientras que se pronostican bajas temperaturas en Acatenango y otras áreas del país."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Ministro de Gobernación informa de la remoción de 144 integrantes de la PNC tras proceso de evaluación y reestructuración de la entidad",
+      "link": "https://www.prensalibre.com/guatemala/sucesos/ministro-de-gobernacion-informa-de-la-remocion-de-144-integrantes-de-la-pnc-tras-proceso-de-evaluacion-y-reestructuracion-de-la-entidad/",
+      "fecha": "Sun, 29 Nov 2026 20:44:27 +0000",
+      "categoria": "Sucesos",
+      "resumen": "Entre los 144 integrantes de la PNC removidos figuran comisarios, oficiales, inspectores y agentes, indicó el ministro de Gobernación, Marco Antonio Villeda."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Raphinha marca un triplete y reconoce que disfruta jugar como delantero",
+      "link": "https://www.prensalibre.com/deportes/futbol-internacional/raphinha-marca-un-triplete-y-reconoce-que-disfruta-jugar-como-delantero/",
+      "fecha": "Sun, 29 Nov 2026 20:30:00 +0000",
+      "categoria": "Fútbol Internacional",
+      "resumen": "El delantero brasileño del FC Barcelona firmó tres goles en la goleada 1-5 sobre el Deportivo en Riazor y llegó a 18 anotaciones en la Liga, a las que suma cuatro en la Liga de Campeones."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Cabal proclama a su binomio presidencial para las elecciones del 2027",
+      "link": "https://www.prensalibre.com/guatemala/politica/cabal-proclama-a-su-binomio-presidencial-para-las-elecciones-del-2027/",
+      "fecha": "Sun, 29 Nov 2026 19:24:32 +0000",
+      "categoria": "Guatemala",
+      "resumen": "María de los Ángeles Soberanis y Mynor René Cordón fueron elegidos como candidatos a la presidencia y vicepresidencia por la agrupación política durante su asamblea nacional realizada este domingo 29 de noviembre."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Superluna de diciembre: el espectáculo astronómico que iluminará la Nochebuena del 2026",
+      "link": "https://www.prensalibre.com/vida/ciencia/superluna-de-diciembre-el-espectaculo-astronomico-que-iluminara-la-nochebuena-del-2026/",
+      "fecha": "Sun, 29 Nov 2026 18:41:08 +0000",
+      "categoria": "Ciencia",
+      "resumen": "Durante tres noches consecutivas, los guatemaltecos podrán apreciar la última luna llena del año, que lucirá más grande y brillante."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Protesta con autobús atravesado complica el tránsito en la Aguilar Batres",
+      "link": "https://www.prensalibre.com/guatemala/comunitario/protesta-con-autobus-atravesado-complica-el-transito-en-la-aguilar-batres/",
+      "fecha": "Sun, 29 Nov 2026 18:36:28 +0000",
+      "categoria": "Comunitario",
+      "resumen": "La protesta bloquea un tramo de la calzada Aguilar Batres, mientras autoridades descartan que el incidente eléctrico en una unidad del Transmetro esté relacionado con la manifestación."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Cierran las urnas en la mayor parte de España y empieza el conteo en unas elecciones en las que se está registrando una participación récord",
+      "link": "https://www.prensalibre.com/internacional/bbc-news-mundo-internacional/cierran-las-urnas-en-la-mayor-parte-de-espana-y-empieza-el-conteo-en-unas-elecciones-en-las-que-se-esta-registrando-una-participacion-record/",
+      "fecha": "Sun, 29 Nov 2026 18:35:45 +0000",
+      "categoria": "BBC News Mundo",
+      "resumen": "España celebra elecciones generales, en unos comicios anticipados convocados por el presidente Pedro Sánchez. Los principales candidatos son el propio Sánchez (PSOE), Alberto Núñez Feijóo (PP), Santiago Abascal (Vox) y Ada Colau (Frente Amplio)."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Capturan presunto pandillero deportado de EE. UU. y vinculado a localización de 8 cadáveres en Palencia",
+      "link": "https://www.prensalibre.com/guatemala/justicia/capturan-presunto-pandillero-deportado-de-ee-uu-y-vinculado-a-localizacion-de-8-cadaveres-en-palencia/",
+      "fecha": "Sun, 29 Nov 2026 17:51:54 +0000",
+      "categoria": "Guatemala",
+      "resumen": "El hombre fue detenido tras llegar en un vuelo de deportados de Estados Unidos. Su hermana, quien lo esperaba afuera del centro de recepción, también fue capturada."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Casi 100 réplicas sacuden el sur de California, tras el sismo de magnitud 5 del sábado",
+      "link": "https://www.prensalibre.com/internacional/estados-unidos/casi-100-replicas-sacuden-el-sur-de-california-tras-el-sismo-de-magnitud-5-del-sabado/",
+      "fecha": "Sun, 29 Nov 2026 17:16:42 +0000",
+      "categoria": "Estados Unidos",
+      "resumen": "Las autoridades reportan posibles daños en edificios y piden a la población mantenerse alerta ante nuevas réplicas."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "El Barcelona golea 1-5 al Deportivo con triplete de Raphinha y se aleja de sus perseguidores",
+      "link": "https://www.prensalibre.com/deportes/futbol-internacional/el-barcelona-golea-1-5-al-deportivo-con-triplete-de-raphinha-y-se-aleja-de-sus-perseguidores-breaking/",
+      "fecha": "Sun, 29 Nov 2026 17:09:00 +0000",
+      "categoria": "Fútbol Internacional",
+      "resumen": "El equipo de Hansi Flick resolvió el partido en el segundo tiempo, tras el empate de Aubameyang y el gol de Olmo antes del descanso, y se mantiene como líder de LaLiga con 39 puntos."
+    },
     {
       "fuente": "Prensa Libre",
       "titulo": "Familia identifica a motorista que murió atropellada en zona 6; conductor habría huido",
@@ -12,11 +124,27 @@
     },
     {
       "fuente": "Prensa Libre",
+      "titulo": "Apertura 2026: Héctor Morales conquista el goleo y Vander Cruz se corona como el portero menos vencido",
+      "link": "https://www.prensalibre.com/deportes/futbol-nacional/apertura-2026-hector-morales-conquista-el-goleo-y-vander-cruz-se-corona-como-el-portero-menos-vencido-breaking/",
+      "fecha": "Sun, 29 Nov 2026 16:50:00 +0000",
+      "categoria": "Fútbol Nacional",
+      "resumen": "El delantero de Aurora FC, Héctor Morales, marcó 11 goles en 22 jornadas y el arquero de San Pedro, Vander Cruz, recibió 20, ocho menos que sus perseguidores más cercanos."
+    },
+    {
+      "fuente": "Prensa Libre",
       "titulo": "Impuesto de circulación 2026: más de un millón de vehículos aún están pendientes de pago",
       "link": "https://www.prensalibre.com/economia/impuesto-de-circulacion-2026-mas-de-un-millon-de-vehiculos-aun-estan-pendientes-de-pago/",
       "fecha": "Sun, 29 Nov 2026 16:32:00 +0000",
       "categoria": "Economía",
       "resumen": "La SAT hizo un llamado a los contribuyentes para  pagar el impuesto de circulación antes del 30 de diciembre, ya que aún falta el 15% del parque vehicular. Después de esa fecha se debe pagar multa."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Manuel Neuer sobre su futuro: &#8220;No creo que mi carrera vaya a seguir después del próximo verano&#8221;",
+      "link": "https://www.prensalibre.com/deportes/futbol-internacional/manuel-neuer-sobre-su-futuro-no-creo-que-mi-carrera-vaya-a-seguir-despues-del-proximo-verano-breaking/",
+      "fecha": "Sun, 29 Nov 2026 16:30:00 +0000",
+      "categoria": "Fútbol Internacional",
+      "resumen": "El portero del Bayern Múnich, de 40 años, dijo que lo más probable es que su carrera como futbolista profesional termine al final de la presente temporada."
     },
     {
       "fuente": "Prensa Libre",
@@ -665,134 +793,6 @@
       "fecha": "Fri, 27 Nov 2026 23:54:27 +0000",
       "categoria": "Guatemala",
       "resumen": "Casi cinco años después de la extradición de Marta Julia Lorenzana a Estados Unidos, otro sus hijos fue capturado durante el Estado de Sitio en Zacapa."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Qué ver en Netflix en diciembre del 2026: las series y películas que llegan este mes",
-      "link": "https://www.prensalibre.com/vida/escenario/que-ver-en-netflix-en-diciembre-del-2026-las-series-y-peliculas-que-llegan-este-mes/",
-      "fecha": "Fri, 27 Nov 2026 23:52:35 +0000",
-      "categoria": "Escenario",
-      "resumen": "Netflix despide el 2026 con nuevas series, películas y documentales, entre los que destaca la temporada final de \"Emily en París\"."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Guatemala y México acuerdan fortalecer la seguridad fronteriza y coordinar el retorno de migrantes",
-      "link": "https://www.prensalibre.com/guatemala/migrantes/guatemala-y-mexico-acuerdan-fortalecer-la-seguridad-fronteriza-y-coordinar-el-retorno-de-migrantes-breaking/",
-      "fecha": "Fri, 27 Nov 2026 23:24:24 +0000",
-      "categoria": "Migrantes",
-      "resumen": "México y Guatemala acordaron fortalecer la seguridad fronteriza, facilitar el retorno de migrantes y coordinar la búsqueda de personas desaparecidas."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Estrenos de Disney Plus en diciembre del 2026: series, películas y especiales",
-      "link": "https://www.prensalibre.com/vida/escenario/estrenos-de-disney-plus-en-diciembre-del-2026-series-peliculas-y-especiales/",
-      "fecha": "Fri, 27 Nov 2026 22:30:25 +0000",
-      "categoria": "Escenario",
-      "resumen": "Disney Plus amplía su catálogo en diciembre del 2026 con nuevas series, películas, producciones animadas y especiales navideños para toda la familia."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Conciertos, convivios y ofertas en más de 75 centros comerciales podrían complicar el tránsito este fin de semana",
-      "link": "https://www.prensalibre.com/guatemala/comunitario/conciertos-convivios-y-ofertas-en-mas-de-75-centros-comerciales-podrian-complicar-el-transito-este-fin-de-semana-breaking/",
-      "fecha": "Fri, 27 Nov 2026 22:07:47 +0000",
-      "categoria": "Comunitario",
-      "resumen": "La PMT alerta por posibles complicaciones en el tránsito de la capital este fin de semana debido a conciertos, actividades navideñas y ofertas en más de 75 centros comerciales."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Mourinho recupera a un futbolista del Real Madrid tras casi siete meses de ausencia",
-      "link": "https://www.prensalibre.com/deportes/futbol-internacional/mourinho-recupera-a-un-futbolista-del-real-madrid-tras-casi-siete-meses-de-ausencia/",
-      "fecha": "Fri, 27 Nov 2026 21:14:07 +0000",
-      "categoria": "Fútbol Internacional",
-      "resumen": "El regreso del francés Ferland Mendy es la principal novedad en la convocatoria del Real Madrid para el partido ante el Alavés, por la jornada 14 de LaLiga."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Cuántos años suman las condenas de Roxana Baldetti y por qué sigue suspendida su extradición a Estados Unidos",
-      "link": "https://www.prensalibre.com/guatemala/justicia/cuantos-anos-suman-las-condenas-de-roxana-baldetti-y-por-que-sigue-suspendida-su-extradicion-a-estados-unidos/",
-      "fecha": "Fri, 27 Nov 2026 21:05:55 +0000",
-      "categoria": "Guatemala",
-      "resumen": "Roxana Baldetti volvió a su residencia con brazalete electrónico por razones de salud, mientras siguen proceso en su contra y su entrega a Estados Unidos está aplazada."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Calendario lunar diciembre 2026: Fase de la Luna, Superluna de Nochebuena y la lluvia de estrellas",
-      "link": "https://www.prensalibre.com/vida/ciencia/calendario-lunar-diciembre-2026-fase-de-la-luna-superluna-de-nochebuena-y-la-lluvia-de-estrellas/",
-      "fecha": "Fri, 27 Nov 2026 20:31:46 +0000",
-      "categoria": "Ciencia",
-      "resumen": "El mes de diciembre presentará una particularidad en el calendario lunar del 2026: registrará cinco fases lunares en lugar de las cuatro habituales."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Impuesto de circulación 2027: buscador para consultar cuánto pagará y qué vehículos estarán exentos",
-      "link": "https://www.prensalibre.com/economia/impuesto-de-circulacion-2027-como-calcular-el-pago-y-que-vehiculos-estaran-exentos/",
-      "fecha": "Fri, 27 Nov 2026 20:13:57 +0000",
-      "categoria": "Economía",
-      "resumen": "Desde el 1 de enero, los vehículos particulares convencionales pagarán la mitad del impuesto indicado en la tabla. Los híbridos tendrán exenciones, entre el 100% y 80%, según el modelo."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Caso COG: Juez suma tres delitos a exdirectivos en rebeldía y buscan establecer si dos salieron del país",
-      "link": "https://www.prensalibre.com/guatemala/justicia/caso-cog-juez-suma-tres-delitos-a-exdirectivos-en-rebeldia-y-buscan-establecer-si-dos-salieron-del-pais-breaking/",
-      "fecha": "Fri, 27 Nov 2026 20:08:34 +0000",
-      "categoria": "Justicia",
-      "resumen": "El juez Mario Hichos sumó tres delitos a exdirectivos del COG declarados en rebeldía. Las autoridades solicitarán un reporte migratorio ante la sospecha de que dos de los señalados hayan abandonado el país."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Sasha Sokol critica la serie de Timbiriche por distorsionar su historia de abuso y convertirla en entretenimiento",
-      "link": "https://www.prensalibre.com/vida/escenario/sasha-sokol-critica-la-serie-de-timbiriche-por-distorsionar-su-historia-de-abuso-y-convertirla-en-entretenimiento/",
-      "fecha": "Fri, 27 Nov 2026 20:07:58 +0000",
-      "categoria": "Escenario",
-      "resumen": "Sigue la polémica por la serie de Timbiriche. La cantante Sasha Sokol criticó la producción y lamentó que, a su juicio, la retraten de forma equivocada."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Shakira en Guatemala 2027: agotan las entradas de preventa y habilitan la venta general para el concierto del 23 de enero",
-      "link": "https://www.prensalibre.com/vida/escenario/shakira-en-guatemala-2027-agotan-las-entradas-de-preventa-y-habilitan-la-venta-general-para-el-concierto-del-23-de-enero/",
-      "fecha": "Fri, 27 Nov 2026 20:00:00 +0000",
-      "categoria": "Escenario",
-      "resumen": "La cantante colombiana Shakira regresará a Guatemala y sus admiradores en el país podrán disfrutar de la exitosa gira mundial \"Las mujeres ya no lloran World Tour\"."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Recargas desde cualquier parte del mundo de manera fácil y rápida",
-      "link": "https://www.prensalibre.com/economia/vida-empresarial/recargas-desde-cualquier-parte-del-mundo-de-manera-facil-y-rapida/",
-      "fecha": "Fri, 27 Nov 2026 19:48:52 +0000",
-      "categoria": "Vida Empresarial",
-      "resumen": "Para estas fechas tan especiales de fin de año, Claro trae el Superpack Internacional, todo Incluido desde 7GB por USD$7, los superpacks incluyen redes sociales (Instagram, Tiktok, WhatsApp, X)."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Céline Dion celebra su regreso a los escenarios con un emotivo mensaje de Acción de Gracias",
-      "link": "https://www.prensalibre.com/vida/escenario/celine-dion-celebra-su-regreso-a-los-escenarios-con-un-emotivo-mensaje-de-accion-de-gracias/",
-      "fecha": "Fri, 27 Nov 2026 19:30:39 +0000",
-      "categoria": "Escenario",
-      "resumen": "El 2026 marcó el regreso de Céline Dion a los escenarios, tras años de padecer una enfermedad que incluso le impedía moverse. Esto dijo en el Día de Acción de Gracias."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "&#8220;Ni EE.UU. llegó tan lejos&#8221;: por qué Costa Rica le impidió la entrada al país a Francesca Albanese, relatora especial de la ONU sobre los territorios palestinos",
-      "link": "https://www.prensalibre.com/internacional/bbc-news-mundo-internacional/ni-ee-uu-llego-tan-lejos-por-que-costa-rica-le-impidio-la-entrada-al-pais-a-francesca-albanese-relatora-especial-de-la-onu-sobre-los-territorios-palestinos/",
-      "fecha": "Fri, 27 Nov 2026 18:39:57 +0000",
-      "categoria": "BBC News Mundo",
-      "resumen": "Albanese había sido invitada al país para recibir este viernes un doctorado honoris causa por la Universidad de Costa Rica, desde donde dijeron que \"lamentan profundamente esta situación\"."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Caso Los Calavera: juez ordena investigar a fiscalía por ausentarse de audiencia",
-      "link": "https://www.prensalibre.com/guatemala/justicia/caso-los-calavera-juez-ordena-investigar-a-fiscalia-por-ausentarse-de-audiencia-breaking/",
-      "fecha": "Fri, 27 Nov 2026 18:23:45 +0000",
-      "categoria": "Justicia",
-      "resumen": "Juez ordena investigar a los fiscales a cargo del caso Los Calavera por ausentarse de una audiencia. La estructura está señalada por el crimen de dos directivos de un hospital."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Casa Camporal: el desarrollo residencial que comienza a tomar forma en Escuintla",
-      "link": "https://www.prensalibre.com/economia/vida-empresarial/casa-camporal-el-desarrollo-residencial-que-comienza-a-tomar-forma-en-escuintla/",
-      "fecha": "Fri, 27 Nov 2026 18:14:04 +0000",
-      "categoria": "Vida Empresarial",
-      "resumen": "Inmobiliaria Amaranto inició la urbanización de Casa Camporal, un exclusivo proyecto residencial que apuesta por integrar naturaleza, seguridad y amenidades para ofrecer una experiencia de vida diferenciada. El desarrollo contempla 470 viviendas y prevé entregar las primeras en 2027."
     }
   ]
 }
