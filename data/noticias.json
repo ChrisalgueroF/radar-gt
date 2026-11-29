@@ -1,7 +1,63 @@
 {
-  "actualizado": "2026-11-29T08:29:14.457Z",
+  "actualizado": "2026-11-29T17:33:12.349Z",
   "total": 99,
   "noticias": [
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Familia identifica a motorista que murió atropellada en zona 6; conductor habría huido",
+      "link": "https://www.prensalibre.com/guatemala/comunitario/identifican-a-motorista-que-murio-en-accidente-de-transito-en-la-zona-6/",
+      "fecha": "Sun, 29 Nov 2026 16:54:16 +0000",
+      "categoria": "Comunitario",
+      "resumen": "La motorista, de 30 años, fue identificada por sus familiares. Pese a los intentos de reanimación por los bomberos, falleció en el lugar. El otro conductor se habría dado a la fuga, según testigos."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Impuesto de circulación 2026: más de un millón de vehículos aún están pendientes de pago",
+      "link": "https://www.prensalibre.com/economia/impuesto-de-circulacion-2026-mas-de-un-millon-de-vehiculos-aun-estan-pendientes-de-pago/",
+      "fecha": "Sun, 29 Nov 2026 16:32:00 +0000",
+      "categoria": "Economía",
+      "resumen": "La SAT hizo un llamado a los contribuyentes para  pagar el impuesto de circulación antes del 30 de diciembre, ya que aún falta el 15% del parque vehicular. Después de esa fecha se debe pagar multa."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "EN VIVO &#124; Deportivo La Coruña vs. Barcelona: siga el minuto a minuto de la jornada 14 de LaLiga",
+      "link": "https://www.prensalibre.com/deportes/futbol-internacional/en-vivo-deportivo-la-coruna-vs-barcelona-siga-el-minuto-a-minuto-de-la-jornada-14-de-laliga-breaking/",
+      "fecha": "Sun, 29 Nov 2026 14:30:00 +0000",
+      "categoria": "Fútbol Internacional",
+      "resumen": "El líder de LaLiga visita hoy al Deportivo de La Coruña a las 9:15 AM, hora de Guatemala, con la posibilidad de ampliar su ventaja en la cima tras la derrota del Real Madrid."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Un año sin Claudia Pamela Rivas: el caso de la auditora de Zacapa que escaló hasta un Juzgado de Mayor Riesgo",
+      "link": "https://www.prensalibre.com/guatemala/justicia/un-ano-sin-claudia-pamela-rivas-el-caso-de-la-auditora-de-zacapa-que-escalo-hasta-un-juzgado-de-mayor-riesgo/",
+      "fecha": "Sun, 29 Nov 2026 13:00:00 +0000",
+      "categoria": "Guatemala",
+      "resumen": "Investigaciones sobre la desaparición de la directora financiera de la Municipalidad de Huité vincularían el hecho con presiones por controles contables y las sombras del crimen organizado en el oriente del país."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Ruta CA-1 Occidente: nueve años de reparaciones que no terminan entre Totonicapán y Huehuetenango",
+      "link": "https://www.prensalibre.com/guatemala/comunitario/ruta-ca-1-occidente-nueve-anos-de-reparaciones-que-no-terminan-entre-totonicapan-y-huehuetenango/",
+      "fecha": "Sun, 29 Nov 2026 11:00:00 +0000",
+      "categoria": "Comunitario",
+      "resumen": "Tres gobiernos han impulsado obras en la carretera Interamericana, con contratos que suman casi Q427 millones, mientras persisten los congestionamientos y tramos deteriorados."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "&#8220;Por puro amor&#8221;: la madre que buscó ayuda para su hijo y terminó cambiando la vida de otros niños en Poptún, Petén",
+      "link": "https://www.prensalibre.com/guatemala/comunitario/por-puro-amor-la-madre-que-busco-ayuda-para-su-hijo-y-termino-cambiando-la-vida-de-otros-ninos-en-poptun-peten/",
+      "fecha": "Sun, 29 Nov 2026 11:00:00 +0000",
+      "categoria": "Comunitario",
+      "resumen": "Aura Cristina García Barrera fundó Lufecadis hace unos 14 años en Poptún, Petén. La asociación ofrece fisioterapia, tratamientos para pie equinovaro y programas de inclusión."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "“Solo quería dejar de sentir dolor”: las señales que advierten sobre una crisis emocional y cómo reconocer cuando una persona podría cometer una tragedia",
+      "link": "https://www.prensalibre.com/guatemala/comunitario/solo-queria-dejar-de-sentir-dolor-las-senales-que-advierten-sobre-una-crisis-emocional-y-como-reconocer-cuando-una-persona-podria-cometer-una-tragedia/",
+      "fecha": "Sun, 29 Nov 2026 11:00:00 +0000",
+      "categoria": "Comunitario",
+      "resumen": "Detrás de una sonrisa puede haber un sufrimiento que nadie ve. Algunas personas aprenden a fingir que todo está bien mientras enfrentan pensamientos y emocionespodrían ser peligrosos para su bienestar. Conocer sus señales de alerta y aprender a escuchar puede ayudar a quienes atraviesan momentos difíciles."
+    },
     {
       "fuente": "Prensa Libre",
       "titulo": "Muere Mike Love, cofundador y cantante de The Beach Boys, a los 85 años",
@@ -9,6 +65,14 @@
       "fecha": "Sun, 29 Nov 2026 07:31:06 +0000",
       "categoria": "BBC News Mundo",
       "resumen": "Era conocido por los éxitos de la banda estadounidense, entre los que se incluyen \"California Girls\", \"Good Vibrations\" y \"I Get Around\"."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "El legado de la Resolución 181: Guatemala y el camino hacia la paz",
+      "link": "https://www.prensalibre.com/opinion/plumas-invitadas/el-legado-de-la-resolucion-181-guatemala-y-el-camino-hacia-la-paz/",
+      "fecha": "Sun, 29 Nov 2026 06:09:00 +0000",
+      "categoria": "Plumas invitadas",
+      "resumen": "Esta destacada gestión diplomática contó en todo momento con el respaldo pleno y decidido del entonces presidente de Guatemala, Juan José Arévalo."
     },
     {
       "fuente": "Prensa Libre",
@@ -729,70 +793,6 @@
       "fecha": "Fri, 27 Nov 2026 18:14:04 +0000",
       "categoria": "Vida Empresarial",
       "resumen": "Inmobiliaria Amaranto inició la urbanización de Casa Camporal, un exclusivo proyecto residencial que apuesta por integrar naturaleza, seguridad y amenidades para ofrecer una experiencia de vida diferenciada. El desarrollo contempla 470 viviendas y prevé entregar las primeras en 2027."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Posible hackeo a la Fuerza Aérea de Estados Unidos: ¿Qué datos podrían estar en riesgo?",
-      "link": "https://www.prensalibre.com/internacional/posible-hackeo-a-la-fuerza-aerea-de-estados-unidos-que-datos-podrian-estar-en-riesgo/",
-      "fecha": "Fri, 27 Nov 2026 17:31:35 +0000",
-      "categoria": "Internacional",
-      "resumen": "Unos jáqueres presuntamente vulneraron la plataforma de la Fuerza Aérea de EE. UU, un suceso que podría poner en peligro una gran cantidad de datos confidenciales."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "“Estábamos viendo el futuro”: directora de “Crepúsculo” revela cómo surgió la referencia que vincula a Robert Pattinson con James Bond",
-      "link": "https://www.prensalibre.com/vida/escenario/estabamos-viendo-el-futuro-directora-de-crepusculo-revela-como-surgio-la-referencia-que-vincula-a-robert-pattinson-con-james-bond/",
-      "fecha": "Fri, 27 Nov 2026 17:21:00 +0000",
-      "categoria": "Escenario",
-      "resumen": "Una escena de “Crepúsculo”, estrenada en el 2008, vincula a Robert Pattinson con James Bond, algo que se hizo realidad 18 años después."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Greysy Galindo Ayala rechaza ser extraditada a EE. UU. por caso de transporte ilegal de migrantes",
-      "link": "https://www.prensalibre.com/guatemala/justicia/greysy-galindo-ayala-rechaza-ser-extraditada-a-ee-uu-por-caso-de-transporte-ilegal-de-migrantes-breaking/",
-      "fecha": "Fri, 27 Nov 2026 16:46:11 +0000",
-      "categoria": "Justicia",
-      "resumen": "Greysy Galindo Ayala, señalada de transportar y alojar a migrantes indocumentados, rechaza ser extraditada a Estados Unidos."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Palmeiras vs. Estudiantes: fecha, horario y dónde ver en vivo la final de la Copa Libertadores 2026",
-      "link": "https://www.prensalibre.com/deportes/futbol-internacional/palmeiras-vs-estudiantes-fecha-horario-y-donde-ver-en-vivo-la-final-de-la-copa-libertadores-2026/",
-      "fecha": "Fri, 27 Nov 2026 16:32:23 +0000",
-      "categoria": "Fútbol Internacional",
-      "resumen": "Palmeiras y Estudiantes de La Plata vuelven a encontrarse en una final de Copa Libertadores, más de medio siglo después de aquella histórica definición de 1968."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "El asalto en Mixco que permitió descubrir a &#8220;Los Enanos&#8221;, la banda que robaba vehículos de alta gama para comercializarlos en Honduras",
-      "link": "https://www.prensalibre.com/guatemala/justicia/el-asalto-en-mixco-que-permitio-descubrir-a-los-enanos-la-banda-que-robaba-vehiculos-de-alta-gama-para-comercializarlos-en-honduras/",
-      "fecha": "Fri, 27 Nov 2026 16:22:08 +0000",
-      "categoria": "Guatemala",
-      "resumen": "El robo de un vehículo en Mixco fue el punto de partida de una investigación contra una banda señalada de modificar automotores robados y comercializarlos en Honduras"
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Los estafadores que engañaron a miles de migrantes detenidos en EE.UU. con servicios de fianzas fraudulentos",
-      "link": "https://www.prensalibre.com/internacional/bbc-news-mundo-internacional/los-estafadores-que-enganaron-a-miles-de-migrantes-detenidos-en-ee-uu-con-servicios-de-fianzas-fraudulentos/",
-      "fecha": "Fri, 27 Nov 2026 16:18:31 +0000",
-      "categoria": "BBC News Mundo",
-      "resumen": "Ganaron millones de dólares a costa de migrantes detenidos y eludieron los intentos de desmantelar su negocio."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Aplazan de nuevo audiencia de aceptación de cargos de Roxana Baldetti en el caso Cooptación del Estado",
-      "link": "https://www.prensalibre.com/guatemala/justicia/aplazan-de-nuevo-audiencia-de-aceptacion-de-cargos-de-roxana-baldetti-en-el-caso-cooptacion-del-estado-breaking/",
-      "fecha": "Fri, 27 Nov 2026 15:45:57 +0000",
-      "categoria": "Justicia",
-      "resumen": "El abogado defensor de Roxana Baldetti presentó una excusa, por lo que reprogramaron la audiencia de aceptación de cargos en el caso Cooptación del Estado."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "En video: así fue la captura de ICE en California de un presunto integrante salvadoreño de la MS-13",
-      "link": "https://www.prensalibre.com/internacional/en-video-asi-fue-la-captura-de-ice-en-california-de-un-presunto-integrante-salvadoreno-de-la-ms-13/",
-      "fecha": "Fri, 27 Nov 2026 15:31:36 +0000",
-      "categoria": "Internacional",
-      "resumen": "En El Salvador, Jose Luis Rosales Ayala tiene órdenes de detención por otros delitos, entre ellos homicidio, extorsión, tráfico de drogas, privación ilegal de libertad y robo."
     }
   ]
 }
