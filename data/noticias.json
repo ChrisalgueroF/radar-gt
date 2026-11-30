@@ -1,7 +1,247 @@
 {
-  "actualizado": "2026-11-30T07:26:47.560Z",
+  "actualizado": "2026-11-30T21:01:40.319Z",
   "total": 99,
   "noticias": [
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Seguro Social en EE. UU: qué debe saber sobre la nueva ley de Trump y cuándo solicitar el beneficio",
+      "link": "https://www.prensalibre.com/internacional/seguro-social-en-ee-uu-que-debe-saber-sobre-la-nueva-ley-de-trump-y-cuando-solicitar-el-beneficio/",
+      "fecha": "Mon, 30 Nov 2026 18:32:38 +0000",
+      "categoria": "Internacional",
+      "resumen": "La AARP, organización estadounidense sin fines de lucro y no partidista, centrada en las personas de 60 años o más, respaldó los cambios de Donald Trump."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Britney Spears cena junto a su hijo mayor: nuevo síntoma de mejoría en sus relaciones familiares",
+      "link": "https://www.prensalibre.com/vida/escenario/britney-spears-cena-junto-a-su-hijo-mayor-nuevo-sintoma-de-mejoria-en-sus-relaciones-familiares/",
+      "fecha": "Mon, 30 Nov 2026 17:53:07 +0000",
+      "categoria": "Escenario",
+      "resumen": "La cantante, quien acaba de reunirse con parte de su familia luego de años de alejamiento, se ha mostrado abierta a la reconciliación definitiva."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Roban motocicleta de un bombero mientras estaba de turno y sustraen equipo médico en estación de Mixco",
+      "link": "https://www.prensalibre.com/guatemala/sucesos/roban-motocicleta-de-un-bombero-mientras-estaba-de-turno-y-sustraen-equipo-medico-en-estacion-de-mixco-breaking/",
+      "fecha": "Mon, 30 Nov 2026 17:44:27 +0000",
+      "categoria": "Sucesos",
+      "resumen": "La estación de Bomberos Voluntarios de Mixco, que ha atendido 2,791 emergencias en 2026, fue blanco de dos robos en una semana."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Dos tormentas se forman en el Pacífico y cómo afectarán EE. UU. durante esta semana",
+      "link": "https://www.prensalibre.com/internacional/dos-tormentas-se-forman-en-el-pacifico-y-como-afectaran-ee-uu-durante-esta-semana/",
+      "fecha": "Mon, 30 Nov 2026 17:06:39 +0000",
+      "categoria": "Internacional",
+      "resumen": "El NWS informó este 30 de noviembre de dos tormentas que se formarán en el Pacífico y que afectarán varias zonas de Estados Unidos."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Entre el fervor y la gastronomía: las propuestas de Guatemala ante la Unesco",
+      "link": "https://www.prensalibre.com/vida/escenario/entre-el-fervor-y-la-gastronomia-las-propuestas-de-guatemala-ante-la-unesco/",
+      "fecha": "Mon, 30 Nov 2026 16:37:15 +0000",
+      "categoria": "Escenario",
+      "resumen": "El país propone la romería a la Basílica del  Cristo Negro de Esquipulas y la elaboración de los recados gastronómicos para ser incluidos en la Lista Representativa del Patrimonio Cultural Inmaterial de la Humanidad."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Un estadio para 115 mil espectadores desafía al Bernabéu y al Camp Nou por la final del Mundial 2030",
+      "link": "https://www.prensalibre.com/deportes/futbol-internacional/un-estadio-para-115-mil-espectadores-desafia-al-bernabeu-y-al-camp-nou-por-la-final-del-mundial-2030/",
+      "fecha": "Mon, 30 Nov 2026 16:27:14 +0000",
+      "categoria": "Fútbol Internacional",
+      "resumen": "Una delegación de la Fifa inició un recorrido por los estadios de Marruecos, sede propuesta del Mundial 2030, tras visitar los de España y Portugal."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Pedro Sánchez dimite como líder del PSOE: las reacciones, las ausencias y el futuro del partido",
+      "link": "https://www.prensalibre.com/internacional/pedro-sanchez-dimite-como-lider-del-psoe-las-reacciones-las-ausencias-y-el-futuro-del-partido/",
+      "fecha": "Mon, 30 Nov 2026 16:24:32 +0000",
+      "categoria": "Internacional",
+      "resumen": "Para sus críticos, Pedro Sánchez \"tenía que haber dimitido hace mucho tiempo\" porque su acceso al poder fue \"ilegítimo\", puesto que, según ellos, mintió a los electores."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Ligan a proceso a tres presuntos integrantes de la banda “La Mónica”, señalada de robar vehículos",
+      "link": "https://www.prensalibre.com/guatemala/justicia/ligan-a-proceso-a-tres-presuntos-integrantes-de-la-banda-la-monica-senalada-de-robar-vehiculos/",
+      "fecha": "Mon, 30 Nov 2026 16:14:11 +0000",
+      "categoria": "Guatemala",
+      "resumen": "El MP detalla cómo los presuntos integrantes de la banda engañaban a sus víctimas con el pretexto de comprar vehículos en Facebook para posteriormente secuestrarlas."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Temblor de magnitud 7.1 en Chiapas despierta a guatemaltecos que dormían en sus vehículos",
+      "link": "https://www.prensalibre.com/guatemala/comunitario/temblor-de-magnitud-7-1-en-chiapas-despierta-a-guatemaltecos-que-dormian-en-sus-vehiculos-breaking/",
+      "fecha": "Mon, 30 Nov 2026 16:13:22 +0000",
+      "categoria": "Comunitario",
+      "resumen": "“Los carros se empezaron a mover bien fuerte”, relató uno de los guatemaltecos que viajaban desde Estados Unidos y pernoctaban en la frontera con México."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Qué lleva la mochila de las 72 horas",
+      "link": "https://www.prensalibre.com/vida/salud-y-familia/que-lleva-la-mochila-de-las-72-horas/",
+      "fecha": "Mon, 30 Nov 2026 16:00:00 +0000",
+      "categoria": "Salud y Familia",
+      "resumen": "Guatemala es un país altamente sísmico, por lo que estar preparado es clave. Conozca qué debe contener la mochila de las 72 horas."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Apertura 2026: Edwin &#8220;Chino&#8221; Vásquez analiza el duelo de San Pedro ante Mixco: &#8220;Es una llave difícil&#8221;",
+      "link": "https://www.prensalibre.com/deportes/futbol-nacional/apertura-2026-edwin-chino-vasquez-analiza-el-duelo-de-san-pedro-ante-mixco-es-una-llave-dificil/",
+      "fecha": "Mon, 30 Nov 2026 15:37:22 +0000",
+      "categoria": "Fútbol Nacional",
+      "resumen": "El conjunto sampedrano convierte su estreno en Liga Nacional en una campaña histórica al clasificar a los cuartos de final del campeonato."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Cristiano Ronaldo y su hijo entrenan juntos por primera vez con el primer equipo del Al Nassr",
+      "link": "https://www.prensalibre.com/deportes/futbol-internacional/cristiano-ronaldo-y-su-hijo-entrenan-juntos-por-primera-vez-con-el-primer-equipo-del-al-nassr/",
+      "fecha": "Mon, 30 Nov 2026 15:20:09 +0000",
+      "categoria": "Fútbol Internacional",
+      "resumen": "Cristiano Ronaldo y su hijo, Cristiano Jr., de 16 años, entrenaron por primera vez juntos con el primer equipo del Al Nassr."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Jennifer López comparte su nueva filosofía sobre el amor: “No necesito tener citas para ser feliz”",
+      "link": "https://www.prensalibre.com/vida/escenario/jennifer-lopez-comparte-su-nueva-filosofia-sobre-el-amor-no-necesito-tener-citas-para-ser-feliz/",
+      "fecha": "Mon, 30 Nov 2026 15:13:57 +0000",
+      "categoria": "Escenario",
+      "resumen": "La actriz y cantante asegura que a los 57 años se ha dado cuenta que no es necesario tener una pareja para encontrar estabilidad."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Del atentado contra Miriam Reguero al asesinato de Solórzano Foppa: los casos vinculados con el Barrio 18",
+      "link": "https://www.prensalibre.com/guatemala/justicia/del-atentado-contra-miriam-reguero-al-asesinato-de-solorzano-foppa-los-casos-vinculados-con-el-barrio-18/",
+      "fecha": "Mon, 30 Nov 2026 15:05:42 +0000",
+      "categoria": "Guatemala",
+      "resumen": "Mientras María Marta Castañeda Torres espera una audiencia para definir si enfrenta juicio, el MP investiga nuevos casos vinculados con integrantes del Barrio 18."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Guatemala adquiere dos guardacostas a los Estados Unidos por Q60 millones",
+      "link": "https://www.prensalibre.com/guatemala/politica/guatemala-adquiere-dos-guardacostas-a-los-estados-unidos-por-q60-millones/",
+      "fecha": "Mon, 30 Nov 2026 15:00:00 +0000",
+      "categoria": "Guatemala",
+      "resumen": "La Marina de la Defensa Nacional incorporará dos guardacostas clase Island, adquiridos por Q60 millones 986 mil 160, con los que busca fortalecer su capacidad operativa y dar respuesta ante amenazas marítimas."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Sismo de 6.9 en México se siente en Guatemala: dónde fue el epicentro y qué se sabe hasta ahora",
+      "link": "https://www.prensalibre.com/internacional/sismo-de-6-9-en-mexico-se-siente-en-guatemala-donde-fue-el-epicentro-y-que-se-sabe-hasta-ahora/",
+      "fecha": "Mon, 30 Nov 2026 14:42:54 +0000",
+      "categoria": "Internacional",
+      "resumen": "México se encuentra en una de las regiones de mayor actividad sísmica del mundo, especialmente en los estados del litoral del océano Pacífico."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Arnold Schwarzenegger encarna a Santa Claus en su nueva apuesta por el cine infantil",
+      "link": "https://www.prensalibre.com/vida/escenario/arnold-schwarzenegger-encarna-a-santa-claus-en-su-nueva-apuesta-por-el-cine-infantil/",
+      "fecha": "Mon, 30 Nov 2026 14:22:11 +0000",
+      "categoria": "Escenario",
+      "resumen": "El actor es el protagonista de \"Misión Bolsa Mágica\", la nueva cinta  que se estrenará  en Prime Video para celebrar la época navideña."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Temblor de magnitud 7.1 sacude Guatemala este 30 de noviembre: esto reportan las autoridades",
+      "link": "https://www.prensalibre.com/guatemala/comunitario/temblor-de-hoy-30-de-noviembre-de-2026-en-guatemala-breaking/",
+      "fecha": "Mon, 30 Nov 2026 13:59:13 +0000",
+      "categoria": "Comunitario",
+      "resumen": "El sismo tuvo su epicentro en México, a una profundidad aproximada de 97 kilómetros, según el Insivumeh. Los cuerpos de socorro mantienen el monitoreo en Guatemala."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Apertura 2026: ¿quiénes avanzarán a semifinales según la IA?",
+      "link": "https://www.prensalibre.com/deportes/futbol-nacional/apertura-2026-quienes-avanzaran-a-semifinales-segun-la-ia-breaking/",
+      "fecha": "Mon, 30 Nov 2026 13:30:00 +0000",
+      "categoria": "Fútbol Nacional",
+      "resumen": "Mixco se enfrentará a San Pedro y Xelajú MC se medirá con Guastatoya en dos series de ida y vuelta por los últimos boletos a las semifinales. Según la proyección de la IA, los chicharroneros y los superchivos serán los que avancen."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Pedro Sánchez renuncia a la jefatura del PSOE luego de perder las elecciones generales en España",
+      "link": "https://www.prensalibre.com/internacional/bbc-news-mundo-internacional/pedro-sanchez-renuncia-a-la-jefatura-del-psoe-luego-de-perder-las-elecciones-generales-en-espana/",
+      "fecha": "Mon, 30 Nov 2026 13:13:47 +0000",
+      "categoria": "BBC News Mundo",
+      "resumen": "El político, que ha gobernado desde 2018, anunció que también dejará su acta de diputado."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Pedro Sánchez dimite como líder del PSOE tras la derrota electoral en España y no asumirá como diputado",
+      "link": "https://www.prensalibre.com/internacional/pedro-sanchez-dimite-como-lider-del-psoe-tras-la-derrota-electoral-en-espana-y-no-asumira-como-diputado-breaking/",
+      "fecha": "Mon, 30 Nov 2026 12:27:49 +0000",
+      "categoria": "Internacional",
+      "resumen": "Tras ocho años de gobierno de Pedro Sánchez, el Partido Popular y Vox suman 184 escaños y alcanzan la mayoría absoluta necesaria para gobernar España."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "La creciente moda en Europa de los autos pequeños que no circulan a más de 45km/h",
+      "link": "https://www.prensalibre.com/internacional/bbc-news-mundo-internacional/la-creciente-moda-en-europa-de-los-autos-pequenos-que-no-circulan-a-mas-de-45km-h/",
+      "fecha": "Mon, 30 Nov 2026 12:15:33 +0000",
+      "categoria": "BBC News Mundo",
+      "resumen": "Antes considerados coches para personas mayores y residentes de zonas rurales, los coches pequeños están ganando popularidad entre un público más joven."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Pradera invertirá US$16 millones en la renovación de tres centros comerciales",
+      "link": "https://www.prensalibre.com/economia/pradera-invertira-us16-millones-en-la-renovacion-de-tres-centros-comerciales/",
+      "fecha": "Mon, 30 Nov 2026 11:00:00 +0000",
+      "categoria": "Economía",
+      "resumen": "CMI Capital destinará US$16 millones para renovar Pradera Huehuetenango, Puerto Barrios y Xela, con cambios en áreas gastronómicas, espacios verdes, instalaciones y estacionamientos y responder al crecimiento de las ciudades intermedias del país."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "“Lo que nos impacta desde afuera y lo sentimos cada semana es el precio de los combustibles”: Sigfrido Lee",
+      "link": "https://www.prensalibre.com/guatemala/politica/lo-que-nos-impacta-desde-afuera-y-lo-sentimos-cada-semana-es-el-precio-de-los-combustibles-sigfrido-lee/",
+      "fecha": "Mon, 30 Nov 2026 10:02:00 +0000",
+      "categoria": "Guatemala",
+      "resumen": "El panorama económico para el 2027estará marcado por la crisis de combustibles, la política exterior y el medio ambiente, analiza Sigfrido Lee, investigador del Cien."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "El Congreso se prepara para recibir objeciones al presupuesto del 2027 antes de enviarlo al Ejecutivo",
+      "link": "https://www.prensalibre.com/guatemala/politica/el-congreso-se-prepara-para-recibir-objeciones-al-presupuesto-del-2027-antes-de-enviarlo-al-ejecutivo/",
+      "fecha": "Mon, 30 Nov 2026 10:00:00 +0000",
+      "categoria": "Guatemala",
+      "resumen": "El presupuesto aprobado, que asciende a Q172 mil millones, entra en una nueva etapa de análisis legislativo, en medio de la amenaza de veto del presidente Bernardo Arévalo, así como algunos cuestionamientos sobre las asignaciones previstas para las instituciones del Estado."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "¿En modo Grinch? Cuando celebrar la Navidad deja de ser un placer",
+      "link": "https://www.prensalibre.com/vida/salud-y-familia/en-modo-grinch-cuando-celebrar-la-navidad-deja-de-ser-un-placer/",
+      "fecha": "Mon, 30 Nov 2026 10:00:00 +0000",
+      "categoria": "Salud y Familia",
+      "resumen": "El estrés, el agotamiento emocional y la presión social pueden hacer que las fiestas navideñas resulten abrumadoras. Conozca cómo afrontarlas."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "VIDEO &#124; Pagaron por terrenos y una casa: tres denuncias de estafa en Guatemala",
+      "link": "https://www.prensalibre.com/guatemala/guatemala-no-se-detiene/1-video-pagaron-por-terrenos-y-una-casa-tres-denuncias-de-estafa-en-guatemala/",
+      "fecha": "Mon, 30 Nov 2026 10:00:00 +0000",
+      "categoria": "Guatemala No Se Detiene",
+      "resumen": "En un caso, el terreno ya se había vendido a otra persona. En otro, el comprador pagó con remesas y nunca recibió el traspaso. En el tercero, la familia del comprador habría sido amenazada al reclamar el dinero. ¿Qué hay que revisar antes de pagar?"
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "“Las propuestas que los candidatos hacen no son racionales”: Gustavo Berganza",
+      "link": "https://www.prensalibre.com/guatemala/politica/las-propuestas-que-los-candidatos-hacen-no-son-racionales-gustavo-berganza/",
+      "fecha": "Mon, 30 Nov 2026 10:00:00 +0000",
+      "categoria": "Guatemala",
+      "resumen": "Gustavo Berganza, periodista y sociólogo, expone la manera en que los políticos utilizarán el discurso y las redes sociales para las elecciones 2027."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "“Un gobierno débil y una oposición débil para una democracia es complicado”: Roberto Ardón",
+      "link": "https://www.prensalibre.com/guatemala/politica/un-gobierno-debil-y-una-oposicion-debil-para-una-democracia-es-complicado-roberto-ardon/",
+      "fecha": "Mon, 30 Nov 2026 10:00:00 +0000",
+      "categoria": "Guatemala",
+      "resumen": "El panorama político para el 2027 fue analizado por Roberto Ardón, abogado y columnista, destacando la falta de liderazgos fuertes en la política nacional."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "PL Explica: tres miradas de la realidad nacional y las perspectivas para el 2027",
+      "link": "https://www.prensalibre.com/guatemala/politica/pl-explica-tres-miradas-de-la-realidad-nacional-y-las-perspectivas-para-el-2027/",
+      "fecha": "Mon, 30 Nov 2026 09:58:00 +0000",
+      "categoria": "Guatemala",
+      "resumen": "Un grupo de suscriptores escuchó un análisis económico y político del país para el 2027."
+    },
     {
       "fuente": "Prensa Libre",
       "titulo": "Comprar casa entre padres e hijos: cómo funciona esta opción y cuáles son sus riesgos",
@@ -553,246 +793,6 @@
       "fecha": "Sat, 28 Nov 2026 20:00:00 +0000",
       "categoria": "Fútbol Nacional",
       "resumen": "Los gallos juegan en casa por asegurar el último boleto a la fase final disponible ante unos pecho amarillo que ya están clasificados."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "EN VIVO &#124; Aurora vs. Cobán Imperial: siga el minuto a minuto de la jornada 22",
-      "link": "https://www.prensalibre.com/deportes/futbol-nacional/en-vivo-aurora-vs-coban-imperial-siga-el-minuto-a-minuto-de-la-jornada-22-breaking/",
-      "fecha": "Sat, 28 Nov 2026 20:00:00 +0000",
-      "categoria": "Fútbol Nacional",
-      "resumen": "Aurora cierra el torneo sin opciones de clasificar, y Cobán busca una victoria para pelear por el sexto lugar, este sábado  a las 3:00 PM."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "EN VIVO &#124; Suchitepéquez vs. Municipal: siga el minuto a minuto de la jornada 22",
-      "link": "https://www.prensalibre.com/deportes/futbol-nacional/en-vivo-suchitepequez-vs-municipal-siga-el-minuto-a-minuto-de-la-jornada-22-breaking/",
-      "fecha": "Sat, 28 Nov 2026 20:00:00 +0000",
-      "categoria": "Fútbol Nacional",
-      "resumen": "Los venados, ya sin opciones de clasificar, reciben a los escarlatas, que buscan pelear por el pase directo a semifinales, este sábado a las 3:00 PM en el Carlos Salazar Hijo."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "EN VIVO &#124; Comunicaciones vs. Xelajú: siga el minuto a minuto de la jornada 22",
-      "link": "https://www.prensalibre.com/deportes/futbol-nacional/en-vivo-comunicaciones-vs-xelaju-siga-el-minuto-a-minuto-de-la-jornada-22-breaking/",
-      "fecha": "Sat, 28 Nov 2026 20:00:00 +0000",
-      "categoria": "Fútbol Nacional",
-      "resumen": "Los cremas se juegan una opción casi imposible de clasificar y los superchivos buscan el pase directo, hoy a las 3:00 PM en el Cementos Progreso."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "EN VIVO &#124; Antigua vs. Mixco: siga el minuto a minuto de la jornada 22",
-      "link": "https://www.prensalibre.com/deportes/futbol-nacional/en-vivo-antigua-vs-mixco-siga-el-minuto-a-minuto-de-la-jornada-22-breaking/",
-      "fecha": "Sat, 28 Nov 2026 20:00:00 +0000",
-      "categoria": "Fútbol Nacional",
-      "resumen": "Los coloniales reciben a los chicharroneros hoy a las 3:00 PM en el estadio Pensativo, con el primer lugar y el pase directo a semifinales en juego."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "EN VIVO &#124; Real Madrid vs. Alavés: siga el minuto a minuto de la jornada 14 de LaLiga",
-      "link": "https://www.prensalibre.com/deportes/futbol-internacional/en-vivo-real-madrid-vs-alaves-siga-el-minuto-a-minuto-de-la-jornada-14-de-laliga-breaking/",
-      "fecha": "Sat, 28 Nov 2026 19:00:00 +0000",
-      "categoria": "Fútbol Internacional",
-      "resumen": "El Real Madrid recibe este sábado al Alavés en el estadio Santiago Bernabéu, con la intención de sumar para mantenerse cerca de la cima de la tabla."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Emetra prevé la circulación de hasta 3 millones de vehículos en la capital por temporada alta de actividades navideñas y comerciales",
-      "link": "https://www.prensalibre.com/guatemala/comunitario/emetra-preve-la-circulacion-de-hasta-3-millones-de-vehiculos-en-la-capital-por-temporada-alta-de-actividades-navidenas-y-comerciales/",
-      "fecha": "Sat, 28 Nov 2026 18:57:47 +0000",
-      "categoria": "Comunitario",
-      "resumen": "La circulación vehicular en la ciudad de Guatemala podría aumentar considerablemente durante diciembre, debido al pago del aguinaldo, las compras de fin de año y las actividades recreativas propias de la temporada."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "El Manchester United, a un paso del último lugar: 10 partidos sin ganar y otra goleada",
-      "link": "https://www.prensalibre.com/deportes/futbol-internacional/el-manchester-united-a-un-paso-del-ultimo-lugar-10-partidos-sin-ganar-y-otra-goleada-breaking/",
-      "fecha": "Sat, 28 Nov 2026 18:26:00 +0000",
-      "categoria": "Fútbol Internacional",
-      "resumen": "El equipo de Mauricio Pochettino cayó 0-4 ante el Brentford en Old Trafford y suma ocho puntos en 12 jornadas de la Premier League. No gana en el campeonato desde el 30 de agosto."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Cómo rezar la corona de Adviento 2026: oraciones para cada domingo",
-      "link": "https://www.prensalibre.com/vida/salud-y-familia/como-rezar-la-corona-de-adviento-2026-oraciones-para-cada-domingo/",
-      "fecha": "Sat, 28 Nov 2026 18:13:42 +0000",
-      "categoria": "Salud y Familia",
-      "resumen": "Cada domingo de Adviento, los católicos encienden una vela de la corona y elevan sus oraciones como parte de la preparación para la Navidad."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "TSE publica los requisitos para integrar las Juntas Electorales Departamentales del 2027",
-      "link": "https://www.prensalibre.com/guatemala/politica/tse-publica-los-requisitos-para-integrar-las-juntas-electorales-del-2027/",
-      "fecha": "Sat, 28 Nov 2026 17:03:45 +0000",
-      "categoria": "Guatemala",
-      "resumen": "El Tribunal Supremo Electoral (TSE)  publicó una guía con 10 requisitos obligatorios y ocho criterios deseables para quienes aspiren a integrar las juntas electorales en los comicios del 2027."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "A 10 años de la tragedia del Chapecoense: qué fue de los sobrevivientes y qué sigue abierto en la justicia",
-      "link": "https://www.prensalibre.com/deportes/futbol-internacional/a-10-anos-de-la-tragedia-del-chapecoense-que-fue-de-los-sobrevivientes-y-que-sigue-abierto-en-la-justicia-breaking/",
-      "fecha": "Sat, 28 Nov 2026 16:22:26 +0000",
-      "categoria": "Fútbol Internacional",
-      "resumen": "Se cumplen diez años del accidente del vuelo de LaMia que llevaba al Chapecoense a la final de la Sudamericana. Murieron 71 personas y en hasta la fecha siguen abiertos tres procesos judiciales."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Messi y el Inter Miami quedan fuera de los playoffs de la MLS tras caer 1-0 ante el Columbus",
-      "link": "https://www.prensalibre.com/deportes/futbol-internacional/messi-y-el-inter-miami-quedan-fuera-de-los-playoffs-de-la-mls-tras-caer-1-0-ante-el-columbus-breaking/",
-      "fecha": "Sat, 28 Nov 2026 15:11:00 +0000",
-      "categoria": "Fútbol Internacional",
-      "resumen": "El campeón vigente de la MLS, Inter Miami, perdió con un gol de Santiago Rodríguez en el tiempo añadido y la serie al mejor de tres terminó 2-0 para el Columbus, que avanza a cuartos de final."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "El Tribunal del Mar rechaza el reclamo de Argentina para frenar Sea Lion, el proyecto petrolero británico en las islas Malvinas/Falklands",
-      "link": "https://www.prensalibre.com/internacional/bbc-news-mundo-internacional/el-tribunal-del-mar-rechaza-el-reclamo-de-argentina-para-frenar-sea-lion-el-proyecto-petrolero-britanico-en-las-islas-malvinas-falklands/",
-      "fecha": "Sat, 28 Nov 2026 14:08:01 +0000",
-      "categoria": "BBC News Mundo",
-      "resumen": "El gobierno de Javier Milei ha calificado el proyecto como un \"peligro claro y urgente\" que permitiría afianzar la \"ocupación\" de las islas."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Apertura 2026: la última jornada define clasificados, semifinalistas y al líder",
-      "link": "https://www.prensalibre.com/deportes/futbol-nacional/apertura-2026-ultima-jornada-define-clasificados-semifinalistas-y-lider-breaking/",
-      "fecha": "Sat, 28 Nov 2026 13:00:00 +0000",
-      "categoria": "Fútbol Nacional",
-      "resumen": "Los seis partidos se disputan a las 15 horas, con Antigua, Municipal, Xelajú y Mixco en la pelea por el pase directo a semifinales, mientras cuatro equipos buscan el último boleto a la liguilla."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Rescatan a bebé de cinco días de nacida en Suchitepéquez: capturan a su abuela y a otras tres personas por presunta venta",
-      "link": "https://www.prensalibre.com/guatemala/justicia/rescatan-a-bebe-de-cinco-dias-de-nacida-en-suchitepequez-capturan-a-su-abuela-y-a-otras-tres-personas-por-presunta-venta/",
-      "fecha": "Sat, 28 Nov 2026 13:00:00 +0000",
-      "categoria": "Guatemala",
-      "resumen": "Según la Policía Nacional Civil, denuncias ciudadanas alertaron sobre la presunta venta de una recién nacida, quien fue localizada en un automóvil en Patulul, Suchitepéquez. Entre las cuatro personas detenidas figura la abuela de la bebé."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "De España a Uruguay, la herramienta interactiva que permite ver la crisis global de vivienda país por país (y las posibles soluciones)",
-      "link": "https://www.prensalibre.com/economia/bbc-news-mundo-economia/de-espana-a-uruguay-la-herramienta-interactiva-que-permite-ver-la-crisis-global-de-vivienda-pais-por-pais-y-las-posibles-soluciones/",
-      "fecha": "Sat, 28 Nov 2026 12:49:21 +0000",
-      "categoria": "BBC News Mundo",
-      "resumen": "Analizamos por qué la vivienda se ha vuelto inaccesible para muchos a través de historias de España, Nigeria e India, entrevistas con expertos y datos interactivos."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Copa Libertadores: Este serían los equipos titulares de Palmeiras y Estudiantes de la Plata para la final",
-      "link": "https://www.prensalibre.com/deportes/copa-libertadores-este-serian-los-equipos-titulares-de-palmeiras-y-estudiantes-de-la-plata-para-la-final/",
-      "fecha": "Sat, 28 Nov 2026 10:00:00 +0000",
-      "categoria": "Deportes",
-      "resumen": "El estadio Centenario en Uruguay, será el escenario donde brasileños y argentinos disputen el título más importante del continente."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Inde adjudica Q215.2 millones para electrificación rural en Guatemala: qué comunidades serán beneficiadas",
-      "link": "https://www.prensalibre.com/economia/inde-adjudica-q215-2-millones-para-electrificacion-rural-en-guatemala-que-comunidades-seran-beneficiadas/",
-      "fecha": "Sat, 28 Nov 2026 10:00:00 +0000",
-      "categoria": "Economía",
-      "resumen": "El proyecto forma parte de un programa de electrificación rural que cuenta con un préstamo de US$120 millones y busca llevar energía eléctrica a 40 mil hogares. Autorización del Consejo Directivo llega casi cuatro meses después de la decisión del Comité de Evaluación."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Los Codedes podrían tener en 2027 casi cuatro veces lo que han gastado este año",
-      "link": "https://www.prensalibre.com/guatemala/politica/los-codedes-podrian-tener-en-2027-casi-cuatro-veces-lo-que-han-gastado-este-ano/",
-      "fecha": "Sat, 28 Nov 2026 06:16:00 +0000",
-      "categoria": "Guatemala",
-      "resumen": "Al 27 de noviembre del 2026, habían ejecutado Q5 mil 362 millones. Para el 2027 podrían disponer de cerca de Q20 mil millones."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Presupuesto 2027: Codedes dispondrían de Q20 mil millones, un monto similar al servicio de la deuda pública",
-      "link": "https://www.prensalibre.com/economia/presupuesto-2027-codedes-dispondrian-de-q20-mil-millones-un-monto-similar-al-servicio-de-la-deuda-publica/",
-      "fecha": "Sat, 28 Nov 2026 06:10:00 +0000",
-      "categoria": "Economía",
-      "resumen": "El incremento de las asignaciones presupuestarias a los Codedes, aprobado por el Congreso de la República durante la actual administración gubernamental, sumaría unos Q20 mil millones para el 2027, monto equivalente al pago de un año del servicio de la deuda pública, según los análisis."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Fuente del Mingob identifica a comando en Palencia como Ejército",
-      "link": "https://www.prensalibre.com/guatemala/justicia/fuente-del-mingob-identifica-a-comando-en-palencia-como-ejercito/",
-      "fecha": "Sat, 28 Nov 2026 06:08:00 +0000",
-      "categoria": "Guatemala",
-      "resumen": "Los miembros de ese comando vestían uniformes iguales a los que portaba el grupo armado vinculado al asesinato de siete personas en Huité, Zacapa, en septiembre pasado."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Readecuación del Presupuesto 2026",
-      "link": "https://www.prensalibre.com/opinion/caricatura/readecuacion-del-presupuesto-2026/",
-      "fecha": "Sat, 28 Nov 2026 06:06:00 +0000",
-      "categoria": "Caricatura",
-      "resumen": "Caricatura de Fo"
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Larga y lesiva debacle vial debe terminar",
-      "link": "https://www.prensalibre.com/opinion/editorial/larga-y-lesiva-debacle-vial-debe-terminar/",
-      "fecha": "Sat, 28 Nov 2026 06:05:00 +0000",
-      "categoria": "Editorial",
-      "resumen": "Ya que viene el año electoral, sería imperativo que los partidos, dirigentes y presidenciables se comprometan con una hoja de ruta vial que nos saque del atolladero."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Los demócratas prometen contener la política exterior de Trump, pero prevén límites",
-      "link": "https://www.prensalibre.com/internacional/los-democratas-prometen-contener-la-politica-exterior-de-trump-pero-preven-limites/",
-      "fecha": "Sat, 28 Nov 2026 06:05:00 +0000",
-      "categoria": "Internacional",
-      "resumen": "Legisladores estadounidenses negocian restricciones al presupuesto militar mientras aliados europeos y asiáticos buscan garantías sobre la continuidad del apoyo de Washington."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Cuando valoras lo que tienes mostrarás madurez",
-      "link": "https://www.prensalibre.com/opinion/columnasdiarias/cuando-valoras-lo-que-tienes-mostraras-madurez/",
-      "fecha": "Sat, 28 Nov 2026 06:04:00 +0000",
-      "categoria": "Columnas Diarias",
-      "resumen": "Los logros alcanzados reflejan sin duda una disciplina constante en todo su proceso."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "En Adviento: Vigilantes y sin miedo",
-      "link": "https://www.prensalibre.com/opinion/columnasdiarias/en-adviento-vigilantes-y-sin-miedo/",
-      "fecha": "Sat, 28 Nov 2026 06:03:00 +0000",
-      "categoria": "Columnas Diarias",
-      "resumen": "Los obispos centroamericanos llaman a enfrentar el autoritarismo, la corrupción y la indiferencia."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Me siento orgullosa de nuestros negociadores en la COP31",
-      "link": "https://www.prensalibre.com/opinion/columnasdiarias/me-siento-orgullosa-de-nuestros-negociadores-en-la-cop31/",
-      "fecha": "Sat, 28 Nov 2026 06:02:00 +0000",
-      "categoria": "Columnas Diarias",
-      "resumen": "No sigamos alimentando a quienes nos tienen secuestrados."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Algo sobre Miguel Ángel Asturias",
-      "link": "https://www.prensalibre.com/opinion/columnasdiarias/algo-sobre-miguel-angel-asturias/",
-      "fecha": "Sat, 28 Nov 2026 06:01:00 +0000",
-      "categoria": "Columnas Diarias",
-      "resumen": "Aplaudo la decisión de las autoridades francesas porque el monumento funerario permanezca incólume."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Una sobremesa con los muertos",
-      "link": "https://www.prensalibre.com/opinion/plumas-invitadas/una-sobremesa-con-los-muertos/",
-      "fecha": "Sat, 28 Nov 2026 06:01:00 +0000",
-      "categoria": "Plumas invitadas",
-      "resumen": "Pienso que leer es una de las formas más discretas de vencer a la muerte."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Horóscopo de hoy sábado 28 de noviembre de 2026",
-      "link": "https://www.prensalibre.com/vida/horoscopo-de-hoy-sabado-28-de-noviembre-de-2026/",
-      "fecha": "Sat, 28 Nov 2026 06:01:00 +0000",
-      "categoria": "Vida",
-      "resumen": "Conozca su horóscopo del día según su signo zodiacal: Aries, Tauro, Géminis, Cáncer, Leo, Virgo, Libra, Escorpio, Sagitario, Capricornio, Acuario, Piscis."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "La pregunta incómoda",
-      "link": "https://www.prensalibre.com/opinion/plumas-invitadas/la-pregunta-incomoda/",
-      "fecha": "Sat, 28 Nov 2026 06:00:00 +0000",
-      "categoria": "Plumas invitadas",
-      "resumen": "Cuando elegimos al menos malo, cuatro años pueden parecernos una eternidad."
     }
   ]
 }
