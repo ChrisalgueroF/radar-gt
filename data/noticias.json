@@ -1,7 +1,135 @@
 {
-  "actualizado": "2026-11-29T23:52:09.052Z",
+  "actualizado": "2026-11-30T07:26:47.560Z",
   "total": 99,
   "noticias": [
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Comprar casa entre padres e hijos: cómo funciona esta opción y cuáles son sus riesgos",
+      "link": "https://www.prensalibre.com/economia/comprar-casa-entre-padres-e-hijos-como-funciona-esta-opcion-y-cuales-son-sus-riesgos/",
+      "fecha": "Mon, 30 Nov 2026 06:10:00 +0000",
+      "categoria": "Economía",
+      "resumen": "Comprar una vivienda entre padres e hijos puede facilitar el acceso a una casa propia y reducir la carga financiera, pero también implica acuerdos sobre los gastos, la convivencia y la propiedad que conviene establecer antes de invertir."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Mundos paralelos",
+      "link": "https://www.prensalibre.com/opinion/caricatura/mundos-paralelos/",
+      "fecha": "Mon, 30 Nov 2026 06:06:00 +0000",
+      "categoria": "Caricatura",
+      "resumen": "Caricatura de Fo"
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "El Codedazo es otro autoaumento ilícito",
+      "link": "https://www.prensalibre.com/opinion/editorial/el-codedazo-es-otro-autoaumento-ilicito/",
+      "fecha": "Mon, 30 Nov 2026 06:05:00 +0000",
+      "categoria": "Editorial",
+      "resumen": "En lugar de efectuar un reordenamiento responsable, comedido y técnico, el Legislativo terminó aprobando un verdadero bodrio."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Presupuesto 2027 aprobado por el Congreso deja sin fondos el cierre del campo petrolero Xan y el mantenimiento del oleoducto",
+      "link": "https://www.prensalibre.com/economia/presupuesto-2027-aprobado-por-el-congreso-deja-sin-fondos-el-cierre-del-campo-petrolero-xan-y-el-mantenimiento-del-oleoducto/",
+      "fecha": "Mon, 30 Nov 2026 06:05:00 +0000",
+      "categoria": "Economía",
+      "resumen": "El Congreso dejó fuera del presupuesto del 2027 alrededor de Q288.5 millones solicitados para el cierre del campo Xan, así como el mantenimiento del oleoducto. El MEM advierte riesgos para el patrimonio estatal y necesitará buscar otras opciones para asegurar los fondos el próximo año."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Irán raciona electricidad y reduce subsidios al pan y la gasolina mientras aumenta la presión económica de Estados Unidos",
+      "link": "https://www.prensalibre.com/internacional/iran-raciona-electricidad-y-reduce-subsidios-al-pan-y-la-gasolina-mientras-aumenta-la-presion-economica-de-estados-unidos/",
+      "fecha": "Mon, 30 Nov 2026 06:05:00 +0000",
+      "categoria": "Internacional",
+      "resumen": "El bloqueo petrolero estadounidense reduce los ingresos de Irán, mientras la inflación, los recortes de ayudas y el temor a nuevas protestas afectan al país."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Algunas consideraciones sobre el Día del Periodista",
+      "link": "https://www.prensalibre.com/opinion/columnasdiarias/algunas-consideraciones-sobre-el-dia-del-periodista/",
+      "fecha": "Mon, 30 Nov 2026 06:04:00 +0000",
+      "categoria": "Columnas Diarias",
+      "resumen": "El periodismo necesita una buena dosis de valentía y cierta insensatez."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Codedes, un sistema que no funciona",
+      "link": "https://www.prensalibre.com/opinion/columnasdiarias/codedes-un-sistema-que-no-funciona/",
+      "fecha": "Mon, 30 Nov 2026 06:03:00 +0000",
+      "categoria": "Columnas Diarias",
+      "resumen": "Este gobierno ha sido el responsable de aumentarle fondos a un mecanismo ineficiente."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "¿A quiénes favorece el Presupuesto?",
+      "link": "https://www.prensalibre.com/opinion/columnasdiarias/a-quienes-favorece-el-presupuesto/",
+      "fecha": "Mon, 30 Nov 2026 06:02:00 +0000",
+      "categoria": "Columnas Diarias",
+      "resumen": "Finanzas propuso un gasto excesivo y el Congreso dio prioridad a los Consejos de Desarrollo en vísperas de elecciones."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Presupuesto de la Nación: ¿Cuál conviene?",
+      "link": "https://www.prensalibre.com/opinion/columnasdiarias/presupuesto-de-la-nacion-cual-conviene/",
+      "fecha": "Mon, 30 Nov 2026 06:01:00 +0000",
+      "categoria": "Columnas Diarias",
+      "resumen": "El presupuesto vigente y el aprobado tienen gastos extraordinarios ilegales e inconstitucionales."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Horóscopo de hoy lunes 30 de noviembre de 2026",
+      "link": "https://www.prensalibre.com/vida/horoscopo-de-hoy-lunes-30-de-noviembre-de-2026/",
+      "fecha": "Mon, 30 Nov 2026 06:01:00 +0000",
+      "categoria": "Vida",
+      "resumen": "Conozca su horóscopo del día según su signo zodiacal: Aries, Tauro, Géminis, Cáncer, Leo, Virgo, Libra, Escorpio, Sagitario, Capricornio, Acuario, Piscis."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Los Codedes no deben ejecutar gasto de inversión",
+      "link": "https://www.prensalibre.com/opinion/columnasdiarias/los-codedes-no-deben-ejecutar-gasto-de-inversion/",
+      "fecha": "Mon, 30 Nov 2026 06:00:00 +0000",
+      "categoria": "Columnas Diarias",
+      "resumen": "El Pacur es el antecedente de los Consejos Departamentales de Desarrollo (Codedes)."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Accidentes de tránsito y ataques armados dejan seis muertos este 29 de noviembre",
+      "link": "https://www.prensalibre.com/guatemala/sucesos/accidentes-de-transito-y-ataques-armados-dejan-seis-muertos-este-29-de-noviembre-breaking/",
+      "fecha": "Mon, 30 Nov 2026 02:26:43 +0000",
+      "categoria": "Sucesos",
+      "resumen": "Los bomberos atendieron varios accidentes de tránsito y ataques armados en los que fallecieron seis personas."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "La romería al Cristo Negro de Esquipulas y los recados de Guatemala serán evaluados para ser declarados Patrimonio Cultural Inmaterial de la Humanidad",
+      "link": "https://www.prensalibre.com/guatemala/comunitario/romeria-al-cristo-negro-de-esquipulas-y-recados-de-guatemala-seran-evaluados-para-su-inscripcion-como-patrimonio-cultural-inmaterial-de-la-humanidad/",
+      "fecha": "Mon, 30 Nov 2026 01:52:37 +0000",
+      "categoria": "Comunitario",
+      "resumen": "La romería al Cristo Negro de Esquipulas, presentada por Guatemala y Panamá, los recados de las culturas mayas de Guatemala, figuran entre las candidaturas que examinará esta semana la Unesco para su inscripción en las listas del Patrimonio Cultural Inmaterial de la Humanidad."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Fenómenos astronómicos de diciembre del 2026: lluvia de meteoros, superluna y otros eventos serán visibles en Guatemala",
+      "link": "https://www.prensalibre.com/vida/ciencia/fenomenos-astronomicos-de-diciembre-del-2026-lluvia-de-meteoros-superluna-y-otros-eventos-seran-visibles-en-guatemala/",
+      "fecha": "Mon, 30 Nov 2026 01:00:00 +0000",
+      "categoria": "Ciencia",
+      "resumen": "Las gemínidas, la superluna de Navidad, las alineaciones y las conjunciones planetarias figuran entre los espectáculos astronómicos de este diciembre."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "¿Cómo obtener turnos para la procesión extraordinaria de Jesús de Candelaria?",
+      "link": "https://www.prensalibre.com/vida/salud-y-familia/como-obtener-turnos-para-la-procesion-extraordinaria-de-jesus-de-candelaria/",
+      "fecha": "Mon, 30 Nov 2026 00:42:46 +0000",
+      "categoria": "Salud y Familia",
+      "resumen": "Conozca cómo se asignarán los turnos para la procesión extraordinaria que, en el 2027, celebrará los 100 años de Jesús de Candelaria bajo la advocación de Cristo Rey."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Robos grabados en pleno tráfico: PNC lanza ofensiva contra motoladrones con 51 allanamientos",
+      "link": "https://www.prensalibre.com/guatemala/robos-grabados-en-pleno-trafico-pnc-lanza-ofensiva-contra-motoladrones-con-51-allanamientos/",
+      "fecha": "Mon, 30 Nov 2026 00:06:00 +0000",
+      "categoria": "Guatemala",
+      "resumen": "Tres personas ante un juez por tener celulares robados y una moto con la serie alterada son los primeros resultados luego de once diligencias finalizadas hasta el medio día de este domingo. El operativo sigue en desarrollo."
+    },
     {
       "fuente": "Prensa Libre",
       "titulo": "&#8220;Suelten las armas y huyan&#8221;: Bukele califica de cobardes a las pandillas de Haití y pide liberación de aerotécnicos",
@@ -665,134 +793,6 @@
       "fecha": "Sat, 28 Nov 2026 06:00:00 +0000",
       "categoria": "Plumas invitadas",
       "resumen": "Cuando elegimos al menos malo, cuatro años pueden parecernos una eternidad."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Capturan a presunto responsable de la muerte de Evelyn Leiva Madrid, atacada a balazos en Mixco",
-      "link": "https://www.prensalibre.com/guatemala/justicia/capturan-a-presunto-responsable-de-la-muerte-de-evelyn-leiva-madrid-atacada-a-balazos-en-mixco-breaking/",
-      "fecha": "Sat, 28 Nov 2026 03:45:58 +0000",
-      "categoria": "Justicia",
-      "resumen": "Un hombre de 34 años fue capturado en San Juan Sacatepéquez por su presunta implicación en la muerte violenta de una mujer que conducía su automóvil en la zona 4 de Mixco."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "El país cuya revolución solar ha sido tan exitosa que su red eléctrica se está desmoronando",
-      "link": "https://www.prensalibre.com/internacional/bbc-news-mundo-internacional/el-pais-cuya-revolucion-solar-ha-sido-tan-exitosa-que-su-red-electrica-se-esta-desmoronando/",
-      "fecha": "Sat, 28 Nov 2026 03:21:47 +0000",
-      "categoria": "BBC News Mundo",
-      "resumen": "La instalación de paneles solares por parte de los ciudadanos ha contribuido a aumentar la cuota de energía solar en la electricidad de Pakistán del 1% al 28%. Pero también hay serios problemas."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Dos aviones de American Airlines protagonizan un incidente en Washington en medio del tráfico aéreo récord",
-      "link": "https://www.prensalibre.com/internacional/estados-unidos/dos-aviones-de-american-airlines-protagonizan-un-incidente-en-washington-en-medio-del-trafico-aereo-record-breaking/",
-      "fecha": "Sat, 28 Nov 2026 02:10:38 +0000",
-      "categoria": "Estados Unidos",
-      "resumen": "Dos aviones de American Airlines se rozaron las alas mientras se preparaban para despegar en Washington, sin que se registraran heridos."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Localizan laboratorio clandestino en Izabal e incautan armas y drogas durante operativos que dejan 13 capturas",
-      "link": "https://www.prensalibre.com/guatemala/justicia/localizan-laboratorio-clandestino-en-izabal-e-incautan-armas-y-drogas-durante-operativos-que-dejan-13-capturas/",
-      "fecha": "Sat, 28 Nov 2026 02:00:37 +0000",
-      "categoria": "Justicia",
-      "resumen": "El MP y la PNC efectuaron 39 allanamientos en Izabal, Petén y Alta Verapaz, como parte de las investigaciones contra dos estructuras criminales vinculadas presuntamente con el narcotráfico y el tráfico de personas."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Se enciende la magia de la Navidad para vivir momentos inolvidables",
-      "link": "https://www.prensalibre.com/economia/vida-empresarial/se-enciende-la-magia-de-la-navidad-para-vivir-momentos-inolvidables/",
-      "fecha": "Sat, 28 Nov 2026 02:00:00 +0000",
-      "categoria": "Vida Empresarial",
-      "resumen": "La Navidad llegó al IRTRA y Mundo Petapa se convirtió en El corazón de la magia, al darle la bienvenida a una de las épocas más esperadas por las familias guatemaltecas, con un impresionante despliegue de luces, música y el tradicional show navideño donde don Ricardo Castillo Sinibaldi, en su calidad de presidente de la Junta Directiva del IRTRA dio por inaugurada la temporada."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Decreto 18-2026: qué saber sobre la tasa cero de la Ley del IUSI en Guatemala tras la decisión de la CC",
-      "link": "https://www.prensalibre.com/economia/decreto-18-2026-que-saber-sobre-la-tasa-cero-de-la-ley-del-iusi-en-guatemala-tras-la-decision-de-la-cc/",
-      "fecha": "Sat, 28 Nov 2026 02:00:00 +0000",
-      "categoria": "Economía",
-      "resumen": "Los primeros cambios al IUSI comenzaron a regir el 26 de noviembre. La tasa cero empezará a aplicarse en enero. Qué pasará con un propietario que tiene varias viviendas o que tiene pagos pendientes."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "WhatsApp incorpora los mensajes programados: cómo funcionan y cómo activarlos",
-      "link": "https://www.prensalibre.com/vida/tecnologia/whatsapp-incorpora-los-mensajes-programados-como-funcionan-y-como-activarlos/",
-      "fecha": "Sat, 28 Nov 2026 01:37:53 +0000",
-      "categoria": "Tecnología",
-      "resumen": "Los usuarios pueden elegir la fecha y la hora para enviar textos, fotos y videos en conversaciones individuales o grupales."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "&#8220;¿Dónde queda el respeto a la vida?&#8221;: accidente mortal reaviva el debate sobre los riesgos del transporte pesado y la falta de control vial",
-      "link": "https://www.prensalibre.com/guatemala/comunitario/donde-queda-el-respeto-a-la-vida-accidente-mortal-reaviva-el-debate-sobre-los-riesgos-del-transporte-pesado-y-la-falta-de-control-vial/",
-      "fecha": "Sat, 28 Nov 2026 01:34:44 +0000",
-      "categoria": "Comunitario",
-      "resumen": "Una mujer murió y un hombre resultó herido tras una colisión entre una motocicleta y un tráiler en la ruta CA-2, en San Sebastián, Retalhuleu. El caso reaviva los cuestionamientos sobre las imprudencias al volante, las deficiencias de las carreteras y la falta de control vial."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Deepfakes y desinformación: los riesgos de la IA y amenazas digitales que, según informe, ponen a prueba las elecciones del 2027",
-      "link": "https://www.prensalibre.com/guatemala/politica/deepfakes-y-desinformacion-los-riesgos-de-la-ia-y-amenazas-digitales-que-segun-informe-ponen-a-prueba-las-elecciones-del-2027/",
-      "fecha": "Sat, 28 Nov 2026 01:30:00 +0000",
-      "categoria": "Guatemala",
-      "resumen": "El nuevo reporte de Acción Ciudadana advierte sobre el uso de inteligencia artificial y plantea recomendaciones para que los ciudadanos identifiquen contenidos engañosos, los verifiquen y eviten amplificar la desinformación durante la contienda electoral."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Corona de Adviento 2026: significado, colores y orden de las velas",
-      "link": "https://www.prensalibre.com/vida/salud-y-familia/corona-de-adviento-2026-significado-colores-y-orden-de-las-velas/",
-      "fecha": "Sat, 28 Nov 2026 01:30:00 +0000",
-      "categoria": "Salud y Familia",
-      "resumen": "El período que antecede a la Navidad tiene un significado para la Iglesia católica, conozca el significado y orden para encender las velas de la corona de Adviento."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Por qué Costa Rica negó el ingreso a Francesca Albanese y cómo recibió su doctorado honoris causa desde un aeropuerto",
-      "link": "https://www.prensalibre.com/internacional/por-que-costa-rica-nego-el-ingreso-a-francesca-albanese-y-como-recibio-su-doctorado-honoris-causa-desde-un-aeropuerto/",
-      "fecha": "Sat, 28 Nov 2026 00:50:05 +0000",
-      "categoria": "Internacional",
-      "resumen": "La relatora de la ONU Francesca Albanese recibió un doctorado honoris causa por videoconferencia desde un aeropuerto de Costa Rica, tras negársele el ingreso al país."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Real Madrid vs. Alavés: horario en Guatemala y dónde ver el encuentro de la jornada 14",
-      "link": "https://www.prensalibre.com/deportes/futbol-internacional/real-madrid-vs-alaves-horario-en-guatemala-y-donde-ver-el-encuentro-de-la-jornada-14/",
-      "fecha": "Sat, 28 Nov 2026 00:30:00 +0000",
-      "categoria": "Fútbol Internacional",
-      "resumen": "El Real Madrid busca su triunfo número 11 al hilo cuando enfrente al Alavés este sábado 28 de noviembre en el Bernabéu, por la jornada 14 de LaLiga."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Preparar profesionales capaces de liderar proyectos de alto impacto",
-      "link": "https://www.prensalibre.com/economia/vida-empresarial/preparar-profesionales-capaces-de-liderar-proyectos-de-alto-impacto/",
-      "fecha": "Sat, 28 Nov 2026 00:11:02 +0000",
-      "categoria": "Vida Empresarial",
-      "resumen": "La Universidad Panamericana de Guatemala (UPANA), institución comprometida con la innovación, la calidad académica y la formación orientada a las demandas globales del mercado laboral, lanza su nueva oferta académica para el ciclo 2027, dos nuevas licenciaturas y una innovadora ruta de posgrados articulada con la Maestría en Industrias Creativas Aplicadas: tres posgrados especializados de un año que dan acceso a la fase de maestría; dentro de la Facultad de Ciencias de la Comunicación (FACOM)."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Turista sigue desaparecido en Atitlán pese al uso de tecnología especializada e inmersiones de buzos",
-      "link": "https://www.prensalibre.com/guatemala/comunitario/turista-sigue-desaparecido-en-atitlan-pese-al-uso-de-tecnologia-especializada-e-inmersiones-de-buzos-breaking/",
-      "fecha": "Sat, 28 Nov 2026 00:01:47 +0000",
-      "categoria": "Comunitario",
-      "resumen": "Los Hombres Rana de los Bomberos Voluntarios continúan la búsqueda de un turista extranjero desaparecido en el Lago de Atitlán, pese al uso de un sonar y un dron subacuático."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Así fue el supuesto ataque contra un avión iraní dentro del aeropuerto Bushehr",
-      "link": "https://www.prensalibre.com/internacional/asi-fue-el-supuesto-ataque-contra-un-avion-irani-dentro-del-aeropuerto-bushehr/",
-      "fecha": "Fri, 27 Nov 2026 23:57:45 +0000",
-      "categoria": "Internacional",
-      "resumen": "Un video publicado por Irán muestra un ataque en contra de un avión en el aeropuerto de Bushehr."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Un hijo asesinado y otro capturado: la historia de los hijos de la narcotraficante Marta Julia Lorenzana",
-      "link": "https://www.prensalibre.com/guatemala/justicia/un-hijo-asesinado-y-otro-capturado-la-historia-de-los-hijos-de-la-narcotraficante-marta-julia-lorenzana/",
-      "fecha": "Fri, 27 Nov 2026 23:54:27 +0000",
-      "categoria": "Guatemala",
-      "resumen": "Casi cinco años después de la extradición de Marta Julia Lorenzana a Estados Unidos, otro sus hijos fue capturado durante el Estado de Sitio en Zacapa."
     }
   ]
 }
