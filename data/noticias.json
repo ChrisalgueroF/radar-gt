@@ -1,7 +1,175 @@
 {
-  "actualizado": "2026-12-04T16:45:28.552Z",
+  "actualizado": "2026-12-04T23:42:24.924Z",
   "total": 99,
   "noticias": [
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Arévalo advierte ante la ONU sobre los riesgos para la democracia guatemalteca en vísperas del año electoral",
+      "link": "https://www.prensalibre.com/guatemala/politica/arevalo-advierte-ante-la-onu-sobre-los-riesgos-para-la-democracia-guatemalteca-en-visperas-del-ano-electoral-breaking/",
+      "fecha": "Fri, 04 Dec 2026 22:48:52 +0000",
+      "categoria": "Política",
+      "resumen": "El presidente Bernardo Arévalo pidió a la ONU y a la comunidad internacional mantenerse vigilantes ante las elecciones generales del 2027 en Guatemala."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Jorge Castro y Ernesto Ruiz cumplen con el pesaje y van por el título Mesoamericano: &#8220;Vamos a dar pelea&#8221;",
+      "link": "https://www.prensalibre.com/deportes/deporte-nacional/jorge-castro-y-ernesto-ruiz-cumplen-con-el-pesaje-y-van-por-el-titulo-mesoamericano-vamos-a-dar-pelea-breaking/",
+      "fecha": "Fri, 04 Dec 2026 22:26:00 +0000",
+      "categoria": "Deporte Nacional",
+      "resumen": "Ambos boxeadores dieron el peso de las 115 libras pactadas en un acto en el que además Lester Martínez  inauguró el nuevo espacio de boxeo, a un día de la pelea estelar de la velada de este sábado 5 de diciembre."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Cristiano Ronaldo alcanza los 988 goles y queda a solo 12 de los mil tantos en su carrera: así fue su gol",
+      "link": "https://www.prensalibre.com/deportes/futbol-internacional/cristiano-ronaldo-alcanza-los-988-goles-y-queda-a-solo-12-de-los-mil-tantos-en-su-carrera-asi-fue-su-gol/",
+      "fecha": "Fri, 04 Dec 2026 22:17:02 +0000",
+      "categoria": "Fútbol Internacional",
+      "resumen": "Cristiano Ronaldo vuelve a marcar la diferencia y acerca al Al Nassr al liderato con un ajustado triunfo sobre el Al Qadsiah."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Hasta 3 mil 400 pasajeros por hora: cómo se prepara el aeropuerto de Costa Rica para la temporada alta",
+      "link": "https://www.prensalibre.com/internacional/hasta-3-mil-400-pasajeros-por-hora-como-se-prepara-el-aeropuerto-de-costa-rica-para-la-temporada-alta/",
+      "fecha": "Fri, 04 Dec 2026 22:16:41 +0000",
+      "categoria": "Internacional",
+      "resumen": "Las autoridades de Costa Rica prevén que en la temporada alta, el aeropuerto Internacional Juan Santamaría tenga 1 mil 900 viajeros en hora de salida y 1 mil 500 en hora de llegada."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "El esposo de Pink está en una app de citas: ¿cómo reaccionó la cantante?",
+      "link": "https://www.prensalibre.com/vida/escenario/el-esposo-de-pink-esta-en-una-app-de-citas-como-reacciono-la-cantante/",
+      "fecha": "Fri, 04 Dec 2026 22:00:00 +0000",
+      "categoria": "Escenario",
+      "resumen": "Carey Hart tiene una cuenta en Raya, un sitio exclusivo al que solo se puede acceder mediante una membresía."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "78 puñaladas: El caso del joven británico que se inspiró en la serie &#8220;Dexter&#8221; para asesinar a una mujer",
+      "link": "https://www.prensalibre.com/internacional/78-punaladas-el-caso-del-joven-britanico-que-se-inspiro-en-la-serie-dexter-para-asesinar-a-una-mujer/",
+      "fecha": "Fri, 04 Dec 2026 21:35:21 +0000",
+      "categoria": "Internacional",
+      "resumen": "Un joven británico de 20 años, presuntamente obsesionado con la serie de televisión \"Dexter\", fue condenado a cadena perpetua por el asesinato de una mujer."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Falsos policías utilizan inteligencia artificial para extorsionar: así opera la estructura que investiga la PNC en Guatemala",
+      "link": "https://www.prensalibre.com/guatemala/justicia/falsos-policias-utilizan-inteligencia-artificial-para-extorsionar-asi-opera-la-estructura-que-investiga-la-pnc-en-guatemala-breaking/",
+      "fecha": "Fri, 04 Dec 2026 20:39:58 +0000",
+      "categoria": "Justicia",
+      "resumen": "La PNC investiga a una organización que suplanta la identidad de agentes policiales para exigir dinero a cambio de evitar supuestas capturas."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "TSE buscará preparación académica en la mayoría de los voluntarios para las JED: estos son los requisitos",
+      "link": "https://www.prensalibre.com/guatemala/politica/tse-buscara-preparacion-academica-en-la-mayoria-de-los-voluntarios-para-las-jed-estos-son-los-requisitos/",
+      "fecha": "Fri, 04 Dec 2026 20:29:57 +0000",
+      "categoria": "Guatemala",
+      "resumen": "Los interesados solo tienen del 4 al 11 de diciembre para inscribirse y luego de eso el pleno de magistrados evaluará a cada uno de los postulantes."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "La rapera Cardi B fue demandada por cancelar un concierto y le piden US$10 millones",
+      "link": "https://www.prensalibre.com/vida/escenario/la-rapera-cardi-b-fue-demandada-por-cancelar-un-concierto-y-le-piden-us10-millones/",
+      "fecha": "Fri, 04 Dec 2026 20:00:00 +0000",
+      "categoria": "Escenario",
+      "resumen": "La empresa productora asegura haber perdido mucho dinero por el incumplimiento de la artista que no llegó a la presentación programada para el 18 de octubre de 2026."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Penas de entre 20 a 115 años de cárcel: cómo 164 pandilleros fueron juzgados en El Salvador",
+      "link": "https://www.prensalibre.com/internacional/penas-de-entre-20-a-115-anos-de-carcel-como-164-pandilleros-fueron-juzgados-en-el-salvador/",
+      "fecha": "Fri, 04 Dec 2026 18:53:12 +0000",
+      "categoria": "Internacional",
+      "resumen": "Un grupo de 164 miembros de la Mara Salvatrucha recibieron condenas de entre 20 a 115 años de prisión en El Salvador."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Congreso envía al Ejecutivo el Presupuesto 2027 tras rechazar las objeciones",
+      "link": "https://www.prensalibre.com/guatemala/justicia/congreso-envia-al-ejecutivo-el-presupuesto-2027-tras-rechazar-las-objeciones-breaking/",
+      "fecha": "Fri, 04 Dec 2026 18:52:05 +0000",
+      "categoria": "Justicia",
+      "resumen": "Tras rechazar las objeciones, el Congreso envía al Ejecutivo el presupuesto del 2027 por Q172 mil 420 millones."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Agentes de la PNC atacados cerca de club nocturno estaban de turno, afirma PNC",
+      "link": "https://www.prensalibre.com/guatemala/justicia/agentes-de-la-pnc-atacados-cerca-de-club-nocturno-estaban-de-turno-afirma-pnc/",
+      "fecha": "Fri, 04 Dec 2026 18:32:55 +0000",
+      "categoria": "Guatemala",
+      "resumen": "La PNC dijo que los agentes aprovecharon sus ocho horas de descanso durante el turno para acudir al Le Club, pese a que debían permanecer disponibles en su sector de servicio."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Elecciones generales 2027: TSE convoca a interesados en integrar Juntas Electorales Departamentales",
+      "link": "https://www.prensalibre.com/guatemala/politica/elecciones-generales-2027-tse-convoca-a-interesados-en-integrar-juntas-electorales-departamentales/",
+      "fecha": "Fri, 04 Dec 2026 18:25:32 +0000",
+      "categoria": "Guatemala",
+      "resumen": "Los ciudadanos tendrán solo del 4 al 11 de diciembre y aunque el título universitario es un requisito deseable las autoridades del TSE esperarían que la mayoría tengan educación superior."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "CC deja firme extinción de dominio de más de Q366 millones con posibles vínculos con el cartel de los Soles",
+      "link": "https://www.prensalibre.com/guatemala/justicia/cc-deja-firme-extincion-de-dominio-de-mas-de-q366-millones-con-posibles-vinculos-con-el-cartel-de-los-soles-breaking/",
+      "fecha": "Fri, 04 Dec 2026 17:59:05 +0000",
+      "categoria": "Justicia",
+      "resumen": "El Ministerio Público (MP) informó sobre la extinción de dominio de bienes valorados en más de Q366 millones, vinculados a una estructura criminal relacionada con el cartel de los Soles, en Venezuela."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Xelajú MC, Guastatoya, Mixco y San Pedro: horarios y qué necesita cada equipo para avanzar a semifinales",
+      "link": "https://www.prensalibre.com/deportes/futbol-nacional/xelaju-mc-guastatoya-mixco-y-san-pedro-horarios-y-que-necesita-cada-equipo-para-avanzar-a-semifinales/",
+      "fecha": "Fri, 04 Dec 2026 17:23:01 +0000",
+      "categoria": "Fútbol Nacional",
+      "resumen": "El Apertura 2026 conocerá este fin de semana a los dos equipos que completarán el cuadro de semifinalistas."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "YouTube le apuesta a los Óscar: pagará $415 millones para retransmitir la ceremonia por cinco años",
+      "link": "https://www.prensalibre.com/vida/escenario/youtube-le-apuesta-a-los-oscar-pagara-415-millones-para-retransmitir-la-ceremonia-por-cinco-anos/",
+      "fecha": "Fri, 04 Dec 2026 17:00:00 +0000",
+      "categoria": "Escenario",
+      "resumen": "La plataforma de videos  tendrá la exclusividad de retransmisión entre  2029  y 2033."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Los detalles de Claudia Sheinbaum sobre la Operación Enjambre, que ya deja 138 funcionarios detenidos",
+      "link": "https://www.prensalibre.com/internacional/los-detalles-de-claudia-sheinbaum-sobre-la-operacion-enjambre-que-ya-deja-138-funcionarios-detenidos/",
+      "fecha": "Fri, 04 Dec 2026 16:59:47 +0000",
+      "categoria": "Internacional",
+      "resumen": "Claudia Sheinbaum habló en conferencia sobre la \"Operación Enjambre\", que ha permitido la captura de 138 funcionarios y exfuncionarios públicos."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "5 personas mueren en una explosión en el principal centro nuclear de Rusia, según las autoridades",
+      "link": "https://www.prensalibre.com/internacional/bbc-news-mundo-internacional/5-personas-mueren-en-una-explosion-en-el-principal-centro-nuclear-de-rusia-segun-las-autoridades/",
+      "fecha": "Fri, 04 Dec 2026 16:56:19 +0000",
+      "categoria": "BBC News Mundo",
+      "resumen": "El incidente ocurrió en la ciudad de la Sarov. Representantes del centro señalaron que se tomaron todas las medidas de seguridad para evitar riesgos de radiación."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Volcán de Acatenango: caballos cargan turistas y Conap alerta por la basura que contamina el ecosistema",
+      "link": "https://www.prensalibre.com/guatemala/comunitario/volcan-de-acatenango-caballos-cargan-turistas-y-conap-alerta-por-la-basura-que-contamina-el-ecosistema/",
+      "fecha": "Fri, 04 Dec 2026 16:43:50 +0000",
+      "categoria": "Comunitario",
+      "resumen": "El uso de caballos para transportar turistas, señalado por posible maltrato animal, y la acumulación de basura reflejan los problemas que enfrenta el volcán de Acatenango en temporada alta."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Obispos de Guatemala se reúnen con el papa León XIV y exponen los retos de la Iglesia y del país",
+      "link": "https://www.prensalibre.com/guatemala/comunitario/obispos-de-guatemala-se-reunen-con-el-papa-leon-xiv-y-exponen-los-retos-de-la-iglesia-y-del-pais-breaking/",
+      "fecha": "Fri, 04 Dec 2026 16:39:53 +0000",
+      "categoria": "Comunitario",
+      "resumen": "En reunión con el papa León XIV, los obispos de Guatemala le exponen la realidad de la Iglesia en el país y sus principales desafíos."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "¿Menos empleos pero menor desempleo? el informe laboral de EE. UU. en noviembre que impacta a los analistas",
+      "link": "https://www.prensalibre.com/internacional/menos-empleos-pero-menor-desempleo-el-informe-laboral-de-ee-uu-en-noviembre-que-impacta-a-los-analistas/",
+      "fecha": "Fri, 04 Dec 2026 16:17:02 +0000",
+      "categoria": "Internacional",
+      "resumen": "Un informe del Buró de Estadísticas Laborales mostró que en EE. UU. se perdieron 6 mil empleos, pero el desempleo bajó al 4%."
+    },
     {
       "fuente": "Prensa Libre",
       "titulo": "¿Cómo se construye una estación terrestre para recibir datos de Quetzal-2?",
@@ -44,7 +212,7 @@
     },
     {
       "fuente": "Prensa Libre",
-      "titulo": "Trabajar más, comer menos y aplazar proyectos: cinco hallazgos sobre los sacrificios de los guatemaltecos para pagar su vivienda",
+      "titulo": "Cinco hallazgos sobre qué hacen o dejan de hacer los guatemaltecos para pagar su vivienda",
       "link": "https://www.prensalibre.com/economia/trabajar-mas-comer-menos-y-aplazar-proyectos-cinco-hallazgos-sobre-los-sacrificios-de-los-guatemaltecos-para-pagar-su-vivienda/",
       "fecha": "Fri, 04 Dec 2026 15:00:00 +0000",
       "categoria": "Economía",
@@ -625,174 +793,6 @@
       "fecha": "Thu, 03 Dec 2026 10:00:00 +0000",
       "categoria": "Guatemala",
       "resumen": "La pugna por el narcomenudeo estaría detrás de los ataques contra Zoho y Le Club. Entre las víctimas figura una mujer embarazada cuyo bebé sobrevivió a la agresión."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Presupuesto 2027: Urgen endurecer fiscalización sobre fondos de Codedes por año electoral",
-      "link": "https://www.prensalibre.com/guatemala/guatemala-no-se-detiene/presupuesto-2027-urgen-endurecer-fiscalizacion-sobre-fondos-de-codedes-por-ano-electoral/",
-      "fecha": "Thu, 03 Dec 2026 10:00:00 +0000",
-      "categoria": "Guatemala No Se Detiene",
-      "resumen": "Especialistas advierten sobre los riesgos de incrementar los recursos de los Codedes sin fortalecer los mecanismos de fiscalización, planificación y ejecución de proyectos."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "La sorpresiva y polémica destitución del presidente del comité noruego que otorga el premio Nobel de la Paz",
-      "link": "https://www.prensalibre.com/internacional/bbc-news-mundo-internacional/la-sorpresiva-y-polemica-destitucion-del-presidente-del-comite-noruego-que-otorga-el-premio-nobel-de-la-paz/",
-      "fecha": "Thu, 03 Dec 2026 08:28:26 +0000",
-      "categoria": "BBC News Mundo",
-      "resumen": "Los defensores del Premio Nobel de la Paz creen que la salida de Jørgen Watne Frydnes podría poner en entredicho la independencia del comité."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "El legado de Warren Buffett: cómo invertir, gastar y vivir sin dejarse llevar por las modas",
-      "link": "https://www.prensalibre.com/economia/el-legado-de-warren-buffett-como-invertir-gastar-y-vivir-sin-dejarse-llevar-por-las-modas/",
-      "fecha": "Thu, 03 Dec 2026 06:10:00 +0000",
-      "categoria": "Economía",
-      "resumen": "La paciencia, la humildad y las inversiones a largo plazo son parte del legado de Warren Buffett que sus seguidores aplican en sus finanzas y en su vida cotidiana."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Trabajos extremos",
-      "link": "https://www.prensalibre.com/opinion/caricatura/trabajos-extremos/",
-      "fecha": "Thu, 03 Dec 2026 06:06:00 +0000",
-      "categoria": "Caricatura",
-      "resumen": "Caricatura de Fo"
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Urge reforzar e innovar estrategia anticriminales",
-      "link": "https://www.prensalibre.com/opinion/editorial/urge-reforzar-e-innovar-estrategia-anticriminales/",
-      "fecha": "Thu, 03 Dec 2026 06:05:00 +0000",
-      "categoria": "Editorial",
-      "resumen": "Es tiempo de que la Policía Nacional Civil recupere la mística de seguridad democrática."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "PNC, corrupción y navidad",
-      "link": "https://www.prensalibre.com/opinion/columnasdiarias/pnc-corrupcion-y-navidad/",
-      "fecha": "Thu, 03 Dec 2026 06:04:00 +0000",
-      "categoria": "Columnas Diarias",
-      "resumen": "El gobierno ha dicho que dotará a 38 mil agentes policiales de un número igual de cámaras corporales."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "España cambia de rumbo",
-      "link": "https://www.prensalibre.com/opinion/columnasdiarias/espana-cambia-de-rumbo/",
-      "fecha": "Thu, 03 Dec 2026 06:03:00 +0000",
-      "categoria": "Columnas Diarias",
-      "resumen": "La derrota de Pedro Sánchez y del Partido Socialista Obrero Español (PSOE) en España ha sido contundente y representa un rechazo claro a sus políticas."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Contratar mejor, no contratar más lento",
-      "link": "https://www.prensalibre.com/opinion/columnasdiarias/contratar-mejor-no-contratar-mas-lento/",
-      "fecha": "Thu, 03 Dec 2026 06:02:00 +0000",
-      "categoria": "Columnas Diarias",
-      "resumen": "Lo que enseñan los sistemas exitosos de compras públicas a países como Guatemala"
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Genio en la lámpara o caja de Pandora",
-      "link": "https://www.prensalibre.com/opinion/columnasdiarias/genio-en-la-lampara-o-caja-de-pandora/",
-      "fecha": "Thu, 03 Dec 2026 06:01:00 +0000",
-      "categoria": "Columnas Diarias",
-      "resumen": "La desilusión de quienes esperaban una transformación no debería sorprender."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Reportan más de 30 objeciones contra el Presupuesto 2027, varias presentadas por oficialistas",
-      "link": "https://www.prensalibre.com/guatemala/politica/reportan-mas-de-30-objeciones-contra-el-presupuesto-2027-varias-presentadas-por-oficialistas/",
-      "fecha": "Thu, 03 Dec 2026 06:01:00 +0000",
-      "categoria": "Guatemala",
-      "resumen": "Para que el decreto del presupuesto sea archivado se requiere de que al menos 107 diputados apoyen las inconformidades al presupuesto nacional."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Los actuales retos del multilateralismo",
-      "link": "https://www.prensalibre.com/opinion/columnasdiarias/los-actuales-retos-del-multilateralismo/",
-      "fecha": "Thu, 03 Dec 2026 06:00:00 +0000",
-      "categoria": "Columnas Diarias",
-      "resumen": "La financiación climática, la adaptación de los países más vulnerables y una transición energética justa."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "&#8220;Papá, tengo miedo&#8221;: cómo se vive en Arabia Saudita la intensificación de los ataques de los hutíes con drones y misiles",
-      "link": "https://www.prensalibre.com/internacional/bbc-news-mundo-internacional/papa-tengo-miedo-como-se-vive-en-arabia-saudita-la-intensificacion-de-los-ataques-de-los-huties-con-drones-y-misiles/",
-      "fecha": "Thu, 03 Dec 2026 04:53:42 +0000",
-      "categoria": "BBC News Mundo",
-      "resumen": "A pesar de los ataques, los mercados y restaurantes de Riad siguen concurridos, ya que los residentes afirman confiar en que el gobierno los protegerá."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "&#8220;Han perdido el control&#8221;: ataque armado con siete fallecidos en zona 4 y posible disputa por narcomenudeo generan dudas sobre la seguridad",
-      "link": "https://www.prensalibre.com/guatemala/sucesos/han-perdido-el-control-ataque-armado-con-siete-fallecidos-en-zona-4-y-posible-disputa-por-narcomenudeo-generan-dudas-sobre-la-seguridad/",
-      "fecha": "Thu, 03 Dec 2026 04:09:47 +0000",
-      "categoria": "Guatemala",
-      "resumen": "El ataque armado que dejó siete fallecidos en la zona 4 capitalina reaviva los cuestionamientos sobre las disputas territoriales entre estructuras criminales y la capacidad del Estado para contener la violencia."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Liga Nacional: Guastatoya derrota a Xelajú MC y se acerca a las semifinales del Apertura 2026",
-      "link": "https://www.prensalibre.com/deportes/futbol-nacional/liga-nacional-guastatoya-derrota-a-xelaju-mc-y-se-acerca-a-las-semifinales-del-apertura-2026/",
-      "fecha": "Thu, 03 Dec 2026 03:56:00 +0000",
-      "categoria": "Fútbol Nacional",
-      "resumen": "Un cabezazo de Wilson Pineda le da el triunfo a Guastatoya, que golpea primero ante Xelajú MC y se ilusiona con el pase a semifinales."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Roxana Baldetti deberá esperar hasta el 2027 para continuar la audiencia de aceptación de cargos",
-      "link": "https://www.prensalibre.com/guatemala/justicia/roxana-baldetti-debera-esperar-hasta-el-2027-para-continuar-la-audiencia-de-aceptacion-de-cargos-breaking/",
-      "fecha": "Thu, 03 Dec 2026 03:43:20 +0000",
-      "categoria": "Justicia",
-      "resumen": "El juez Eduardo Orozco fijó el 20 de enero del 2027 para continuar la audiencia de aceptación de cargos de la exvicepresidenta Roxana Baldetti, en el caso Cooptación del Estado."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Copa Centroamericana 2026: Cartaginés y Alajuelense empatan sin goles en la final de ida",
-      "link": "https://www.prensalibre.com/deportes/futbol-internacional/copa-centroamericana-2026-cartagines-y-alajuelense-empatan-sin-goles-en-la-final-de-ida/",
-      "fecha": "Thu, 03 Dec 2026 03:05:00 +0000",
-      "categoria": "Fútbol Internacional",
-      "resumen": "Cartaginés de Amarini Villatoro empata ante Alajuelense y deja abierta la final de la Copa Centroamericana 2026"
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "EE. UU. condena a 6 años de prisión a Romeo Ramos Cruz, exalcalde de Santa Lucía Cotzumalguapa, por narcotráfico",
-      "link": "https://www.prensalibre.com/guatemala/justicia/ee-uu-condena-a-6-anos-de-prision-a-romeo-ramos-cruz-exalcalde-de-santa-lucia-cotzumalguapa-por-narcotrafico-breaking/",
-      "fecha": "Thu, 03 Dec 2026 02:22:13 +0000",
-      "categoria": "Justicia",
-      "resumen": "El exalcalde de Santa Lucía Cotzumalguapa, Escuintla, Romeo Ramos Cruz, fue condenado a 80 meses de prisión por su participación en una red de tráfico de cocaína hacia Estados Unidos."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Estas son las empresas reconocidas por el Intecap con el Galardón Ricardo Castillo Sinibaldi 2026",
-      "link": "https://www.prensalibre.com/economia/estas-son-las-empresas-reconocidas-por-el-intecap-con-el-galardon-ricardo-castillo-sinibaldi-2026/",
-      "fecha": "Thu, 03 Dec 2026 02:20:53 +0000",
-      "categoria": "Economía",
-      "resumen": "Cuatro empresas guatemaltecas fueron reconocidas por sus aportes a la innovación, la productividad y el desarrollo del talento humano."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "El dramático caso de los trillizos colombianos detenidos por ICE cuya madre murió de cáncer sin poder despedirse de ellos",
-      "link": "https://www.prensalibre.com/internacional/bbc-news-mundo-internacional/el-dramatico-caso-de-los-trillizos-colombianos-detenidos-por-ice-cuya-madre-murio-de-cancer-sin-poder-despedirse-de-ellos/",
-      "fecha": "Thu, 03 Dec 2026 01:55:44 +0000",
-      "categoria": "BBC News Mundo",
-      "resumen": "Nancy Velásquez murió en Colombia de cáncer de estómago, a miles de kilómetros del centro de detención donde permanecen sus hijos."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Boca Juniors conquista la Copa Argentina y logra tres títulos en 25 días",
-      "link": "https://www.prensalibre.com/deportes/futbol-internacional/boca-juniors-conquista-la-copa-argentina-y-logra-tres-titulos-en-25-dias-breaking/",
-      "fecha": "Thu, 03 Dec 2026 01:19:27 +0000",
-      "categoria": "Fútbol Internacional",
-      "resumen": "El equipo xeneize goleó 3-0 a Platense para levantar su quinto trofeo de Copa Argentina y firmar una histórica racha de títulos."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Quién es “Tagayas” y qué vínculos tiene con el CJNG y una red de fraude en México",
-      "link": "https://www.prensalibre.com/internacional/quien-es-tagayas-y-que-vinculos-tiene-con-el-cjng-y-una-red-de-fraude-en-mexico/",
-      "fecha": "Thu, 03 Dec 2026 01:14:12 +0000",
-      "categoria": "Internacional",
-      "resumen": "Autoridades mexicanas detuvieron a Óscar Jiménez, alias “Tagayas”, señalado como líder de sicarios del CJNG y operador de una red de fraude."
     }
   ]
 }
