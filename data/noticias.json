@@ -1,7 +1,111 @@
 {
-  "actualizado": "2026-12-04T07:39:52.785Z",
+  "actualizado": "2026-12-04T16:45:28.552Z",
   "total": 99,
   "noticias": [
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "¿Cómo se construye una estación terrestre para recibir datos de Quetzal-2?",
+      "link": "https://www.prensalibre.com/vida/tecnologia/como-se-construye-una-estacion-terrestre-para-recibir-datos-de-quetzal-2/",
+      "fecha": "Fri, 04 Dec 2026 15:53:16 +0000",
+      "categoria": "Tecnología",
+      "resumen": "Estudiantes guatemaltecos podrán recibir datos generados por el segundo satélite guatemalteco Quetzal-2, mediante una estación terrestre que podrán construir en sus centros educativos."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Real Madrid y Barcelona ya conocen a sus rivales: así quedaron los cruces de los dieciseisavos de final de la Copa del Rey",
+      "link": "https://www.prensalibre.com/deportes/futbol-internacional/real-madrid-y-barcelona-ya-conocen-a-sus-rivales-asi-quedaron-los-cruces-de-los-dieciseisavos-de-final-de-la-copa-del-rey/",
+      "fecha": "Fri, 04 Dec 2026 15:48:19 +0000",
+      "categoria": "Fútbol Internacional",
+      "resumen": "Real Madrid y Barcelona ponen en marcha su participación en la Copa del Rey tras quedar definidos los dieciseisavos de final, una ronda que promete emociones y posibles sorpresas."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Miguel Layún revela la crisis de salud mental que sufrió en el Sevilla: &#8220;Tuve un pensamiento suicida&#8221;",
+      "link": "https://www.prensalibre.com/deportes/futbol-internacional/miguel-layun-revela-la-crisis-de-salud-mental-que-sufrio-en-el-sevilla-tuve-un-pensamiento-suicida/",
+      "fecha": "Fri, 04 Dec 2026 15:25:45 +0000",
+      "categoria": "Fútbol Internacional",
+      "resumen": "Miguel Layún rompe el silencio y revela la dura batalla contra la ansiedad que marcó su paso por el Sevilla."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Hansi Flick se pronuncia sobre las bajas del Barcelona: &#8220;No es una buena situación para nosotros&#8221;",
+      "link": "https://www.prensalibre.com/deportes/futbol-internacional/hansi-flick-se-pronuncia-sobre-las-bajas-del-barcelona-no-es-una-buena-situacion-para-nosotros/",
+      "fecha": "Fri, 04 Dec 2026 15:15:39 +0000",
+      "categoria": "Fútbol Internacional",
+      "resumen": "Hansi Flick pierde a Lamine Yamal hasta 2027, pero confía en la profundidad de su plantilla para mantener el ritmo."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Presunto ladrón de motocicletas muere quemado tras ser vapuleado en Patzicía",
+      "link": "https://www.prensalibre.com/guatemala/sucesos/presunto-ladron-de-motocicletas-muere-quemado-tras-ser-vapuleado-en-patzicia-breaking/",
+      "fecha": "Fri, 04 Dec 2026 15:15:09 +0000",
+      "categoria": "Sucesos",
+      "resumen": "Turba intercepta y lincha a presunto ladrón de motocicletas en Patzicía, Chimaltenango."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Trabajar más, comer menos y aplazar proyectos: cinco hallazgos sobre los sacrificios de los guatemaltecos para pagar su vivienda",
+      "link": "https://www.prensalibre.com/economia/trabajar-mas-comer-menos-y-aplazar-proyectos-cinco-hallazgos-sobre-los-sacrificios-de-los-guatemaltecos-para-pagar-su-vivienda/",
+      "fecha": "Fri, 04 Dec 2026 15:00:00 +0000",
+      "categoria": "Economía",
+      "resumen": "El 86.6% de las personas encuestadas en Guatemala ha hecho al menos un sacrificio para afrontar los costos de vivienda, según una investigación de Hábitat para la Humanidad que evidencia cómo tener un hogar puede comprometer la alimentación, la salud, el descanso y los proyectos de vida."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Entre frío y calor: así serán las condiciones del clima en Guatemala este fin de semana del 5 y 6 de diciembre",
+      "link": "https://www.prensalibre.com/guatemala/comunitario/entre-frio-y-calor-asi-seran-las-condiciones-del-clima-en-guatemala-este-fin-de-semana-del-5-y-6-de-diciembre-breaking/",
+      "fecha": "Fri, 04 Dec 2026 14:26:19 +0000",
+      "categoria": "Comunitario",
+      "resumen": "El Insivumeh informó cuáles serán las temperaturas mínimas en la capital y las máximas en las distintas regiones de Guatemala este fin de semana."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Russell Brand apela su condena por abuso sexual y busca revertir su condena",
+      "link": "https://www.prensalibre.com/vida/escenario/russell-brand-apela-su-condena-por-abuso-sexual-y-busca-revertir-su-condena/",
+      "fecha": "Fri, 04 Dec 2026 13:46:31 +0000",
+      "categoria": "Escenario",
+      "resumen": "El actor británico trata de evitar, por medio de recursos legales, pasar 10 años en prisión."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Depresión navideña: cuando la obligación de ser feliz en fiestas pesa demasiado",
+      "link": "https://www.prensalibre.com/vida/salud-y-familia/depresion-navidena-cuando-la-obligacion-de-ser-feliz-en-fiestas-pesa-demasiado/",
+      "fecha": "Fri, 04 Dec 2026 12:00:00 +0000",
+      "categoria": "Salud y Familia",
+      "resumen": "Diciembre impone sonrisas y compromisos, pero, entre luces y villancicos, millones de personas experimentan ansiedad, melancolía y agobio."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Estas son las 25 plazas que consiguió el tiro de Guatemala para los Juegos Panamericanos de Lima 2027",
+      "link": "https://www.prensalibre.com/deportes/deporte-nacional/estas-son-las-25-plazas-que-consiguio-el-tiro-de-guatemala-para-los-juegos-panamericanos-de-lima-2027-breaking/",
+      "fecha": "Fri, 04 Dec 2026 10:00:00 +0000",
+      "categoria": "Deporte Nacional",
+      "resumen": "El tiro guatemalteco cerró su participación en Lima 2026 con cinco medallas y una clasificación de 25 plazas que serán distribuidas entre las modalidades de pistola, rifle y escopeta."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Cuatro de los 16 municipios de Chimaltenango concentran más de tres cuartas partes de los homicidios en el departamento",
+      "link": "https://www.prensalibre.com/guatemala/justicia/cuatro-de-los-16-municipios-de-chimaltenango-concentran-mas-de-tres-cuartas-partes-de-los-homicidios-en-el-departamento/",
+      "fecha": "Fri, 04 Dec 2026 10:00:00 +0000",
+      "categoria": "Guatemala",
+      "resumen": "Cuatro municipios concentran más del 76% de los homicidios del departamento, donde las autoridades documentan la actividad criminal de pandillas desde hace una década."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Prensa Libre abre la convocatoria para el concurso de nacimientos 2026",
+      "link": "https://www.prensalibre.com/vida/salud-y-familia/prensa-libre-abre-la-convocatoria-para-el-concurso-de-nacimientos-2026/",
+      "fecha": "Fri, 04 Dec 2026 10:00:00 +0000",
+      "categoria": "Salud y Familia",
+      "resumen": "El nacimiento elaborado por su familia podría aparecer en la foto de portada de la edición impresa de este rotativo el día de Nochebuena. Aquí le decimos cómo participar."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "¿Cuánto dinero en efectivo circulará en la economía por el pago del aguinaldo y las fiestas de fin de año?",
+      "link": "https://www.prensalibre.com/economia/cuanto-dinero-en-efectivo-circulara-en-la-economia-por-el-pago-del-aguinaldo-y-las-fiestas-de-fin-de-ano/",
+      "fecha": "Fri, 04 Dec 2026 10:00:00 +0000",
+      "categoria": "Economía",
+      "resumen": "El Banco de Guatemala (Banguat) comenzó, esta semana, con la inyección adicional de Q7 mil millones en efectivo a la economía del país, con lo que la masa monetaria alcanzará los Q122 mil millones, según una fuente oficial."
+    },
     {
       "fuente": "Prensa Libre",
       "titulo": "El proceso electoral de 2027 &#8220;puede tornarse muy violento&#8221;, advierte exministro de Gobernación",
@@ -689,110 +793,6 @@
       "fecha": "Thu, 03 Dec 2026 01:14:12 +0000",
       "categoria": "Internacional",
       "resumen": "Autoridades mexicanas detuvieron a Óscar Jiménez, alias “Tagayas”, señalado como líder de sicarios del CJNG y operador de una red de fraude."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Guastatoya vs. Xelajú MC EN VIVO: siga el minuto a minuto de los cuartos de final del Apertura 2026",
-      "link": "https://www.prensalibre.com/deportes/futbol-nacional/guastatoya-vs-xelaju-mc-en-vivo-siga-el-minuto-a-minuto-de-los-cuartos-de-final-del-apertura-2026/",
-      "fecha": "Thu, 03 Dec 2026 01:00:00 +0000",
-      "categoria": "Fútbol Nacional",
-      "resumen": "Guastatoya y Xelajú MC abren esta noche los cuartos de final del Apertura 2026 en busca de tomar ventaja en la serie."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "CC suspende avalúos de terrenos en Antigua Guatemala y advierte a la comuna que no modifique la norma",
-      "link": "https://www.prensalibre.com/guatemala/justicia/cc-suspende-avaluos-de-terrenos-en-antigua-guatemala-y-advierte-a-la-comuna-que-no-modifique-la-norma-breaking/",
-      "fecha": "Thu, 03 Dec 2026 00:50:02 +0000",
-      "categoria": "Justicia",
-      "resumen": "La CC suspendió los nuevos valores de referencia de los terrenos en Antigua Guatemala y ordenó a la Municipalidad abstenerse de reformar o derogar la norma."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "MP pide retirar la inmunidad a Alejandro Giammattei por caso de inmuebles valorados en más de Q68 millones",
-      "link": "https://www.prensalibre.com/guatemala/justicia/mp-pide-retirar-la-inmunidad-a-alejandro-giammattei-por-caso-de-inmuebles-valorados-en-mas-de-q68-millones-breaking/",
-      "fecha": "Thu, 03 Dec 2026 00:23:34 +0000",
-      "categoria": "Justicia",
-      "resumen": "El MP solicita retirar la inmunidad al expresidente y diputado al Parlacen Alejandro Giammattei por pesquisas relacionadas con cinco inmuebles valorados en más de Q68 millones."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "La hija del tirador entre las víctimas: lo que se sabe de los tiroteos ocurridos en Nueva Jersey",
-      "link": "https://www.prensalibre.com/internacional/la-hija-del-tirador-entre-las-victimas-lo-que-se-sabe-de-los-tiroteos-ocurridos-en-nueva-jersey/",
-      "fecha": "Wed, 02 Dec 2026 23:42:07 +0000",
-      "categoria": "Internacional",
-      "resumen": "Una serie de tiroteos se registraron en diferentes zonas de Nueva Jersey y han dejado un saldo de dos menores y un policía fallecidos."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Caso “Okari Spa”: MP investiga a presunta organización vinculada con la explotación sexual y el lavado de dinero",
-      "link": "https://www.prensalibre.com/guatemala/justicia/caso-okari-spa-mp-investiga-a-presunta-organizacion-vinculada-con-la-explotacion-sexual-y-el-lavado-de-dinero-breaking/",
-      "fecha": "Wed, 02 Dec 2026 23:31:37 +0000",
-      "categoria": "Justicia",
-      "resumen": "El MP efectuó 10 allanamientos y coordinó cinco capturas por una investigación de trata de personas vinculada con establecimientos denominados “Okari Spa”."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Nuevos hallazgos en El Mirador, Petén: escalinata, mascarones, vasijas y muros cuentan una nueva historia",
-      "link": "https://www.prensalibre.com/vida/escenario/nuevos-hallazgos-en-el-mirador-peten-escalinata-mascarones-vasijas-y-muros-cuentan-una-nueva-historia/",
-      "fecha": "Wed, 02 Dec 2026 22:35:35 +0000",
-      "categoria": "Escenario",
-      "resumen": "Las excavaciones en el edificio 316 aportan nuevas pistas sobre la arquitectura maya y los espacios donde los mayas celebraban sus rituales."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Canadá ofrece dos visas a los guatemaltecos, una de pago y otra gratuita: seis claves sobre sus costos, vigencia y restricciones",
-      "link": "https://www.prensalibre.com/economia/canada-ofrece-dos-visas-a-los-guatemaltecos-una-de-pago-y-otra-gratuita-seis-claves-sobre-sus-costos-vigencia-y-restricciones/",
-      "fecha": "Wed, 02 Dec 2026 22:09:56 +0000",
-      "categoria": "Economía",
-      "resumen": "La visa de visitante puede tener una vigencia de hasta 10 años, mientras que la de tránsito es gratuita y permite escalas aéreas de hasta 48 horas. Estas son sus principales diferencias, costos y condiciones de uso."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Grupo AG se expande en la región e invierte US$70 millones en planta productora de varilla de acero en Costa Rica y otros activos",
-      "link": "https://www.prensalibre.com/economia/grupo-ag-se-expande-en-la-region-e-invierte-us70-millones-en-planta-productora-de-varilla-de-acero-en-costa-rica-y-otros-activos/",
-      "fecha": "Wed, 02 Dec 2026 22:02:10 +0000",
-      "categoria": "Economía",
-      "resumen": "La compañía guatemalteca califica la adquisición como estratégica, ya que le abre oportunidades de expansión en otros mercados regionales, entre ellos los países del Caribe por las opciones de salida de exportaciones por los puertos del Atlántico."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Operativos por temporada navideña: decomisan 11 quintales de musgo y pashte blanco en mercado de Quetzaltenango",
-      "link": "https://www.prensalibre.com/guatemala/justicia/operativos-por-temporada-navidena-decomisan-11-quintales-de-musgo-y-pashte-blanco-en-mercado-de-quetzaltenango/",
-      "fecha": "Wed, 02 Dec 2026 22:00:56 +0000",
-      "categoria": "Justicia",
-      "resumen": "Autoridades decomisan 11 quintales de musgo verde y pashte blanco, utilizados para elaborar adornos navideños, durante un operativo en el mercado La Democracia, Quetzaltenango."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Yamal y Raphinha lideran la victoria del Barcelona ante el Atlético de Madrid: así fueron los goles del triunfo",
-      "link": "https://www.prensalibre.com/deportes/futbol-internacional/yamal-y-raphinha-lideran-la-victoria-del-barcelona-ante-el-atletico-de-madrid-asi-fueron-los-goles-del-triunfo/",
-      "fecha": "Wed, 02 Dec 2026 21:54:33 +0000",
-      "categoria": "Fútbol Internacional",
-      "resumen": "El Barcelona golpea al Atlético y fortalece su liderato con una victoria clave en la lucha por el título."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Los daños que dejó la tormenta en California y qué otras zonas en EE. UU. están en riesgo",
-      "link": "https://www.prensalibre.com/internacional/los-danos-que-dejo-la-tormenta-en-california-y-que-otras-zonas-en-ee-uu-estan-en-riesgo/",
-      "fecha": "Wed, 02 Dec 2026 21:54:18 +0000",
-      "categoria": "Internacional",
-      "resumen": "Las autoridades de EE. UU. han informado que la tormenta que dejó varios daños en California se desplazará a otras zonas en los próximos días."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Spotify Wrapped 2026: paso a paso para ver qué fue lo mejor del año y las canciones que más escuchó",
-      "link": "https://www.prensalibre.com/vida/escenario/spotify-wrapped-2026-paso-a-paso-para-ver-que-fue-lo-mejor-del-ano-y-las-canciones-que-mas-escucho/",
-      "fecha": "Wed, 02 Dec 2026 21:48:43 +0000",
-      "categoria": "Escenario",
-      "resumen": "Algunos podrán confirmar lo que ya sospechan, pero otros se sorprenderán de con qué frecuencia escucharon a sus artistas favoritos y las canciones que marcaron su año."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Mourinho celebra la goleada del Real Madrid, pero vuelve a cargar contra el arbitraje: &#8220;Hay gatos escondidos&#8221;",
-      "link": "https://www.prensalibre.com/deportes/futbol-internacional/mourinho-celebra-la-goleada-del-real-madrid-pero-vuelve-a-cargar-contra-el-arbitraje-hay-gatos-escondidos/",
-      "fecha": "Wed, 02 Dec 2026 21:48:03 +0000",
-      "categoria": "Fútbol Internacional",
-      "resumen": "Mourinho elogia la sólida actuación del Real Madrid tras la goleada ante la Real Sociedad y vuelve a cargar contra el arbitraje por la expulsión de Bellingham."
     }
   ]
 }
