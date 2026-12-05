@@ -1,7 +1,191 @@
 {
-  "actualizado": "2026-12-04T23:42:24.924Z",
+  "actualizado": "2026-12-05T07:00:02.130Z",
   "total": 99,
   "noticias": [
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Mixco destinó Q43.4 millones a su club de fútbol y enfrenta deudas",
+      "link": "https://www.prensalibre.com/guatemala/mixco-destino-q43-4-millones-a-su-club-de-futbol-y-enfrenta-deudas/",
+      "fecha": "Sat, 05 Dec 2026 06:12:00 +0000",
+      "categoria": "Guatemala",
+      "resumen": "Pese a deudas con el Seguro Social y el suministro eléctrico, la administración de Neto Bran mantiene apoyo a equipo de futbol."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Guatemala, a un paso del grado de inversión: qué necesita el país para mejorar su calificación crediticia",
+      "link": "https://www.prensalibre.com/economia/guatemala-a-un-paso-del-grado-de-inversion-que-necesita-el-pais-para-mejorar-su-calificacion-crediticia/",
+      "fecha": "Sat, 05 Dec 2026 06:10:00 +0000",
+      "categoria": "Economía",
+      "resumen": "Guatemala cuenta con estabilidad macroeconómica y un bajo nivel de endeudamiento, pero necesita aumentar la inversión en infraestructura y desarrollo social para alcanzar el grado de inversión."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "En el País Vasco",
+      "link": "https://www.prensalibre.com/opinion/caricatura/en-el-pais-vasco/",
+      "fecha": "Sat, 05 Dec 2026 06:06:00 +0000",
+      "categoria": "Caricatura",
+      "resumen": "Caricatura de Fo"
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Cada quien llevando agua para su molino",
+      "link": "https://www.prensalibre.com/opinion/editorial/cada-quien-llevando-agua-para-su-molino/",
+      "fecha": "Sat, 05 Dec 2026 06:05:00 +0000",
+      "categoria": "Editorial",
+      "resumen": "Los diputados se van de descanso y dejan pendiente la discusión que más importaba."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Lula busca recomponer las relaciones con Trump tras su reelección en Brasil, pero plantea una condición a Estados Unidos",
+      "link": "https://www.prensalibre.com/internacional/lula-busca-recomponer-las-relaciones-con-trump-tras-su-reeleccion-en-brasil-pero-plantea-una-condicion-a-estados-unidos/",
+      "fecha": "Sat, 05 Dec 2026 06:05:00 +0000",
+      "categoria": "Internacional",
+      "resumen": "Brasil pide restituir la visa de su embajadora en Washington antes de aceptar al candidato de Donald Trump para representar a Estados Unidos en Brasil."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Al ocuparme en planificar reduzco imprevistos",
+      "link": "https://www.prensalibre.com/opinion/columnasdiarias/al-ocuparme-en-planificar-reduzco-imprevistos/",
+      "fecha": "Sat, 05 Dec 2026 06:04:00 +0000",
+      "categoria": "Columnas Diarias",
+      "resumen": "El que tomó el debido tiempo en planificar logró metas que gratificarán toda la vida."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "&#8220;Ad limina apostolorum&#8221;",
+      "link": "https://www.prensalibre.com/opinion/columnasdiarias/ad-limina-apostolorum-2/",
+      "fecha": "Sat, 05 Dec 2026 06:03:00 +0000",
+      "categoria": "Columnas Diarias",
+      "resumen": "La embajada de Guatemala ante la Santa Sede facilitó otros aspectos para la realización de la visita."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "¿Quién defiende el futuro del planeta?",
+      "link": "https://www.prensalibre.com/opinion/columnasdiarias/quien-defiende-el-futuro-del-planeta/",
+      "fecha": "Sat, 05 Dec 2026 06:02:00 +0000",
+      "categoria": "Columnas Diarias",
+      "resumen": "El dinero habla, mientras el tiempo se nos acaba."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "De quienes nos cambian la vida",
+      "link": "https://www.prensalibre.com/opinion/columnasdiarias/de-quienes-nos-cambian-la-vida/",
+      "fecha": "Sat, 05 Dec 2026 06:01:00 +0000",
+      "categoria": "Columnas Diarias",
+      "resumen": "La satisfacción de Guillermo por el feliz encuentro y potencial solución a mi problema, fue evidente."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Guatemala puede ser el hub de IA de la región, pero la ventana no será eterna",
+      "link": "https://www.prensalibre.com/opinion/plumas-invitadas/guatemala-puede-ser-el-hub-de-ia-de-la-region-pero-la-ventana-no-sera-eterna/",
+      "fecha": "Sat, 05 Dec 2026 06:01:00 +0000",
+      "categoria": "Plumas invitadas",
+      "resumen": "El mundo ya apostó por la inteligencia artificial y la región todavía no tiene un centro de gravedad. Guatemala puede serlo."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Cuando la basura revela el fracaso del Estado",
+      "link": "https://www.prensalibre.com/opinion/plumas-invitadas/cuando-la-basura-revela-el-fracaso-del-estado/",
+      "fecha": "Sat, 05 Dec 2026 06:00:00 +0000",
+      "categoria": "Plumas invitadas",
+      "resumen": "La basura se convierte así en un espejo de las profundas desigualdades."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Qué hay detrás del auge de los restaurantes de carnes a la parrilla en Corea del Norte de los que se regodea el hermético régimen",
+      "link": "https://www.prensalibre.com/economia/bbc-news-mundo-economia/que-hay-detras-del-auge-de-los-restaurantes-de-carnes-a-la-parrilla-en-corea-del-norte-de-los-que-se-regodea-el-hermetico-regimen/",
+      "fecha": "Sat, 05 Dec 2026 05:01:25 +0000",
+      "categoria": "BBC News Mundo",
+      "resumen": "La proliferación de nuevos restaurantes de parrillada evidencia el auge de la clase consumidora en Corea del Norte. Pero, ¿de dónde viene esa prosperidad?"
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "El bienestar de las nuevas generaciones es una responsabilidad compartida",
+      "link": "https://www.prensalibre.com/economia/vida-empresarial/el-bienestar-de-las-nuevas-generaciones-es-una-responsabilidad-compartida/",
+      "fecha": "Sat, 05 Dec 2026 03:53:19 +0000",
+      "categoria": "Vida Empresarial",
+      "resumen": "El Grupo Financiero Bantrab realizó la primera edición de Bantrab Summit 2026, bajo el concepto “El futuro se entrena hoy”, donde presentaron soluciones financieras, herramientas y oportunidades de desarrollo personal y profesional; una alianza estratégica que impulsará habilidades para la vida y el emprendimiento juvenil; y productos financieros para los fanáticos del deporte."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Quema del Diablo: Conred emite recomendaciones para evitar incidentes y tragedias este 7 de diciembre",
+      "link": "https://www.prensalibre.com/guatemala/comunitario/quema-del-diablo-conred-emite-recomendaciones-para-evitar-incidentes-y-tragedias-este-7-de-diciembre-breaking/",
+      "fecha": "Sat, 05 Dec 2026 02:19:46 +0000",
+      "categoria": "Comunitario",
+      "resumen": "La Conred insta a la población a tomar medidas preventivas durante la quema del Diablo, el 7 de diciembre, para evitar emergencias y reducir la contaminación ambiental."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "&#8220;Los riesgos son bastantes&#8221;: nueve días de búsqueda en el lago de Atitlán con drones, buzos y perros, sin hallar a dos desaparecidos",
+      "link": "https://www.prensalibre.com/guatemala/comunitario/los-riesgos-son-bastantes-nueve-dias-de-busqueda-en-el-lago-de-atitlan-con-drones-buzos-y-perros-sin-hallar-a-dos-desaparecidos/",
+      "fecha": "Sat, 05 Dec 2026 02:18:44 +0000",
+      "categoria": "Comunitario",
+      "resumen": "Tras nueve días de búsqueda, los Bomberos Voluntarios aún no localizan a un turista extranjero desaparecido en San Pedro La Laguna y buscan a otro hombre en Santa Cruz La Laguna, Sololá."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Qué hay detrás de la nueva fábrica de chips que Trump inauguró en Arizona",
+      "link": "https://www.prensalibre.com/internacional/que-hay-detras-de-la-nueva-fabrica-de-chips-que-trump-inauguro-en-arizona/",
+      "fecha": "Sat, 05 Dec 2026 02:01:50 +0000",
+      "categoria": "Internacional",
+      "resumen": "Trump participó en el inicio de una nueva fase de la planta de TSMC en Arizona, en medio de las controversias que rodean al fabricante de chips Nvidia."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Emetra prevé reducir los congestionamientos en la calzada Roosevelt con una central de transferencia en Mixco",
+      "link": "https://www.prensalibre.com/guatemala/comunitario/emetra-preve-reducir-los-congestionamientos-en-la-calzada-roosevelt-con-una-central-de-transferencia-en-mixco-breaking/",
+      "fecha": "Sat, 05 Dec 2026 01:04:00 +0000",
+      "categoria": "Comunitario",
+      "resumen": "Emetra prevé que una central de transferencia en Mixco reduzca la circulación de entre 800 y mil unidades de transporte en la calzada Roosevelt durante las horas pico."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Por qué Bill Gates pide al Congreso de EE. UU. actuar con urgencia ante el avance de la IA",
+      "link": "https://www.prensalibre.com/internacional/por-que-bill-gates-pide-al-congreso-de-ee-uu-actuar-con-urgencia-ante-el-avance-de-la-ia/",
+      "fecha": "Sat, 05 Dec 2026 00:45:18 +0000",
+      "categoria": "Internacional",
+      "resumen": "Bill Gates considera urgente establecer límites a la inteligencia artificial y plantea siete medidas al Congreso de EE. UU. para reducir sus riesgos."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Renap afirma que denunció alteraciones de partidas de nacimiento antes de las capturas",
+      "link": "https://www.prensalibre.com/guatemala/renap-afirma-que-denuncio-alteraciones-de-partidas-de-nacimiento-antes-de-las-capturas/",
+      "fecha": "Sat, 05 Dec 2026 00:00:30 +0000",
+      "categoria": "Guatemala",
+      "resumen": "El Registro Nacional de las Personas indicó que su Inspectoría General atendió el caso y fue esa unidad la que presentó las denuncias ante el Ministerio Público."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Cerámica, textiles y accesorios: los productos artesanales guatemaltecos que ganan terreno en el exterior",
+      "link": "https://www.prensalibre.com/economia/ceramica-textiles-y-accesorios-los-productos-artesanales-guatemaltecos-que-ganan-terreno-en-el-exterior/",
+      "fecha": "Sat, 05 Dec 2026 00:00:00 +0000",
+      "categoria": "Economía",
+      "resumen": "Las exportaciones de vajilla y cerámica crecieron un 58.9%, mientras que la mantelería y los accesorios también registraron incrementos durante el 2026."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "&#8220;Rita&#8221; llega a la Sala de Cine del CCEG",
+      "link": "https://www.prensalibre.com/vida/escenario/rita-llega-a-la-sala-de-cine-del-cceg/",
+      "fecha": "Sat, 05 Dec 2026 00:00:00 +0000",
+      "categoria": "Escenario",
+      "resumen": "La cinta, que fue galardonada en el Fantastic Film Festival en 2024 y ha sido proyectada en diversos encuentros cinematográficos, se proyectará en el centro cultural."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Tres Maestros 100 Puntos que transforman la enseñanza de las matemáticas, la ciencia y el cuidado del medioambiente",
+      "link": "https://www.prensalibre.com/guatemala/comunitario/tres-maestros-100-puntos-que-transforman-la-ensenanza-de-las-matematicas-la-ciencia-y-el-cuidado-del-medioambiente/",
+      "fecha": "Sat, 05 Dec 2026 00:00:00 +0000",
+      "categoria": "Comunitario",
+      "resumen": "El premio Maestro 100 Puntos reconoció este año a 12 educadores, estas son tres de las propuestas ganadoras."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Jacob Hillhouse: el influencer detenido por el ICE por navegar con una balsa en un río de Los Ángeles",
+      "link": "https://www.prensalibre.com/internacional/jacob-hillhouse-el-influencer-detenido-por-el-ice-por-navegar-con-una-balsa-en-un-rio-de-los-angeles/",
+      "fecha": "Fri, 04 Dec 2026 22:55:43 +0000",
+      "categoria": "Internacional",
+      "resumen": "El ICE informó de la captura de un influencer canadiense por navegar en una balsa inflable por un río de Los Ángeles durante una tormenta."
+    },
     {
       "fuente": "Prensa Libre",
       "titulo": "Arévalo advierte ante la ONU sobre los riesgos para la democracia guatemalteca en vísperas del año electoral",
@@ -9,6 +193,22 @@
       "fecha": "Fri, 04 Dec 2026 22:48:52 +0000",
       "categoria": "Política",
       "resumen": "El presidente Bernardo Arévalo pidió a la ONU y a la comunidad internacional mantenerse vigilantes ante las elecciones generales del 2027 en Guatemala."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Wingston González recibe el Premio de Literaturas Indígenas de América en la FIL Guadalajara",
+      "link": "https://www.prensalibre.com/vida/escenario/wingston-gonzalez-recibe-el-premio-de-literaturas-indigenas-de-america/",
+      "fecha": "Fri, 04 Dec 2026 22:40:49 +0000",
+      "categoria": "Escenario",
+      "resumen": "El autor garífuna guatemalteco obtuvo la distinción gracias a su libro Yágütaguarügü / Un poquito más allá."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Se suma una nueva alternativa para el turismo",
+      "link": "https://www.prensalibre.com/economia/vida-empresarial/se-suma-una-nueva-alternativa-para-el-turismo/",
+      "fecha": "Fri, 04 Dec 2026 22:38:00 +0000",
+      "categoria": "Vida Empresarial",
+      "resumen": "El próximo 15 de diciembre, Ciudad Cayalá incorporará a su entorno que ya reúne restaurantes, comercios, actividades culturales y opciones de entretenimiento y recreación, a Marriott Guatemala City Cayalá, la oferta hotelera que busca atender tanto a quienes visitan Guatemala por negocios o turismo como a quienes desean disfrutar de sus espacios y propuestas gastronómicas."
     },
     {
       "fuente": "Prensa Libre",
@@ -593,206 +793,6 @@
       "fecha": "Thu, 03 Dec 2026 20:00:00 +0000",
       "categoria": "Fútbol Nacional",
       "resumen": "San Pedro, debutante en la Liga Nacional, recibe esta tarde a Mixco en la ida de los cuartos de final del Apertura 2026."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Las tecnológicas hacen un llamado urgente a favor de una seguridad avanzada ante la amenaza de la computación cuántica y la IA",
-      "link": "https://www.prensalibre.com/tecnologia-mig/bbc-news-mundo-tecnologia/las-tecnologicas-hacen-un-llamado-urgente-a-favor-de-una-seguridad-avanzada-ante-la-amenaza-de-la-computacion-cuantica-y-la-ia/",
-      "fecha": "Thu, 03 Dec 2026 18:54:55 +0000",
-      "categoria": "BBC News Mundo",
-      "resumen": "Los expertos explican cómo los avances en inteligencia artificial y computación cuántica podrían afectar a los sistemas de seguridad digital y qué medidas se están tomando para adaptarlos a las nuevas tecnologías."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Cámara Guatemalteca de Periodismo reconoce a Juan Francisco Monge Calderón y a comunicadores",
-      "link": "https://www.prensalibre.com/guatemala/comunitario/camara-guatemalteca-de-periodismo-reconoce-a-juan-francisco-monge-calderon-y-a-comunicadores/",
-      "fecha": "Thu, 03 Dec 2026 18:45:24 +0000",
-      "categoria": "Comunitario",
-      "resumen": "La distinción reconoce su trayectoria, el respaldo al periodismo nacional y su compromiso con la libertad de expresión y la búsqueda de la verdad. Además, se reconoció labor de los comunicadores Carolina González Merlo de Asturias y Kevin Gillermo Valenzuela Tábora."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "&#8220;Acabamos de empezar&#8221;: el video donde Bukele anuncia la toma de una central eléctrica y un cuartel en Haití",
-      "link": "https://www.prensalibre.com/internacional/acabamos-de-empezar-el-video-donde-bukele-anuncia-la-toma-de-una-central-electrica-y-un-cuartel-en-haiti/",
-      "fecha": "Thu, 03 Dec 2026 18:40:49 +0000",
-      "categoria": "Internacional",
-      "resumen": "Bukele compartió en sus redes un video de cómo las tropas de El Salvador toman una central eléctrica y un cuartel general en Carrefour, Haití."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Selección de Guatemala: cuándo, dónde y contra quién disputará su primer partido de 2027",
-      "link": "https://www.prensalibre.com/deportes/futbol-nacional/seleccion-de-guatemala-cuando-donde-y-contra-quien-disputara-su-primer-partido-de-2027/",
-      "fecha": "Thu, 03 Dec 2026 18:25:03 +0000",
-      "categoria": "Fútbol Nacional",
-      "resumen": "La Bicolor comenzará el 2027 con una exigente prueba ante México, como parte de su preparación para los compromisos oficiales del próximo año."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Muere Warren Buffett a los 96 años: cómo construyó su fortuna y por qué prometió donar el 99% de su patrimonio",
-      "link": "https://www.prensalibre.com/internacional/muere-warren-buffett-a-los-96-anos-como-construyo-su-fortuna-y-por-que-prometio-donar-el-99-de-su-patrimonio/",
-      "fecha": "Thu, 03 Dec 2026 18:05:00 +0000",
-      "categoria": "Internacional",
-      "resumen": "Berkshire Hathaway confirmó el fallecimiento del inversionista estadounidense Warren Buffett, cuya estrategia financiera a largo plazo y compromiso filantrópico marcaron su trayectoria empresarial."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Caso Los Calavera: discusión por escuchas telefónicas entrampa audiencia y denuncian a juez",
-      "link": "https://www.prensalibre.com/guatemala/justicia/caso-los-calavera-discusion-por-escuchas-telefonicas-entrampa-audiencia-y-denuncian-a-juez-breaking/",
-      "fecha": "Thu, 03 Dec 2026 17:56:58 +0000",
-      "categoria": "Justicia",
-      "resumen": "Juez rechaza nuevamente la actividad procesal defectuosa en el caso Los Calavera y se entrampa la audiencia de etapa intermedia."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Amarini Villatoro advierte a Alajuelense: &#8220;Para que el rival sea campeón tiene que romper nuestro invicto&#8221;",
-      "link": "https://www.prensalibre.com/deportes/futbol-internacional/amarini-villatoro-advierte-a-alajuelense-para-que-el-rival-sea-campeon-tiene-que-romper-nuestro-invicto/",
-      "fecha": "Thu, 03 Dec 2026 17:50:00 +0000",
-      "categoria": "Fútbol Internacional",
-      "resumen": "“Esto apenas es el medio tiempo”, afirma Villatoro tras un empate que deja abierta la final centroamericana 2026."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Jorge Castro buscará el título Mesoamericano ante el mexicano Ernesto Ruíz: cartelera y detalles de la velada",
-      "link": "https://www.prensalibre.com/deportes/deporte-nacional/jorge-castro-buscara-el-titulo-mesoamericano-ante-el-mexicano-ernesto-ruiz-cartelera-y-detalles-de-la-velada-breaking/",
-      "fecha": "Thu, 03 Dec 2026 17:45:00 +0000",
-      "categoria": "Deporte Nacional",
-      "resumen": "Con el título Mesoamericano supermosca en juego, Jorge \"El Corcel\" Castro enfrentará a Ernesto \"Pantera\" Ruíz en la pelea estelar de la velada de este sábado 5 de diciembre, que incluirá boxeo femenino y de talento joven."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Operación Enjambre: Por qué 13 funcionarios y exfuncionarios de México fueron capturados",
-      "link": "https://www.prensalibre.com/internacional/operacion-enjambre-por-que-13-funcionarios-y-exfuncionarios-de-mexico-fueron-capturados/",
-      "fecha": "Thu, 03 Dec 2026 17:35:50 +0000",
-      "categoria": "Internacional",
-      "resumen": "Las autoridades de México  informaron de la captura de 13 funcionarios y exfuncionarios, incluidos cuatro alcaldes."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Dos menores y dos adultos asesinados: la presunta pugna por tierras detrás de una emboscada en Zacapa durante el estado de Sitio",
-      "link": "https://www.prensalibre.com/guatemala/justicia/dos-menores-y-dos-adultos-asesinados-la-presunta-pugna-por-tierras-detras-de-una-emboscada-en-zacapa-durante-el-estado-de-sitio/",
-      "fecha": "Thu, 03 Dec 2026 17:30:04 +0000",
-      "categoria": "Guatemala",
-      "resumen": "La PNC identificó a las cuatro víctimas mortales del ataque contra una familia en Zacapa, mientras el MP investiga una posible disputa por tierras como móvil del crimen."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Congreso sesiona para conocer objeciones al presupuesto nacional del 2027",
-      "link": "https://www.prensalibre.com/guatemala/politica/congreso-sesiona-para-conocer-objeciones-al-presupuesto-nacional-del-2027/",
-      "fecha": "Thu, 03 Dec 2026 17:18:13 +0000",
-      "categoria": "Guatemala",
-      "resumen": "El Organismo Legislativo recibió 34 objeciones contra el presupuesto y el pleno limitó a cinco minutos por diputado el tiempo para que los legisladores argumenten sobre el tema."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Aguilar Batres y Periférico: cuándo se habilitará el paso y cuáles fueron los trabajos de mitigación",
-      "link": "https://www.prensalibre.com/guatemala/comunitario/aguilar-batres-y-periferico-cuando-se-habilitara-el-paso-y-cuales-fueron-los-trabajos-de-mitigacion-breaking/",
-      "fecha": "Thu, 03 Dec 2026 16:34:08 +0000",
-      "categoria": "Comunitario",
-      "resumen": "Covial informó sobre las fechas de habilitación de carriles de la calzada Aguilar Batres y el Anillo Periférico, tras los trabajos en el puente."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "&#8220;Un misterio casi místico&#8221;: los significados ocultos de &#8220;La gran ola&#8221;, la icónica obra de Hokusai",
-      "link": "https://www.prensalibre.com/internacional/bbc-news-mundo-internacional/un-misterio-casi-mistico-los-significados-ocultos-de-la-gran-ola-la-iconica-obra-de-hokusai/",
-      "fecha": "Thu, 03 Dec 2026 16:24:22 +0000",
-      "categoria": "BBC News Mundo",
-      "resumen": "Las otras estampas que Hokusai dedicó al monte Fuji ofrecen pistas para entender el papel de la montaña y de los remeros que luchan contra el oleaje en su obra más célebre."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Elisa Fuentes renuncia a la selección femenina de Guatemala y cuestiona las condiciones del futbol nacional",
-      "link": "https://www.prensalibre.com/deportes/futbol-nacional/elisa-fuentes-renuncia-a-la-seleccion-femenina-de-guatemala-y-cuestiona-las-condiciones-del-futbol-nacional/",
-      "fecha": "Thu, 03 Dec 2026 16:12:37 +0000",
-      "categoria": "Fútbol Nacional",
-      "resumen": "La mediocampista Elisa Fuentes anuncia su salida de la Selección de Guatemala y denuncia deficiencias que, según afirma, frenan el crecimiento del futbol femenino."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Dónde irá a parar la herencia de más de US$150.000 millones que dejó Warren Buffett",
-      "link": "https://www.prensalibre.com/economia/bbc-news-mundo-economia/donde-ira-a-parar-la-herencia-de-mas-de-us150-000-millones-que-dejo-warren-buffett/",
-      "fecha": "Thu, 03 Dec 2026 16:07:45 +0000",
-      "categoria": "BBC News Mundo",
-      "resumen": "Buffett deja una fortuna estimada en US$157.000 millones y sus tres hijos heredarán solo una fracción."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Metro Surge: 64% de migrantes detenidos en Minnesota no tenían antecedentes, revela investigación",
-      "link": "https://www.prensalibre.com/internacional/metro-surge-64-de-migrantes-detenidos-en-minnesota-no-tenian-antecedentes-revela-investigacion/",
-      "fecha": "Thu, 03 Dec 2026 15:59:32 +0000",
-      "categoria": "Internacional",
-      "resumen": "Una investigación señala que la mayoría de migrantes detenidos en el operativo Metro Surge, en Minnesota, fueron presionados a salir voluntariamente de EE. UU."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Caso COG: José Alejandro Barrondo afirma que un arraigo le impide viajar a una competencia en Puerto Rico",
-      "link": "https://www.prensalibre.com/deportes/deporte-nacional/caso-cog-jose-alejandro-barrondo-afirma-que-un-arraigo-le-impide-viajar-a-una-competencia-en-puerto-rico/",
-      "fecha": "Thu, 03 Dec 2026 15:38:14 +0000",
-      "categoria": "Deporte Nacional",
-      "resumen": "El marchista olímpico pide a las autoridades que aclaren si podrá continuar con su calendario de competencias rumbo a los Juegos Panamericanos del 2027 y niega haber sido designado vocal interino del COG."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Lamine Yamal sufre una lesión muscular: estos son los partidos que se perderá y la posible fecha de su regreso",
-      "link": "https://www.prensalibre.com/deportes/futbol-internacional/lamine-yamal-sufre-una-lesion-muscular-estos-son-los-partidos-que-se-perdera-y-la-posible-fecha-de-su-regreso/",
-      "fecha": "Thu, 03 Dec 2026 15:15:00 +0000",
-      "categoria": "Fútbol Internacional",
-      "resumen": "El conjunto azulgrana afronta el cierre del año sin una de sus principales figuras: Lamine Yamal estará de baja hasta enero."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Capturan a presunto “tirador” del Barrio 18 señalado de atacar a investigadores de la PNC en Palencia",
-      "link": "https://www.prensalibre.com/guatemala/justicia/capturan-a-presunto-tirador-del-barrio-18-senalado-de-atacar-a-investigadores-de-la-pnc-en-palencia-breaking/",
-      "fecha": "Thu, 03 Dec 2026 15:11:12 +0000",
-      "categoria": "Justicia",
-      "resumen": "En Palencia fue capturado un sospechoso de atacar a balazos a investigadores de la PNC. Uno de ellos resultó herido."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "¿Páginas web gratis en Guatemala? Así funciona el programa respaldado por Mineco, Intecap y la Embajada de España",
-      "link": "https://www.prensalibre.com/economia/paginas-web-gratis-en-guatemala-asi-funciona-el-programa-respaldado-por-mineco-intecap-y-la-embajada-de-espana/",
-      "fecha": "Thu, 03 Dec 2026 15:00:00 +0000",
-      "categoria": "Economía",
-      "resumen": "Sin necesidad de saber programación, el emprendedor puede crear una tienda virtual gratuita, recibir pagos en línea y gestionar envíos mediante Correos de Guatemala. Conozca cómo funciona el Plan Nacional Pyme de Inteligencia Artificial y Comercio Electrónico."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Hallazgo arqueológico en Petén: descubren tumbas, ofrendas de jade y restos óseos en La Honradez y Chochkitam",
-      "link": "https://www.prensalibre.com/vida/escenario/hallazgo-arqueologico-en-peten-descubren-tumbas-ofrendas-de-jade-y-restos-oseos-en-la-honradez-y-chochkitam-breaking/",
-      "fecha": "Thu, 03 Dec 2026 14:01:49 +0000",
-      "categoria": "Escenario",
-      "resumen": "Arqueólogos descubrieron tumbas reales y un depósito ritual con restos óseos, entre otros hallazgos, en los sitios arqueológicos La Honradez y Chochkitam, en Petén."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Capturan a hombre con droga y más de Q14 mil durante operativo en la zona 4 capitalina",
-      "link": "https://www.prensalibre.com/guatemala/justicia/capturan-a-hombre-con-droga-y-mas-de-q14-mil-durante-operativo-en-la-zona-4-capitalina-breaking/",
-      "fecha": "Thu, 03 Dec 2026 13:07:52 +0000",
-      "categoria": "Justicia",
-      "resumen": "Capturan a un hombre y le decomisan droga y dinero en efectivo durante operativo en la zona 4 de la capital."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "El monje budista que entrenó a ratas &#8220;superestrella&#8221; para detectar minas terrestres",
-      "link": "https://www.prensalibre.com/internacional/bbc-news-mundo-internacional/el-monje-budista-que-entreno-a-ratas-superestrella-para-detectar-minas-terrestres/",
-      "fecha": "Thu, 03 Dec 2026 10:42:57 +0000",
-      "categoria": "BBC News Mundo",
-      "resumen": "Su afición infantil por los roedores lo llevó a la idea de entrenar ratas para que detectaran minas terrestres ocultas que quedaban tras las guerras."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Cuentacuentos en las Noches de Luna del zoológico La Aurora",
-      "link": "https://www.prensalibre.com/vida/escenario/cuentacuentos-en-las-noches-de-luna-del-zoologico-la-aurora/",
-      "fecha": "Thu, 03 Dec 2026 10:00:00 +0000",
-      "categoria": "Escenario",
-      "resumen": "Al atractivo de la observación nocturna de animales se unen interesantes relatos en esta actividad propiciada por la editorial Piedrasanta."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Ataque contra centro nocturno en Guatemala: la pugna entre la MS, el Barrio 18 y los Caradura por el control del narcomenudeo",
-      "link": "https://www.prensalibre.com/guatemala/justicia/ataque-contra-le-club-guatemala-la-pugna-entre-la-ms-el-barrio-18-y-los-caradura-por-el-control-del-narcomenudeo/",
-      "fecha": "Thu, 03 Dec 2026 10:00:00 +0000",
-      "categoria": "Guatemala",
-      "resumen": "La pugna por el narcomenudeo estaría detrás de los ataques contra Zoho y Le Club. Entre las víctimas figura una mujer embarazada cuyo bebé sobrevivió a la agresión."
     }
   ]
 }
