@@ -1,7 +1,191 @@
 {
-  "actualizado": "2026-12-06T13:05:24.111Z",
+  "actualizado": "2026-12-06T21:41:53.640Z",
   "total": 99,
   "noticias": [
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Operación Palito de Carne: quién es el piloto que lanzó panfletos antigubernamentales sobre Cuba",
+      "link": "https://www.prensalibre.com/internacional/operacion-palito-de-carne-quien-es-el-piloto-que-lanzo-panfletos-antigubernamentales-sobre-cuba/",
+      "fecha": "Sun, 06 Dec 2026 21:31:41 +0000",
+      "categoria": "Internacional",
+      "resumen": "El Ministerio de las Fuerzas Armadas Revolucionarias de Cuba precisó que la avioneta sobrevoló La Habana y \"lanzó volantes de propaganda anticubana\"."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "LaLiga: así marcha la tabla de posiciones tras la victoria del Barça y el empate del Real Madrid",
+      "link": "https://www.prensalibre.com/deportes/futbol-internacional/laliga-asi-marcha-la-tabla-de-posiciones-tras-la-victoria-del-barca-y-el-empate-del-real-madrid-breaking/",
+      "fecha": "Sun, 06 Dec 2026 21:29:48 +0000",
+      "categoria": "Fútbol Internacional",
+      "resumen": "La jornada 15 del torneo español dejó al Barcelona con ocho puntos de ventaja sobre el Real Madrid y al Atlético en la tercera casilla a tres unidades de los merengues."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Mourinho avala la roja a Tchouaméni y cuestiona el criterio del VAR con el Real Madrid",
+      "link": "https://www.prensalibre.com/deportes/futbol-internacional/mourinho-avala-la-roja-a-tchouameni-y-cuestiona-el-criterio-del-var-con-el-real-madrid-breaking/",
+      "fecha": "Sun, 06 Dec 2026 21:16:30 +0000",
+      "categoria": "Fútbol Internacional",
+      "resumen": "Tras el 1-1 ante el Athletic Club, el técnico portugués consideró justa la expulsión en San Mamés y recordó dos jugadas ante el Elche en las que, a su juicio, debió intervenir el mismo videoárbitro."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "José Marcos Izaguirre: El hondureño baleado por el ICE en Texas que permanece en estado crítico",
+      "link": "https://www.prensalibre.com/internacional/jose-marcos-izaguirre-el-hondureno-baleado-por-el-ice-en-texas-que-permanece-en-estado-critico/",
+      "fecha": "Sun, 06 Dec 2026 20:09:54 +0000",
+      "categoria": "Internacional",
+      "resumen": "El migrante hondureño es el tercero que recibe un disparo de un agente migratorio en Texas en los últimos tres meses, por lo que su caso ha desatado una ola de rechazo."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Casi 7 mil casos de sarampión en EE. UU.: por qué los CDC prevén más contagios durante las vacaciones",
+      "link": "https://www.prensalibre.com/vida/salud-y-familia/casi-7-mil-casos-de-sarampion-en-ee-uu-por-que-los-cdc-preven-mas-contagios-durante-las-vacaciones/",
+      "fecha": "Sun, 06 Dec 2026 20:04:38 +0000",
+      "categoria": "Salud y Familia",
+      "resumen": "La alerta de los CDC sobre el aumento de casos de sarampión en EE. UU., dirigida a profesionales de la salud, advierte también sobre los riesgos para las mujeres embarazadas."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Otro hecho de violencia deja dos muertos en Zacapa pese al estado de Sitio y los operativos militares",
+      "link": "https://www.prensalibre.com/guatemala/justicia/otro-hecho-de-violencia-deja-dos-muertos-en-zacapa-pese-al-estado-de-sitio-y-los-operativos-militares-breaking/",
+      "fecha": "Sun, 06 Dec 2026 19:26:30 +0000",
+      "categoria": "Guatemala",
+      "resumen": "Mientras el Ejército informa sobre operativos de seguridad en Zacapa, hallan a dos hombres muertos a balazos en Gualán, en medio de la vigencia del estado de Sitio."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Un limoncello envenenado mató a mi hija; dos años después, sigo luchando por la justicia",
+      "link": "https://www.prensalibre.com/internacional/bbc-news-mundo-internacional/un-limoncello-envenenado-mato-a-mi-hija-dos-anos-despues-sigo-luchando-por-la-justicia/",
+      "fecha": "Sun, 06 Dec 2026 19:25:56 +0000",
+      "categoria": "BBC News Mundo",
+      "resumen": "El padre de Greta Otteson sigue buscando respuestas dos años después de que una bebida que contenía metanol envenenara a su hija y a su prometido."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Kelly Osbourne recuerda a Ozzy con una carta: “Siempre serás mi héroe”",
+      "link": "https://www.prensalibre.com/vida/escenario/kelly-osbourne-recuerda-a-ozzy-con-una-carta-siempre-seras-mi-heroe/",
+      "fecha": "Sun, 06 Dec 2026 19:17:26 +0000",
+      "categoria": "Escenario",
+      "resumen": "Kelly Osbourne le dedica una carta a su padre, Ozzy Osbourne, por su cumpleaños 78 y le dice que más allá del hombre que todos conocieron, para ella siempre será su refugio y su hogar."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Liga Nacional: así quedan los cruces de las semifinales del Apertura 2026",
+      "link": "https://www.prensalibre.com/deportes/futbol-nacional/liga-nacional-asi-quedan-los-cruces-de-las-semifinales-del-apertura-2026-breaking/",
+      "fecha": "Sun, 06 Dec 2026 19:07:40 +0000",
+      "categoria": "Fútbol Nacional",
+      "resumen": "Este domingo se completaron los cuatro semifinalistas del torneo: Antigua GFC enfrentará a Xelajú MC y Municipal se medirá con Mixco."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Mixco vence 3-1 a San Pedro y avanza a las semifinales del Apertura 2026",
+      "link": "https://www.prensalibre.com/deportes/futbol-nacional/mixco-vence-3-1-a-san-pedro-y-avanza-a-las-semifinales-del-apertura-2026-breaking/",
+      "fecha": "Sun, 06 Dec 2026 18:53:09 +0000",
+      "categoria": "Fútbol Nacional",
+      "resumen": "Kennedy Rocha, Lynner García y José Bolaños marcaron los goles de Mixco, que cerró el global 4-2 y se unió a Antigua GFC, Municipal y Xelajú MC entre los cuatro mejores del torneo."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Partido Todos proclama a Sergio Madrazo y Emerson García como su binomio presidencial",
+      "link": "https://www.prensalibre.com/guatemala/politica/partido-todos-proclama-a-sergio-madrazo-y-emerson-garcia-como-su-binomio-presidencial/",
+      "fecha": "Sun, 06 Dec 2026 18:14:14 +0000",
+      "categoria": "Guatemala",
+      "resumen": "Durante la proclamación, Madrazo cuestionó la gestión del Organismo Ejecutivo y planteó reducir el tamaño del Estado."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Operativo Enjambre en México: 138 funcionarios detenidos por vínculos con el crimen organizado",
+      "link": "https://www.prensalibre.com/internacional/operativo-enjambre-en-mexico-138-funcionarios-detenidos-por-vinculos-con-el-crimen-organizado/",
+      "fecha": "Sun, 06 Dec 2026 18:13:50 +0000",
+      "categoria": "Internacional",
+      "resumen": "Sheinbaum destacó las detenciones de los funcionarios y exfuncionarios, y no descartó que las investigaciones alcancen también a los gobernadores."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Guatemala está presente en la FIL Guadalajara 2026",
+      "link": "https://www.prensalibre.com/vida/escenario/guatemala-esta-presente-en-la-fil-guadalajara-2026/",
+      "fecha": "Sun, 06 Dec 2026 18:01:00 +0000",
+      "categoria": "Escenario",
+      "resumen": "Escritores, libreros y editores participan en la feria del libro más importante en español que celebra su 40a. edición."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "El Real Madrid rescata un empate 1-1 ante el Athletic con diez jugadores",
+      "link": "https://www.prensalibre.com/deportes/futbol-internacional/el-real-madrid-rescata-un-empate-1-1-ante-el-athletic-con-diez-jugadores-breaking/",
+      "fecha": "Sun, 06 Dec 2026 17:15:00 +0000",
+      "categoria": "Fútbol Internacional",
+      "resumen": "Con la expulsión de Aurélien Tchouaméni antes del descanso, el equipo de José Mourinho respondió con un gol de Dean Huijsen al tanto de Aymeric Laporte y rescata un punto que lo mantiene en la lucha en la liga:"
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Canadá y Reino Unido se suman a las alertas de EE. UU. y Francia por posibles ataques en Guatemala",
+      "link": "https://www.prensalibre.com/guatemala/justicia/canada-y-reino-unido-se-suman-a-las-alertas-de-ee-uu-y-francia-por-posibles-ataques-en-guatemala-breaking/",
+      "fecha": "Sun, 06 Dec 2026 17:05:01 +0000",
+      "categoria": "Guatemala",
+      "resumen": "Canadá y Reino Unido desaconsejan los viajes no esenciales a ciertas zonas de Guatemala y piden extremar las precauciones ante el riesgo de nuevos ataques armados."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Fabian Montano tiene 16 años, estudia con inteligencia artificial y ganó una medalla de oro mundial en física para Guatemala",
+      "link": "https://www.prensalibre.com/vida/escenario/fabian-montano-tiene-16-anos-estudia-con-inteligencia-artificial-y-gano-una-medalla-de-oro-mundial-en-fisica-para-guatemala/",
+      "fecha": "Sun, 06 Dec 2026 17:04:11 +0000",
+      "categoria": "Escenario",
+      "resumen": "Fabián Montano Alvarado,  ganador de la medalla de oro en la Olimpiada Mundial de Jóvenes Físicos, cuenta cómo se prepara para estas competencias y cuáles son sus planes para 2027."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Guatemala recibe a 100 connacionales rescatados durante operativo en México",
+      "link": "https://www.prensalibre.com/guatemala/migrantes/guatemala-recibe-a-100-connacionales-rescatados-durante-operativo-en-mexico/",
+      "fecha": "Sun, 06 Dec 2026 16:15:00 +0000",
+      "categoria": "Guatemala",
+      "resumen": "Los migrantes forman parte de un grupo de 296 guatemaltecos localizados por las autoridades mexicanas en San Pedro Cholula, Puebla, México."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Programador advierte sobre los riesgos de la IA: qué relación tiene con los hallazgos de Anthropic",
+      "link": "https://www.prensalibre.com/vida/ciencia/programador-advierte-sobre-los-riesgos-de-la-ia-que-relacion-tiene-con-los-hallazgos-de-anthropic/",
+      "fecha": "Sun, 06 Dec 2026 16:11:10 +0000",
+      "categoria": "Ciencia",
+      "resumen": "El cofundador de Skype advirtió que los avances de la IA sin suficientes mecanismos de control podrían representar una amenaza para la humanidad."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "EN VIVO &#124; Mixco vs. San Pedro: siga el partido por el último boleto a semifinales",
+      "link": "https://www.prensalibre.com/deportes/futbol-nacional/en-vivo-mixco-vs-san-pedro-siga-el-partido-por-el-ultimo-boleto-a-semifinales-del-apertura-2026-breaking/",
+      "fecha": "Sun, 06 Dec 2026 16:00:00 +0000",
+      "categoria": "Fútbol Nacional",
+      "resumen": "Mixco avanza con una victoria o cualquier empate; San Pedro necesita ganar. Los dos llegan igualados 1-1 y el ganador será el último semifinalista del Apertura 2026. Todo se define este domingo a las 11:00 a. m."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Juntas Electorales Departamentales: expertos cuestionan cambios del TSE y advierten riesgos para los comicios del 2027",
+      "link": "https://www.prensalibre.com/guatemala/politica/juntas-electorales-departamentales-expertos-cuestionan-cambios-del-tse-y-advierten-riesgos-para-los-comicios-del-2027/",
+      "fecha": "Sun, 06 Dec 2026 16:00:00 +0000",
+      "categoria": "Política",
+      "resumen": "Analistas cuestionan el nuevo mecanismo del TSE para integrar las juntas electorales y advierten que podría debilitar un sistema de voluntariado que ha funcionado durante cuatro décadas."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Ataques armados, accidentes y alertas de seguridad: recuento de los suscesos que marcan el fin de semana en Guatemala",
+      "link": "https://www.prensalibre.com/guatemala/sucesos/ataques-armados-accidentes-y-alertas-de-seguridad-recuento-de-los-suscesos-que-marcan-el-fin-de-semana-en-guatemala/",
+      "fecha": "Sun, 06 Dec 2026 14:56:07 +0000",
+      "categoria": "Sucesos",
+      "resumen": "El fin de semana en Guatemala estuvo marcado por ataques armados, accidentes de tránsito, alertas internacionales y operativos policiales en distintas zonas del país. Estos fueron algunos de los sucesos."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "EN VIVO &#124; Athletic vs. Real Madrid: siga el minuto a minuto de la jornada 15 de LaLiga",
+      "link": "https://www.prensalibre.com/deportes/futbol-internacional/en-vivo-athletic-vs-real-madrid-siga-el-minuto-a-minuto-de-la-jornada-15-de-laliga-breaking/",
+      "fecha": "Sun, 06 Dec 2026 14:15:00 +0000",
+      "categoria": "Fútbol Internacional",
+      "resumen": "El Real Madrid visita San Mamés este domingo con la meta de sumar tres puntos y recortar distancia al líder Barcelona, antes del parón invernal."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "¿Cuál es el camino de preparación para convertirse en sacerdote en Guatemala?",
+      "link": "https://www.prensalibre.com/revista-d/cual-es-el-camino-de-preparacion-para-convertirse-en-sacerdote-en-guatemala/",
+      "fecha": "Sun, 06 Dec 2026 14:00:00 +0000",
+      "categoria": "Revista D",
+      "resumen": "El deseo de servir a la Iglesia Católica y a los demás lleva a hombres a ordenarse como sacerdotes, formados en el Seminario Mayor Nacional de la Asunción —uno de los más grandes de Latinoamérica—."
+    },
     {
       "fuente": "Prensa Libre",
       "titulo": "Multitudes se congregan en Bondi Beach, Australia, para conmemorar el primer aniversario de un tiroteo masivo durante una celebración de Hanukkah",
@@ -609,190 +793,6 @@
       "fecha": "Sat, 05 Dec 2026 01:02:00 +0000",
       "categoria": "Vida Empresarial",
       "resumen": "Fundación Bi, a través del Centro de Innovación y Emprendimiento Bi (CIBi), en alianza con Swisscontact y Junkabal, por medio de Junkacentro, certificaron a 45 emprendedoras y emprendedores como Agentes de Buenas Prácticas de Manufactura para el Suministro de Alimentos."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Por qué Bill Gates pide al Congreso de EE. UU. actuar con urgencia ante el avance de la IA",
-      "link": "https://www.prensalibre.com/internacional/por-que-bill-gates-pide-al-congreso-de-ee-uu-actuar-con-urgencia-ante-el-avance-de-la-ia/",
-      "fecha": "Sat, 05 Dec 2026 00:45:18 +0000",
-      "categoria": "Internacional",
-      "resumen": "Bill Gates considera urgente establecer límites a la inteligencia artificial y plantea siete medidas al Congreso de EE. UU. para reducir sus riesgos."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Renap afirma que denunció alteraciones de partidas de nacimiento antes de las capturas",
-      "link": "https://www.prensalibre.com/guatemala/renap-afirma-que-denuncio-alteraciones-de-partidas-de-nacimiento-antes-de-las-capturas/",
-      "fecha": "Sat, 05 Dec 2026 00:00:30 +0000",
-      "categoria": "Guatemala",
-      "resumen": "El Registro Nacional de las Personas indicó que su Inspectoría General atendió el caso y fue esa unidad la que presentó las denuncias ante el Ministerio Público."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Cerámica, textiles y accesorios: los productos artesanales guatemaltecos que ganan terreno en el exterior",
-      "link": "https://www.prensalibre.com/economia/ceramica-textiles-y-accesorios-los-productos-artesanales-guatemaltecos-que-ganan-terreno-en-el-exterior/",
-      "fecha": "Sat, 05 Dec 2026 00:00:00 +0000",
-      "categoria": "Economía",
-      "resumen": "Las exportaciones de vajilla y cerámica crecieron un 58.9%, mientras que la mantelería y los accesorios también registraron incrementos durante el 2026."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "&#8220;Rita&#8221; llega a la Sala de Cine del CCEG",
-      "link": "https://www.prensalibre.com/vida/escenario/rita-llega-a-la-sala-de-cine-del-cceg/",
-      "fecha": "Sat, 05 Dec 2026 00:00:00 +0000",
-      "categoria": "Escenario",
-      "resumen": "La cinta, que fue galardonada en el Fantastic Film Festival en 2024 y ha sido proyectada en diversos encuentros cinematográficos, se proyectará en el centro cultural."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Tres Maestros 100 Puntos que transforman la enseñanza de las matemáticas, la ciencia y el cuidado del medioambiente",
-      "link": "https://www.prensalibre.com/guatemala/comunitario/tres-maestros-100-puntos-que-transforman-la-ensenanza-de-las-matematicas-la-ciencia-y-el-cuidado-del-medioambiente/",
-      "fecha": "Sat, 05 Dec 2026 00:00:00 +0000",
-      "categoria": "Comunitario",
-      "resumen": "El premio Maestro 100 Puntos reconoció este año a 12 educadores, estas son tres de las propuestas ganadoras."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Jacob Hillhouse: el influencer detenido por el ICE por navegar con una balsa en un río de Los Ángeles",
-      "link": "https://www.prensalibre.com/internacional/jacob-hillhouse-el-influencer-detenido-por-el-ice-por-navegar-con-una-balsa-en-un-rio-de-los-angeles/",
-      "fecha": "Fri, 04 Dec 2026 22:55:43 +0000",
-      "categoria": "Internacional",
-      "resumen": "El ICE informó de la captura de un influencer canadiense por navegar en una balsa inflable por un río de Los Ángeles durante una tormenta."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Arévalo advierte ante la ONU sobre los riesgos para la democracia guatemalteca en vísperas del año electoral",
-      "link": "https://www.prensalibre.com/guatemala/politica/arevalo-advierte-ante-la-onu-sobre-los-riesgos-para-la-democracia-guatemalteca-en-visperas-del-ano-electoral-breaking/",
-      "fecha": "Fri, 04 Dec 2026 22:48:52 +0000",
-      "categoria": "Política",
-      "resumen": "El presidente Bernardo Arévalo pidió a la ONU y a la comunidad internacional mantenerse vigilantes ante las elecciones generales del 2027 en Guatemala."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Wingston González recibe el Premio de Literaturas Indígenas de América en la FIL Guadalajara",
-      "link": "https://www.prensalibre.com/vida/escenario/wingston-gonzalez-recibe-el-premio-de-literaturas-indigenas-de-america/",
-      "fecha": "Fri, 04 Dec 2026 22:40:49 +0000",
-      "categoria": "Escenario",
-      "resumen": "El autor garífuna guatemalteco obtuvo la distinción gracias a su libro Yágütaguarügü / Un poquito más allá."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Se suma una nueva alternativa para el turismo",
-      "link": "https://www.prensalibre.com/economia/vida-empresarial/se-suma-una-nueva-alternativa-para-el-turismo/",
-      "fecha": "Fri, 04 Dec 2026 22:38:00 +0000",
-      "categoria": "Vida Empresarial",
-      "resumen": "El próximo 15 de diciembre, Ciudad Cayalá incorporará a su entorno que ya reúne restaurantes, comercios, actividades culturales y opciones de entretenimiento y recreación, a Marriott Guatemala City Cayalá, la oferta hotelera que busca atender tanto a quienes visitan Guatemala por negocios o turismo como a quienes desean disfrutar de sus espacios y propuestas gastronómicas."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Jorge Castro y Ernesto Ruiz cumplen con el pesaje y van por el título Mesoamericano: &#8220;Vamos a dar pelea&#8221;",
-      "link": "https://www.prensalibre.com/deportes/deporte-nacional/jorge-castro-y-ernesto-ruiz-cumplen-con-el-pesaje-y-van-por-el-titulo-mesoamericano-vamos-a-dar-pelea-breaking/",
-      "fecha": "Fri, 04 Dec 2026 22:26:00 +0000",
-      "categoria": "Deporte Nacional",
-      "resumen": "Ambos boxeadores dieron el peso de las 115 libras pactadas en un acto en el que además Lester Martínez  inauguró el nuevo espacio de boxeo, a un día de la pelea estelar de la velada de este sábado 5 de diciembre."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Cristiano Ronaldo alcanza los 988 goles y queda a solo 12 de los mil tantos en su carrera: así fue su gol",
-      "link": "https://www.prensalibre.com/deportes/futbol-internacional/cristiano-ronaldo-alcanza-los-988-goles-y-queda-a-solo-12-de-los-mil-tantos-en-su-carrera-asi-fue-su-gol/",
-      "fecha": "Fri, 04 Dec 2026 22:17:02 +0000",
-      "categoria": "Fútbol Internacional",
-      "resumen": "Cristiano Ronaldo vuelve a marcar la diferencia y acerca al Al Nassr al liderato con un ajustado triunfo sobre el Al Qadsiah."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Hasta 3 mil 400 pasajeros por hora: cómo se prepara el aeropuerto de Costa Rica para la temporada alta",
-      "link": "https://www.prensalibre.com/internacional/hasta-3-mil-400-pasajeros-por-hora-como-se-prepara-el-aeropuerto-de-costa-rica-para-la-temporada-alta/",
-      "fecha": "Fri, 04 Dec 2026 22:16:41 +0000",
-      "categoria": "Internacional",
-      "resumen": "Las autoridades de Costa Rica prevén que en la temporada alta, el aeropuerto Internacional Juan Santamaría tenga 1 mil 900 viajeros en hora de salida y 1 mil 500 en hora de llegada."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "El esposo de Pink está en una app de citas: ¿cómo reaccionó la cantante?",
-      "link": "https://www.prensalibre.com/vida/escenario/el-esposo-de-pink-esta-en-una-app-de-citas-como-reacciono-la-cantante/",
-      "fecha": "Fri, 04 Dec 2026 22:00:00 +0000",
-      "categoria": "Escenario",
-      "resumen": "Carey Hart tiene una cuenta en Raya, un sitio exclusivo al que solo se puede acceder mediante una membresía."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "78 puñaladas: El caso del joven británico que se inspiró en la serie &#8220;Dexter&#8221; para asesinar a una mujer",
-      "link": "https://www.prensalibre.com/internacional/78-punaladas-el-caso-del-joven-britanico-que-se-inspiro-en-la-serie-dexter-para-asesinar-a-una-mujer/",
-      "fecha": "Fri, 04 Dec 2026 21:35:21 +0000",
-      "categoria": "Internacional",
-      "resumen": "Un joven británico de 20 años, presuntamente obsesionado con la serie de televisión \"Dexter\", fue condenado a cadena perpetua por el asesinato de una mujer."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Falsos policías utilizan inteligencia artificial para extorsionar: así opera la estructura que investiga la PNC en Guatemala",
-      "link": "https://www.prensalibre.com/guatemala/justicia/falsos-policias-utilizan-inteligencia-artificial-para-extorsionar-asi-opera-la-estructura-que-investiga-la-pnc-en-guatemala-breaking/",
-      "fecha": "Fri, 04 Dec 2026 20:39:58 +0000",
-      "categoria": "Justicia",
-      "resumen": "La PNC investiga a una organización que suplanta la identidad de agentes policiales para exigir dinero a cambio de evitar supuestas capturas."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "TSE buscará preparación académica en la mayoría de los voluntarios para las JED: estos son los requisitos",
-      "link": "https://www.prensalibre.com/guatemala/politica/tse-buscara-preparacion-academica-en-la-mayoria-de-los-voluntarios-para-las-jed-estos-son-los-requisitos/",
-      "fecha": "Fri, 04 Dec 2026 20:29:57 +0000",
-      "categoria": "Guatemala",
-      "resumen": "Los interesados solo tienen del 4 al 11 de diciembre para inscribirse y luego de eso el pleno de magistrados evaluará a cada uno de los postulantes."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "La rapera Cardi B fue demandada por cancelar un concierto y le piden US$10 millones",
-      "link": "https://www.prensalibre.com/vida/escenario/la-rapera-cardi-b-fue-demandada-por-cancelar-un-concierto-y-le-piden-us10-millones/",
-      "fecha": "Fri, 04 Dec 2026 20:00:00 +0000",
-      "categoria": "Escenario",
-      "resumen": "La empresa productora asegura haber perdido mucho dinero por el incumplimiento de la artista que no llegó a la presentación programada para el 18 de octubre de 2026."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Penas de entre 20 a 115 años de cárcel: cómo 164 pandilleros fueron juzgados en El Salvador",
-      "link": "https://www.prensalibre.com/internacional/penas-de-entre-20-a-115-anos-de-carcel-como-164-pandilleros-fueron-juzgados-en-el-salvador/",
-      "fecha": "Fri, 04 Dec 2026 18:53:12 +0000",
-      "categoria": "Internacional",
-      "resumen": "Un grupo de 164 miembros de la Mara Salvatrucha recibieron condenas de entre 20 a 115 años de prisión en El Salvador."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Congreso envía al Ejecutivo el Presupuesto 2027 tras rechazar las objeciones",
-      "link": "https://www.prensalibre.com/guatemala/justicia/congreso-envia-al-ejecutivo-el-presupuesto-2027-tras-rechazar-las-objeciones-breaking/",
-      "fecha": "Fri, 04 Dec 2026 18:52:05 +0000",
-      "categoria": "Justicia",
-      "resumen": "Tras rechazar las objeciones, el Congreso envía al Ejecutivo el presupuesto del 2027 por Q172 mil 420 millones."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Agentes de la PNC atacados cerca de club nocturno estaban de turno, afirma PNC",
-      "link": "https://www.prensalibre.com/guatemala/justicia/agentes-de-la-pnc-atacados-cerca-de-club-nocturno-estaban-de-turno-afirma-pnc/",
-      "fecha": "Fri, 04 Dec 2026 18:32:55 +0000",
-      "categoria": "Guatemala",
-      "resumen": "La PNC dijo que los agentes aprovecharon sus ocho horas de descanso durante el turno para acudir al Le Club, pese a que debían permanecer disponibles en su sector de servicio."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Elecciones generales 2027: TSE convoca a interesados en integrar Juntas Electorales Departamentales",
-      "link": "https://www.prensalibre.com/guatemala/politica/elecciones-generales-2027-tse-convoca-a-interesados-en-integrar-juntas-electorales-departamentales/",
-      "fecha": "Fri, 04 Dec 2026 18:25:32 +0000",
-      "categoria": "Guatemala",
-      "resumen": "Los ciudadanos tendrán solo del 4 al 11 de diciembre y aunque el título universitario es un requisito deseable las autoridades del TSE esperarían que la mayoría tengan educación superior."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "CC deja firme extinción de dominio de más de Q366 millones con posibles vínculos con el cartel de los Soles",
-      "link": "https://www.prensalibre.com/guatemala/justicia/cc-deja-firme-extincion-de-dominio-de-mas-de-q366-millones-con-posibles-vinculos-con-el-cartel-de-los-soles-breaking/",
-      "fecha": "Fri, 04 Dec 2026 17:59:05 +0000",
-      "categoria": "Justicia",
-      "resumen": "El Ministerio Público (MP) informó sobre la extinción de dominio de bienes valorados en más de Q366 millones, vinculados a una estructura criminal relacionada con el cartel de los Soles, en Venezuela."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Xelajú MC, Guastatoya, Mixco y San Pedro: horarios y qué necesita cada equipo para avanzar a semifinales",
-      "link": "https://www.prensalibre.com/deportes/futbol-nacional/xelaju-mc-guastatoya-mixco-y-san-pedro-horarios-y-que-necesita-cada-equipo-para-avanzar-a-semifinales/",
-      "fecha": "Fri, 04 Dec 2026 17:23:01 +0000",
-      "categoria": "Fútbol Nacional",
-      "resumen": "El Apertura 2026 conocerá este fin de semana a los dos equipos que completarán el cuadro de semifinalistas."
     }
   ]
 }
