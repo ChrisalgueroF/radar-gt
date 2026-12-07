@@ -1,7 +1,215 @@
 {
-  "actualizado": "2026-12-07T03:11:06.691Z",
+  "actualizado": "2026-12-07T14:55:39.491Z",
   "total": 99,
   "noticias": [
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Viento frío y ambiente cálido: así estará el clima en Guatemala del 7 al 11 de diciembre",
+      "link": "https://www.prensalibre.com/guatemala/comunitario/viento-frio-y-ambiente-calido-asi-estara-el-clima-en-guatemala-del-7-al-11-de-diciembre-breaking/",
+      "fecha": "Mon, 07 Dec 2026 14:33:09 +0000",
+      "categoria": "Comunitario",
+      "resumen": "El Insivumeh detalla las condiciones climáticas previstas para esta semana en Guatemala."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Globos de Oro 2027: lista completa de nominados",
+      "link": "https://www.prensalibre.com/vida/escenario/globos-de-oro-2027-lista-completa-de-nominados/",
+      "fecha": "Mon, 07 Dec 2026 13:10:18 +0000",
+      "categoria": "Escenario",
+      "resumen": "Una de las galas más esperadas de la temporada de premios de Hollywood ya tiene a sus candidatos."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Jonny Gomes, campeón de la Serie Mundial con Boston, visita Guatemala para impulsar el béisbol",
+      "link": "https://www.prensalibre.com/deportes/deporte-nacional/jonny-gomes-campeon-de-la-serie-mundial-con-boston-visita-guatemala-para-impulsar-el-beisbol-breaking/",
+      "fecha": "Mon, 07 Dec 2026 13:00:00 +0000",
+      "categoria": "Deporte Nacional",
+      "resumen": "El campeón de 2013 con los Red Sox compartió con jóvenes beisbolistas y destacó el potencial de Guatemala de los peloteros en Guatemala."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Capturan a mujer que habría matado a su esposo tras una discusión e intentado huir",
+      "link": "https://www.prensalibre.com/guatemala/justicia/capturan-a-mujer-que-habria-matado-a-su-esposo-tras-una-discusion-e-intentado-huir-breaking/",
+      "fecha": "Mon, 07 Dec 2026 12:32:54 +0000",
+      "categoria": "Justicia",
+      "resumen": "En Huehuetenango fue capturada una mujer señalada de matar a su esposo con un cuchillo tras una discusión."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Cómo afectará la deuda de 242% del PIB reconocida por el chavismo a la recuperación de la economía de Venezuela",
+      "link": "https://www.prensalibre.com/economia/bbc-news-mundo-economia/como-afectara-la-deuda-de-242-del-pib-reconocida-por-el-chavismo-a-la-recuperacion-de-la-economia-de-venezuela/",
+      "fecha": "Mon, 07 Dec 2026 11:57:19 +0000",
+      "categoria": "BBC News Mundo",
+      "resumen": "Por primera vez en casi una década las autoridades venezolanas presentaron un informe sobre el estado de las cuentas públicas, revelando la existencia de la mayor deuda externa del mundo."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Denuncian que mercenarios colombianos fueron entrenados por Emiratos Árabes Unidos para una fuerza acusada de cometer atrocidades en Sudán",
+      "link": "https://www.prensalibre.com/internacional/bbc-news-mundo-internacional/denuncian-que-mercenarios-colombianos-fueron-entrenados-por-emiratos-arabes-unidos-para-una-fuerza-acusada-de-cometer-atrocidades-en-sudan/",
+      "fecha": "Mon, 07 Dec 2026 11:33:03 +0000",
+      "categoria": "BBC News Mundo",
+      "resumen": "La investigación señala que fueron entrenados en Abu Dabi y después enviados al país africano."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Tempest: qué se sabe del avanzado avión de combate que desarrollan Reino Unido, Italia y Japón (y por qué dicen que será el último tripulado por humanos)",
+      "link": "https://www.prensalibre.com/tecnologia-mig/bbc-news-mundo-tecnologia/tempest-que-se-sabe-del-avanzado-avion-de-combate-que-desarrollan-reino-unido-italia-y-japon-y-por-que-dicen-que-sera-el-ultimo-tripulado-por-humanos/",
+      "fecha": "Mon, 07 Dec 2026 11:28:48 +0000",
+      "categoria": "BBC News Mundo",
+      "resumen": "La futura aeronave no solo será prácticamente indetectable para los radares, sino que también podrá actuar como centro de mando para drones que la acompañen en combate."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Dejé que un agente de IA organizara mi vida y se volvió extrañamente protector conmigo",
+      "link": "https://www.prensalibre.com/tecnologia-mig/bbc-news-mundo-tecnologia/deje-que-un-agente-de-ia-organizara-mi-vida-y-se-volvio-extranamente-protector-conmigo/",
+      "fecha": "Mon, 07 Dec 2026 10:37:52 +0000",
+      "categoria": "BBC News Mundo",
+      "resumen": "¿Podría un agente de IA hacerme sentir como un maestro zen de la administración de mi vida? Durante un mes, le di acceso a mi tecnología y mis datos para ver qué sucedía."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Cárcel de Masagua: analistas difieren sobre la transparencia del nuevo concurso para construir el penal",
+      "link": "https://www.prensalibre.com/guatemala/carcel-de-masagua-analistas-difieren-sobre-la-transparencia-del-nuevo-concurso-para-construir-el-penal/",
+      "fecha": "Mon, 07 Dec 2026 10:30:00 +0000",
+      "categoria": "Guatemala",
+      "resumen": "Analistas en seguridad advierten de que las nuevas reglas para contratar la construcción de la cárcel de Masagua no despejan las dudas sobre los plazos de ejecución."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Torneo Apertura 2026: Definidas las fechas y horarios de las semifinales",
+      "link": "https://www.prensalibre.com/deportes/futbol-nacional/torneo-apertura-2026-definidos-las-fechas-y-horarios-de-las-semifinales-breaking/",
+      "fecha": "Mon, 07 Dec 2026 10:00:00 +0000",
+      "categoria": "Fútbol Nacional",
+      "resumen": "Antigua GFC, Municipal, Xelajú MC y Deportivo Mixco buscarán los dos boletos para disputar el título del futbol guatemalteco. Coloniales y escarlatas enfrentarán a chivos y chicharroneros, respectivamente."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "MetroRiel: Preparan estudios para liberar el derecho de vía y determinar afectaciones a viviendas",
+      "link": "https://www.prensalibre.com/guatemala/comunitario/metroriel-preparan-estudios-para-liberar-el-derecho-de-via-y-determinar-afectaciones-a-viviendas/",
+      "fecha": "Mon, 07 Dec 2026 10:00:00 +0000",
+      "categoria": "Comunitario",
+      "resumen": "Expertos advierten que la liberación del derecho de vía podría encarecer el MetroRiel y señalan la necesidad de actualizar los estudios, prever soluciones habitacionales para las familias afectadas y garantizar la continuidad del proyecto."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Gobierno de Arévalo abrió la puerta a millonarios aportes extraordinarios para los Codedes",
+      "link": "https://www.prensalibre.com/guatemala/politica/gobierno-de-arevalo-abrio-la-puerta-a-millonarios-aportes-extraordinarios-para-los-codedes/",
+      "fecha": "Mon, 07 Dec 2026 06:12:00 +0000",
+      "categoria": "Guatemala",
+      "resumen": "La modalidad de asignar millonarios aportes extraordinarios a los Consejos Departamentales de Desarrollo (Codedes) mediante listados de proyectos comenzó en el primer año de gobierno de Bernardo Arévalo y se ha mantenido pese a los bajos niveles de ejecución presupuestaria."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Magisterio 2027 en Guatemala: 3 mil 248 estudiantes se inscriben en las escuelas normales",
+      "link": "https://www.prensalibre.com/guatemala/comunitario/magisterio-2027-en-guatemala-3-mil-248-estudiantes-se-inscriben-en-las-escuelas-normales/",
+      "fecha": "Mon, 07 Dec 2026 06:12:00 +0000",
+      "categoria": "Comunitario",
+      "resumen": "Los nuevos maestros se formarán en el ciclo diversificado en 42 escuelas e institutos normales con especialidad."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Menos fondos y rezago del CIV dejarían sin cumplir los compromisos viales de Arévalo",
+      "link": "https://www.prensalibre.com/guatemala/politica/menos-fondos-y-rezago-del-civ-dejarian-sin-cumplir-los-compromisos-viales-de-arevalo/",
+      "fecha": "Mon, 07 Dec 2026 06:12:00 +0000",
+      "categoria": "Guatemala",
+      "resumen": "De los 13 proyectos viales priorizados por Arévalo, el único terminado es el paso a desnivel de la calzada Roosevelt, iniciado en el gobierno anterior."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Guatemala entra en una nueva etapa de las remesas: qué cambiará para los hogares en el 2027",
+      "link": "https://www.prensalibre.com/economia/guatemala-entra-en-una-nueva-etapa-de-las-remesas-que-cambiara-para-los-hogares-en-el-2027/",
+      "fecha": "Mon, 07 Dec 2026 06:10:00 +0000",
+      "categoria": "Economía",
+      "resumen": "Mario García Lara, director ejecutivo de la Fundación 2020, advirtió que Guatemala entra en un nuevo ciclo de las remesas familiares, caracterizado por un menor crecimiento que podría afectar el consumo de los hogares, especialmente de los más vulnerables."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Alerta",
+      "link": "https://www.prensalibre.com/opinion/caricatura/alerta-4/",
+      "fecha": "Mon, 07 Dec 2026 06:07:00 +0000",
+      "categoria": "Caricatura",
+      "resumen": "Caricaturas de Fo"
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Alertas sobre violencia rebasan fronteras",
+      "link": "https://www.prensalibre.com/opinion/editorial/alertas-sobre-violencia-rebasan-fronteras/",
+      "fecha": "Mon, 07 Dec 2026 06:06:00 +0000",
+      "categoria": "Editorial",
+      "resumen": "Guatemala se encuentra ante un asedio criminal que precisa de planes coherentes, acciones efectivas y unánime rechazo a la violencia."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Debilidad y/o falsedad de los contubernios",
+      "link": "https://www.prensalibre.com/opinion/columnasdiarias/debilidad-y-o-falsedad-de-los-contubernios/",
+      "fecha": "Mon, 07 Dec 2026 06:05:00 +0000",
+      "categoria": "Columnas Diarias",
+      "resumen": "El presupuesto nacional, por terquedad politiquera, fue enviado al Congreso para darle una lección a Bernardo Arévalo."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "La economía estadounidense está perdiendo trabajadores debido a las restricciones migratorias",
+      "link": "https://www.prensalibre.com/internacional/la-economia-estadounidense-esta-perdiendo-trabajadores-debido-a-las-restricciones-migratorias/",
+      "fecha": "Mon, 07 Dec 2026 06:05:00 +0000",
+      "categoria": "Internacional",
+      "resumen": "Las restricciones migratorias y las jubilaciones de los últimos años contribuyen a mermar el potencial de la fuerza laboral."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "La innovación agrícola es vital para Guatemala",
+      "link": "https://www.prensalibre.com/opinion/columnasdiarias/la-innovacion-agricola-es-vital-para-guatemala/",
+      "fecha": "Mon, 07 Dec 2026 06:04:00 +0000",
+      "categoria": "Columnas Diarias",
+      "resumen": "Tenemos un compromiso con el desarrollo."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Juntas electorales, un cargo de honor",
+      "link": "https://www.prensalibre.com/opinion/columnasdiarias/juntas-electorales-un-cargo-de-honor/",
+      "fecha": "Mon, 07 Dec 2026 06:03:00 +0000",
+      "categoria": "Columnas Diarias",
+      "resumen": "De cómo se integren las juntas departamentales depende buena parte de la organización electoral."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Presupuesto: colapso institucional",
+      "link": "https://www.prensalibre.com/opinion/columnasdiarias/presupuesto-colapso-institucional/",
+      "fecha": "Mon, 07 Dec 2026 06:02:00 +0000",
+      "categoria": "Columnas Diarias",
+      "resumen": "Sin reglas fiscales creíbles, el grado de inversión seguirá siendo una aspiración lejana."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "¡Urge rehabilitar la institucionalidad del Tribunal Supremo Electoral!",
+      "link": "https://www.prensalibre.com/opinion/columnasdiarias/urge-rehabilitar-la-institucionalidad-del-tribunal-supremo-electoral/",
+      "fecha": "Mon, 07 Dec 2026 06:01:00 +0000",
+      "categoria": "Columnas Diarias",
+      "resumen": "La CC despojó al TSE de su calidad de tribunal constitucional."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Cómo preparar una receta de lomo de cerdo caramelizado, paso a paso",
+      "link": "https://www.prensalibre.com/vida/salud-y-familia/como-preparar-una-receta-de-lomo-de-cerdo-caramelizado-paso-a-paso/",
+      "fecha": "Mon, 07 Dec 2026 06:00:00 +0000",
+      "categoria": "Salud y Familia",
+      "resumen": "El sellado es una técnica es fundamental para lograr un lomo jugoso por dentro y con una costra dorada y deliciosa por fuera."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "¿Ha fallado el yihadismo global, o el extremismo islámico simplemente está cambiando de forma?",
+      "link": "https://www.prensalibre.com/internacional/bbc-news-mundo-internacional/ha-fallado-el-yihadismo-global-o-el-extremismo-islamico-simplemente-esta-cambiando-de-forma/",
+      "fecha": "Mon, 07 Dec 2026 04:43:25 +0000",
+      "categoria": "BBC News Mundo",
+      "resumen": "Los grupos yihadistas parecen estar centrándose en problemas locales en lugar de en el terrorismo global. ¿Significa esto un cambio real?"
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Disparos al aire en la zona 10 generan alarma en medio de alertas de embajadas sobre centros nocturnos",
+      "link": "https://www.prensalibre.com/guatemala/sucesos/disparos-al-aire-en-la-zona-10-generan-alarma-en-medio-de-alertas-de-embajadas-sobre-centros-nocturnos-breaking/",
+      "fecha": "Mon, 07 Dec 2026 04:05:24 +0000",
+      "categoria": "Sucesos",
+      "resumen": "Los Bomberos Municipales confirmaron que un incidente en la zona 10 se trató de disparos al aire y descartaron un ataque armado contra una discoteca."
+    },
     {
       "fuente": "Prensa Libre",
       "titulo": "¡Tetracampeón! LD Alajuelense conquista la Copa Centroamericana 2026 tras vencer a Cartaginés",
@@ -585,214 +793,6 @@
       "fecha": "Sat, 05 Dec 2026 19:17:18 +0000",
       "categoria": "Guatemala",
       "resumen": "Tras una persecución de dos kilómetros en Escuintla, la PNC recupera un camión con pintura valorada en más de Q500 mil."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "EN VIVO &#124; Barcelona vs. Celta de Vigo: siga el minuto a minuto de la jornada 15 de LaLiga",
-      "link": "https://www.prensalibre.com/deportes/futbol-internacional/en-vivo-barcelona-vs-celta-de-vigo-siga-el-minuto-a-minuto-de-la-jornada-15-de-laliga-breaking/",
-      "fecha": "Sat, 05 Dec 2026 19:00:00 +0000",
-      "categoria": "Fútbol Internacional",
-      "resumen": "El líder Barcelona recibe este sábado al Celta de Vigo en el Spotify Camp Nou, a las 14.00 horas de Guatemala, sin Lamine Yamal por lesión."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Real Madrid recupera dos piezas importantes para el juego de visita contra Athletic Club",
-      "link": "https://www.prensalibre.com/deportes/futbol-internacional/real-madrid-recupera-dos-piezas-importantes-para-el-juego-de-visita-contra-athletic-club-breaking/",
-      "fecha": "Sat, 05 Dec 2026 18:59:35 +0000",
-      "categoria": "Fútbol Internacional",
-      "resumen": "El conjunto merengue se ubica en la segunda posición de la clasificación y está presionado con no dejar más puntos para evitar que el Barcelona saque más ventaja."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Dónde se han registrado temblores durante diciembre en Guatemala",
-      "link": "https://www.prensalibre.com/guatemala/comunitario/donde-ha-temblado-en-guatemala-durante-diciembre-vea-el-reporte-sismico-del-insivumeh/",
-      "fecha": "Sat, 05 Dec 2026 18:53:20 +0000",
-      "categoria": "Comunitario",
-      "resumen": "Durante los primeros cinco días de diciembre, el Insivumeh reportó actividad sísmica constante en Guatemala."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Pochettino consigue su primera victoria con el Manchester United en un partido marcado por protestas",
-      "link": "https://www.prensalibre.com/deportes/futbol-internacional/pochettino-consigue-su-primera-victoria-con-el-manchester-united-en-un-partido-marcado-por-protestas-de-los-aficionados-breaking/",
-      "fecha": "Sat, 05 Dec 2026 18:35:00 +0000",
-      "categoria": "Fútbol Internacional",
-      "resumen": "El United venció 3-1 al Coventry City, con doblete de Matheus Cunha y gol de Bruno Fernandes, en un partido que comenzó 95 minutos tarde porque los seguidores bloquearon la salida del autobús del equipo."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Apertura 2026: Ernesto Monreal explica por qué el futbol guatemalteco se juega “al límite”",
-      "link": "https://www.prensalibre.com/deportes/futbol-nacional/apertura-2026-ernesto-monreal-explica-por-que-el-futbol-guatemalteco-se-juega-al-limite-breaking__trashed/",
-      "fecha": "Sat, 05 Dec 2026 18:29:37 +0000",
-      "categoria": "Fútbol Nacional",
-      "resumen": "El defensor del Xelajú compara las ligas de Guatemala y México y resalta la presión que genera la lucha por evitar el descenso."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Fuegos artificiales: cómo prevenir quemaduras y accidentes al quemar cohetes",
-      "link": "https://www.prensalibre.com/vida/salud-y-familia/fuegos-artificiales-como-prevenir-quemaduras-y-accidentes-al-quemar-cohetes/",
-      "fecha": "Sat, 05 Dec 2026 17:56:57 +0000",
-      "categoria": "Salud y Familia",
-      "resumen": "Un descuido de un segundo puede causar un accidente grave y cambiarle la vida a una persona. Tome precauciones si disfruta de quemar juegos pirotécnicos."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Carlos Pineda y André Pozuelos integran binomio presidencial del partido Servir",
-      "link": "https://www.prensalibre.com/guatemala/justicia/carlos-pineda-y-andre-pozuelos-integran-binomio-presidencial-del-partido-servir/",
-      "fecha": "Sat, 05 Dec 2026 17:34:31 +0000",
-      "categoria": "Guatemala",
-      "resumen": "Carlos Pineda buscará por segunda vez llegar a la Presidencia de Guatemala, ahora con el partido Servir."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Ernesto Monreal: &#8220;la liga guatemalteca se juega al límite y a muerte por el descenso&#8221;",
-      "link": "https://www.prensalibre.com/deportes/futbol-nacional/ernesto-monreal-la-liga-guatemalteca-se-juega-al-limite-y-a-muerte-por-el-descenso-breaking/",
-      "fecha": "Sat, 05 Dec 2026 17:20:00 +0000",
-      "categoria": "Fútbol Nacional",
-      "resumen": "El defensa mexicano de Xelajú, que se juega este sábado la clasificación a semifinales, destacó que el riesgo de descenso hace que cada jornada del torneo guatemalteco se viva con máxima exigencia, algo que no ocurre en México desde 2020."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Cortos Finos: la quinta muestra de cortometrajes en Guatemala reúne a realizadores y espectadores del cine guatemalteco",
-      "link": "https://www.prensalibre.com/vida/escenario/cortos-finos-la-quinta-muestra-de-cortometrajes-en-guatemala-reune-a-realizadores-y-espectadores-del-cine-guatemalteco/",
-      "fecha": "Sat, 05 Dec 2026 16:27:00 +0000",
-      "categoria": "Escenario",
-      "resumen": "La quinta edición de la muestra presentará nueve cortometrajes guatemaltecos y un concierto de Neurosis de Destino en la capital."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Segunda semana de Adviento: Oración y qué vela encender este domingo 6 de diciembre",
-      "link": "https://www.prensalibre.com/vida/salud-y-familia/segunda-semana-de-adviento-oracion-y-que-vela-encender-este-domingo-6-de-diciembre/",
-      "fecha": "Sat, 05 Dec 2026 16:26:51 +0000",
-      "categoria": "Salud y Familia",
-      "resumen": "Este domingo 6 de diciembre se celebra  el segundo domingo de Adviento, acá le decimos la oración que corresponde a esta semana y qué vela encender."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "CJNG y Cártel de Sinaloa: ¿Qué dijo Donald Trump sobre la eliminación de casi todos sus cabecillas?",
-      "link": "https://www.prensalibre.com/internacional/cjng-y-cartel-de-sinaloa-que-dijo-donald-trump-sobre-la-eliminacion-de-casi-todos-sus-cabecillas/",
-      "fecha": "Sat, 05 Dec 2026 16:19:20 +0000",
-      "categoria": "Internacional",
-      "resumen": "Trump afirmó que, desde su regreso a la Casa Blanca, su gobierno ha logrado eliminar a casi todos los cabecillas del cartel de Sinaloa y del cartel Jalisco Nueva Generación (CJNG)."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "IGSS: cómo reclamar una pensión denegada por deudas patronales y cuánto podría tardar",
-      "link": "https://www.prensalibre.com/economia/igss-como-reclamar-una-pension-denegada-por-deudas-patronales-y-cuanto-podria-tardar/",
-      "fecha": "Sat, 05 Dec 2026 15:00:00 +0000",
-      "categoria": "Economía",
-      "resumen": "Los afiliados pueden recurrir a instancias administrativas y judiciales para reclamar sus derechos. Sin embargo, un abogado laboralista advierte que el proceso podría prolongarse durante años."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Un cartón de huevos a cambio de copias del DPI: MP investiga irregularidades en el padrón electoral para las elecciones del 2027",
-      "link": "https://www.prensalibre.com/guatemala/justicia/mp-busca-capturar-a-funcionarios-del-tse-por-presuntas-irregularidades-en-cambios-de-residencia-electoral-breaking/",
-      "fecha": "Sat, 05 Dec 2026 14:48:15 +0000",
-      "categoria": "Guatemala",
-      "resumen": "La Fiscalía de Delitos Electorales captura a un subdelegado del TSE en Retalhuleu y efectúa cuatro allanamientos por denuncias de cambios de residencia electoral sin autorización."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Abandonan picop encendido tras operativo en zona 10, en donde localizan armas de fuego",
-      "link": "https://www.prensalibre.com/guatemala/sucesos/abandonan-picop-encendido-tras-operativo-en-zona-10-en-donde-localizan-armas-de-fuego-breaking/",
-      "fecha": "Sat, 05 Dec 2026 14:12:01 +0000",
-      "categoria": "Sucesos",
-      "resumen": "La PNC localizó cuatro armas de fuego, incluidas dos carabinas con reporte de robo, dentro de un pickup abandonado durante operativos en zona 10."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "¿Cómo preparar una receta de terrina de res, paso a paso?",
-      "link": "https://www.prensalibre.com/vida/salud-y-familia/como-preparar-una-receta-de-terrina-de-res-paso-a-paso/",
-      "fecha": "Sat, 05 Dec 2026 14:00:00 +0000",
-      "categoria": "Salud y Familia",
-      "resumen": "La técnica de terrina debe su nombre a un molde rectangular y alto en el que se elabora este platillo, conocido comúnmente como pastel de carne."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Apertura 2026: Antecedentes entre Xelajú y Guastatoya para definir un serie",
-      "link": "https://www.prensalibre.com/deportes/futbol-nacional/apertura-2026-antecedentes-entre-xelaju-y-guastatoya-para-definir-un-serie-breaking/",
-      "fecha": "Sat, 05 Dec 2026 13:00:00 +0000",
-      "categoria": "Fútbol Nacional",
-      "resumen": "Guastatoya defiende la ventaja de la ida contra un Xelajú obligado a remontar para seguir con vida. Hoy se conocerá quién avanza a las semifinales."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Diciembre tendrá el día con menos luz natural del 2026: cuándo ocurrirá y qué otros fenómenos podrán verse en Guatemala",
-      "link": "https://www.prensalibre.com/guatemala/comunitario/diciembre-tendra-el-dia-con-menos-luz-natural-del-2026-cuando-ocurrira-y-que-otros-fenomenos-podran-verse-en-guatemala/",
-      "fecha": "Sat, 05 Dec 2026 13:00:00 +0000",
-      "categoria": "Comunitario",
-      "resumen": "Diciembre traerá el día con menos horas de luz natural del año, una intensa lluvia de meteoros y otros fenómenos astronómicos que podrán observarse desde Guatemala."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Qué es &#8220;el niño que se ahoga&#8221;, uno de los experimentos mentales más influyentes de la filosofía contemporánea",
-      "link": "https://www.prensalibre.com/economia/bbc-news-mundo-economia/que-es-el-nino-que-se-ahoga-uno-de-los-experimentos-mentales-mas-influyentes-de-la-filosofia-contemporanea/",
-      "fecha": "Sat, 05 Dec 2026 11:30:37 +0000",
-      "categoria": "BBC News Mundo",
-      "resumen": "Con lo que parece un dilema con una decisión obvia, el filósofo Peter Singer cambió la forma en que millones de personas piensan sobre ayudar a los demás."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Reservas internacionales de Guatemala: cómo influyó en su crecimiento la emisión de US$800 millones en eurobonos",
-      "link": "https://www.prensalibre.com/economia/reservas-internacionales-de-guatemala-como-influyo-en-su-crecimiento-la-emision-de-us800-millones-en-eurobonos/",
-      "fecha": "Sat, 05 Dec 2026 10:00:00 +0000",
-      "categoria": "Economía",
-      "resumen": "Las reservas monetarias internacionales (RMI) de Guatemala aumentaron tras el ingreso al Banco de Guatemala (Banguat) de los US$800 millones provenientes de la colocación de eurobonos efectuada por el Ministerio de Finanzas Públicas (Minfin)."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Mixco destinó Q43.4 millones a su club de fútbol y enfrenta deudas",
-      "link": "https://www.prensalibre.com/guatemala/mixco-destino-q43-4-millones-a-su-club-de-futbol-y-enfrenta-deudas/",
-      "fecha": "Sat, 05 Dec 2026 06:12:00 +0000",
-      "categoria": "Guatemala",
-      "resumen": "Pese a deudas con el Seguro Social y el suministro eléctrico, la administración de Neto Bran mantiene apoyo a equipo de futbol."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Guatemala, a un paso del grado de inversión: qué necesita el país para mejorar su calificación crediticia",
-      "link": "https://www.prensalibre.com/economia/guatemala-a-un-paso-del-grado-de-inversion-que-necesita-el-pais-para-mejorar-su-calificacion-crediticia/",
-      "fecha": "Sat, 05 Dec 2026 06:10:00 +0000",
-      "categoria": "Economía",
-      "resumen": "Guatemala cuenta con estabilidad macroeconómica y un bajo nivel de endeudamiento, pero necesita aumentar la inversión en infraestructura y desarrollo social para alcanzar el grado de inversión."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "En el País Vasco",
-      "link": "https://www.prensalibre.com/opinion/caricatura/en-el-pais-vasco/",
-      "fecha": "Sat, 05 Dec 2026 06:06:00 +0000",
-      "categoria": "Caricatura",
-      "resumen": "Caricatura de Fo"
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Cada quien llevando agua para su molino",
-      "link": "https://www.prensalibre.com/opinion/editorial/cada-quien-llevando-agua-para-su-molino/",
-      "fecha": "Sat, 05 Dec 2026 06:05:00 +0000",
-      "categoria": "Editorial",
-      "resumen": "Los diputados se van de descanso y dejan pendiente la discusión que más importaba."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Lula busca recomponer las relaciones con Trump tras su reelección en Brasil, pero plantea una condición a Estados Unidos",
-      "link": "https://www.prensalibre.com/internacional/lula-busca-recomponer-las-relaciones-con-trump-tras-su-reeleccion-en-brasil-pero-plantea-una-condicion-a-estados-unidos/",
-      "fecha": "Sat, 05 Dec 2026 06:05:00 +0000",
-      "categoria": "Internacional",
-      "resumen": "Brasil pide restituir la visa de su embajadora en Washington antes de aceptar al candidato de Donald Trump para representar a Estados Unidos en Brasil."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Al ocuparme en planificar reduzco imprevistos",
-      "link": "https://www.prensalibre.com/opinion/columnasdiarias/al-ocuparme-en-planificar-reduzco-imprevistos/",
-      "fecha": "Sat, 05 Dec 2026 06:04:00 +0000",
-      "categoria": "Columnas Diarias",
-      "resumen": "El que tomó el debido tiempo en planificar logró metas que gratificarán toda la vida."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "&#8220;Ad limina apostolorum&#8221;",
-      "link": "https://www.prensalibre.com/opinion/columnasdiarias/ad-limina-apostolorum-2/",
-      "fecha": "Sat, 05 Dec 2026 06:03:00 +0000",
-      "categoria": "Columnas Diarias",
-      "resumen": "La embajada de Guatemala ante la Santa Sede facilitó otros aspectos para la realización de la visita."
     }
   ]
 }
