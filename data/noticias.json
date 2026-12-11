@@ -1,14 +1,294 @@
 {
-  "actualizado": "2026-12-10T23:53:59.711Z",
+  "actualizado": "2026-12-11T14:30:39.802Z",
   "total": 99,
   "noticias": [
     {
       "fuente": "Prensa Libre",
-      "titulo": "Bloqueo en la ruta Interamericana: Vecinos exigen el pago de daños causados por incendio de camión cisterna",
+      "titulo": "De Bill Gates al príncipe Harry: El hackeo que habría expuesto pasaportes de figuras mundiales",
+      "link": "https://www.prensalibre.com/internacional/de-bill-gates-al-principe-harry-el-hackeo-que-habria-expuesto-pasaportes-de-figuras-mundiales/",
+      "fecha": "Fri, 11 Dec 2026 14:17:34 +0000",
+      "categoria": "Internacional",
+      "resumen": "El objetivo del hackeo era resaltar que es una \"idea realmente mala colocar infraestructura esencial para la gestión de pasaportes y visados en la internet pública\"."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Frente frío se acercaría a Yucatán entre el 14 y 15 de diciembre: qué efectos podría tener en Guatemala",
+      "link": "https://www.prensalibre.com/guatemala/comunitario/frente-frio-se-acercaria-a-yucatan-entre-el-14-y-15-de-diciembre-que-efectos-podria-tener-en-guatemala-breaking/",
+      "fecha": "Fri, 11 Dec 2026 13:43:41 +0000",
+      "categoria": "Comunitario",
+      "resumen": "Días cálidos, madrugadas frías y lluvias dispersas marcarán el clima en Guatemala este fin de semana. Las condiciones podrían cambiar a partir del lunes 14 de diciembre."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Muere Punch, el mono que se hizo viral por las tiernas imágenes en las que aparecía abrazando un peluche tras ser abandonado por su madre",
+      "link": "https://www.prensalibre.com/internacional/bbc-news-mundo-internacional/muere-punch-el-mono-que-se-hizo-viral-por-las-tiernas-imagenes-en-las-que-aparecia-abrazando-un-peluche-tras-ser-abandonado-por-su-madre/",
+      "fecha": "Fri, 11 Dec 2026 12:53:34 +0000",
+      "categoria": "BBC News Mundo",
+      "resumen": "Según los responsables del zoológico japonés donde nació, el animal murió a causa de una infección."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Muere Punch, el macaco japonés que se hizo viral abrazado a su peluche de orangután",
+      "link": "https://www.prensalibre.com/internacional/muere-punch-el-macaco-japones-que-se-hizo-viral-abrazado-a-su-peluche-de-orangutan-breaking/",
+      "fecha": "Fri, 11 Dec 2026 12:42:09 +0000",
+      "categoria": "Internacional",
+      "resumen": "El zoológico de Ichikawa reveló cómo fueron los últimos días de Punch y qué hicieron sus cuidadores con el peluche de orangután tras su muerte."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Mujer habría fingido su secuestro para exigir Q5 mil a su familia: hay cinco capturados en Jalapa",
+      "link": "https://www.prensalibre.com/guatemala/justicia/mujer-habria-fingido-su-secuestro-para-exigir-q5-mil-a-su-familia-hay-cinco-capturados-en-jalapa-breaking/",
+      "fecha": "Fri, 11 Dec 2026 12:00:57 +0000",
+      "categoria": "Justicia",
+      "resumen": "Los cuatro presuntos cómplices aseguraron que la mujer les había ofrecido una parte del dinero que obtendría de sus familiares."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Fundanier Educa, la plataforma premiada con el Galardón Esperanza que busca mejorar la salud renal infantil mediante la educación",
+      "link": "https://www.prensalibre.com/vida/salud-y-familia/fundanier-educa-la-plataforma-premiada-con-el-galardon-esperanza-que-busca-mejorar-la-salud-renal-infantil-mediante-la-educacion/",
+      "fecha": "Fri, 11 Dec 2026 12:00:00 +0000",
+      "categoria": "Salud y Familia",
+      "resumen": "La Fundación para el Niño Enfermo Renal (Fundanier) obtuvo el primer lugar en la categoría de Educación para la Salud con su iniciativa digital."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Galletas navideñas: cuáles son los ingredientes y cómo prepararlas en casa",
+      "link": "https://www.prensalibre.com/vida/escenario/galletas-navidenas-cuales-son-los-ingredientes-y-como-prepararlas-en-casa/",
+      "fecha": "Fri, 11 Dec 2026 11:00:00 +0000",
+      "categoria": "Escenario",
+      "resumen": "Las tradicionales galletas de mantequilla con glaseado real son una opción para disfrutar de la Navidad y compartir momentos especiales en familia."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "4 consejos de expertos para protegerte del &#8220;apocalipsis de hackeos&#8221; impulsado por la IA",
+      "link": "https://www.prensalibre.com/tecnologia-mig/bbc-news-mundo-tecnologia/4-consejos-de-expertos-para-protegerte-del-apocalipsis-de-hackeos-impulsado-por-la-ia/",
+      "fecha": "Fri, 11 Dec 2026 10:35:57 +0000",
+      "categoria": "BBC News Mundo",
+      "resumen": "Gracias a la IA, los sistemas que han permitido que nuestro mundo funcione sin grandes sobresaltos durante décadas están empezando a resquebrajarse. Te ofrecemos 4 consejos prácticos para que estés preparado."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Concurso de nacimientos 2026: vote por su belén favorito para que sea la portada del 24 de diciembre",
+      "link": "https://www.prensalibre.com/vida/escenario/concurso-de-nacimientos-2026-vote-por-su-belen-favorito-para-que-sea-la-portada-del-24-de-diciembre/",
+      "fecha": "Fri, 11 Dec 2026 10:00:00 +0000",
+      "categoria": "Escenario",
+      "resumen": "Conozca a los nacimientos finalistas y vote por el que podría estar en la portada de Prensa Libre de Nochebuena."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Caso Huité: más contradicciones del ministro de la Defensa",
+      "link": "https://www.prensalibre.com/guatemala/justicia/caso-huite-mas-contradicciones-del-ministro-de-la-defensa/",
+      "fecha": "Fri, 11 Dec 2026 10:00:00 +0000",
+      "categoria": "Guatemala",
+      "resumen": "El ministro de Defensa, Henry Sáenz, citó legislación que no respalda el comportamiento de los comandos armados, y en versiones desmentidas por videos y testimonios."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "TSE cierra hoy la postulación para las Juntas Electorales Departamentales y lleva más de 5 mil inscritos",
+      "link": "https://www.prensalibre.com/guatemala/politica/tse-cierra-hoy-la-postulacion-para-las-juntas-electorales-departamentales-y-lleva-mas-de-4-mil-inscritos/",
+      "fecha": "Fri, 11 Dec 2026 10:00:00 +0000",
+      "categoria": "Guatemala",
+      "resumen": "Observadores esperan que el proceso de depuración sea transparente y que los magistrados valoren la experiencia para blindar las elecciones del 2027."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Peritaje Vial: ¿es posible reconstruir las causas de un accidente y evitar que se repita?",
+      "link": "https://www.prensalibre.com/guatemala/comunitario/peritaje-vial-reconstruir-un-accidente-para-saber-por-que-ocurrio-y-evitar-que-se-repita/",
+      "fecha": "Fri, 11 Dec 2026 10:00:00 +0000",
+      "categoria": "Comunitario",
+      "resumen": "Buscan que las instituciones conozcan con mayor precisión cuáles son las causas recurrentes de los accidentes en Guatemala y orientar las medidas de seguridad hacia los factores que realmente están provocando los siniestros."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "CIV, Mides y Maga reportan cero ejecución en programas por Q104 millones para seguridad alimentaria",
+      "link": "https://www.prensalibre.com/guatemala/comunitario/civ-mides-y-maga-reportan-cero-ejecucion-en-programas-por-q104-millones-para-seguridad-alimentaria/",
+      "fecha": "Fri, 11 Dec 2026 06:12:00 +0000",
+      "categoria": "Comunitario",
+      "resumen": "Son siete actividades vinculadas al Poasán que suman Q104 millones, de los cuales no se ha ejecutado ni un centavo."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Reglamento ley antilavado: cinco claves para entender su alcance y las sanciones por su incumplimiento",
+      "link": "https://www.prensalibre.com/economia/reglamento-ley-antilavado-cinco-claves-para-entender-su-alcance-y-las-sanciones-por-su-incumplimiento/",
+      "fecha": "Fri, 11 Dec 2026 06:10:00 +0000",
+      "categoria": "Economía",
+      "resumen": "Guatemala completa el marco regulatorio para la implementación de la ley contra el lavado de dinero y se prepara para la quinta ronda de evaluaciones mutuas del Gafilat y el Gafic, prevista para el 2027."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Agria Navidad",
+      "link": "https://www.prensalibre.com/opinion/caricatura/agria-navidad/",
+      "fecha": "Fri, 11 Dec 2026 06:06:00 +0000",
+      "categoria": "Caricatura",
+      "resumen": "Caricatura de Fo"
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Hay silencios que salen muy caros",
+      "link": "https://www.prensalibre.com/opinion/editorial/hay-silencios-que-salen-muy-caros/",
+      "fecha": "Fri, 11 Dec 2026 06:05:00 +0000",
+      "categoria": "Editorial",
+      "resumen": "El problema del silencio institucional tampoco se limita al área capitalina."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Cómo afrontar el duelo, según una experta que lleva décadas estudiándolo",
+      "link": "https://www.prensalibre.com/vida/salud-y-familia/como-afrontar-el-duelo-segun-una-experta-que-lleva-decadas-estudiandolo/",
+      "fecha": "Fri, 11 Dec 2026 06:05:00 +0000",
+      "categoria": "Salud y Familia",
+      "resumen": "Defender una causa es una forma de encontrarle sentido a la vida después de una pérdida, asegura terapeuta y profesora."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "La CIA comparte información secreta con empresas de inteligencia artificial, según funcionarios",
+      "link": "https://www.prensalibre.com/internacional/cia-comparte-informacion-secreta-empresas-inteligencia-artificial/",
+      "fecha": "Fri, 11 Dec 2026 06:05:00 +0000",
+      "categoria": "Internacional",
+      "resumen": ".img_fo{\n\t\t\t\t    aspect-ratio: 16/9;\n                    width: 100%;\n                    height: auto;\n                    margin-bottom: 8px;\n                    object-fit: contain;\n\t\t\t\t}\n\t\t\t\n    .canal-whatsapp,\n    .canal-whatsapp:hover,\n    .canal-whatsapp:focus,\n    .canal-whatsapp:visited {\n        text-decoration: none !important;\n    }\n\n    .canal-whatsapp {\n        display: inline-flex;\n        align-items: center;\n        gap: 8px;\n        background: #fff;\n        border-radius: 999px;\n        padding: 6px 14px 6px 6px !important;\n        text-decoration: none;\n    }\n    .canal-wh"
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Cedecon sufre presiones por alianzas destructivas",
+      "link": "https://www.prensalibre.com/opinion/columnasdiarias/cedecon-sufre-presiones-por-alianzas-destructivas/",
+      "fecha": "Fri, 11 Dec 2026 06:04:00 +0000",
+      "categoria": "Columnas Diarias",
+      "resumen": "Todo ciudadano tiene derecho de defensa y todo abogado, de escoger a su clientela."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "¿La última Navidad en libertad?",
+      "link": "https://www.prensalibre.com/opinion/columnasdiarias/la-ultima-navidad-en-libertad/",
+      "fecha": "Fri, 11 Dec 2026 06:03:00 +0000",
+      "categoria": "Columnas Diarias",
+      "resumen": "Hoy podemos hablar libremente de Jesús, pero todo parece indicar que esa libertad podría estar llegando a su fin."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "El saqueo del deporte nacional",
+      "link": "https://www.prensalibre.com/opinion/columnasdiarias/el-saqueo-del-deporte-nacional/",
+      "fecha": "Fri, 11 Dec 2026 06:02:00 +0000",
+      "categoria": "Columnas Diarias",
+      "resumen": "Gerardo Aguirre y su mafia ha corrompido la dirigencia del deporte nacional."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "¿Para qué queremos un gobierno?",
+      "link": "https://www.prensalibre.com/opinion/columnasdiarias/para-que-queremos-un-gobierno/",
+      "fecha": "Fri, 11 Dec 2026 06:01:00 +0000",
+      "categoria": "Columnas Diarias",
+      "resumen": "Para eso existe el poder público. Para defender la vida, la libertad y la propiedad contra la violencia."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Horóscopo de hoy viernes 11 de diciembre de 2026",
+      "link": "https://www.prensalibre.com/vida/horoscopo-de-hoy-viernes-11-de-diciembre-de-2026/",
+      "fecha": "Fri, 11 Dec 2026 06:01:00 +0000",
+      "categoria": "Vida",
+      "resumen": "Conozca su horóscopo del día según su signo zodiacal: Aries, Tauro, Géminis, Cáncer, Leo, Virgo, Libra, Escorpio, Sagitario, Capricornio, Acuario, Piscis."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Sobre el arte comprometido",
+      "link": "https://www.prensalibre.com/opinion/columnasdiarias/sobre-el-arte-comprometido/",
+      "fecha": "Fri, 11 Dec 2026 06:00:00 +0000",
+      "categoria": "Columnas Diarias",
+      "resumen": "Comentario sobre el valor estético biográfico de autor nacional"
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "EE. UU. pone fin al parole de reunificación familiar para guatemaltecos y advierte sobre la pérdida de permisos de trabajo",
+      "link": "https://www.prensalibre.com/internacional/estados-unidos/ee-uu-pone-fin-al-parole-de-reunificacion-familiar-para-guatemaltecos-y-advierte-sobre-la-perdida-de-permisos-de-trabajo-breaking/",
+      "fecha": "Fri, 11 Dec 2026 02:22:19 +0000",
+      "categoria": "Estados Unidos",
+      "resumen": "Estados Unidos pone fin al programa de reunificación familiar, conocido como parole, para guatemaltecos. La medida contempla la revocación de permisos de trabajo y establece plazos para abandonar el país."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "&#8220;Nadie se salva&#8221;: ataque armado contra subinspector de la PNC reaviva el debate sobre la impunidad y los riesgos de la labor policial",
+      "link": "https://www.prensalibre.com/guatemala/sucesos/nadie-se-salva-ataque-armado-contra-subinspector-de-la-pnc-reaviva-el-debate-sobre-la-impunidad-y-los-riesgos-de-la-labor-policial/",
+      "fecha": "Fri, 11 Dec 2026 02:12:22 +0000",
+      "categoria": "Sucesos",
+      "resumen": "La muerte del subinspector Vinicio Neves Díaz Macario durante un patrullaje en Siquinalá, Escuintla, genera cuestionamientos sobre los ataques contra agentes policiales, la impunidad y la seguridad ciudadana."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "“Llegó llorando, asustada”: Niña pide ayuda en un negocio de Mixco y denuncia abusos",
+      "link": "https://www.prensalibre.com/guatemala/comunitario/llego-llorando-asustada-nina-pide-ayuda-en-un-negocio-de-mixco-y-denuncia-abusos/",
+      "fecha": "Fri, 11 Dec 2026 01:49:19 +0000",
+      "categoria": "Comunitario",
+      "resumen": "Llorando, asustada y con ropa en una maleta, una menor buscó en un centro comercial de Mixco el refugio que, de acuerdo con su testimonio, no encontró en su propia familia."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Comisión judicial del COG reduce beneficios económicos y solicita acompañamiento del MP",
+      "link": "https://www.prensalibre.com/guatemala/justicia/comision-judicial-del-cog-reduce-beneficios-economicos-y-solicita-acompanamiento-del-mp-breaking/",
+      "fecha": "Fri, 11 Dec 2026 01:42:39 +0000",
+      "categoria": "Justicia",
+      "resumen": "La comisión temporal del COG ordenó reducir de Q5 mil a Q3 mil el pago de dietas y de Q45 mil a Q15 mil los gastos de representación del presidente del Comité Ejecutivo."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Florida ejecuta a un hombre de 80 años y rompe su récord de pena de muerte en 2026",
+      "link": "https://www.prensalibre.com/internacional/florida-ejecuta-a-un-hombre-de-80-anos-y-rompe-su-record-de-pena-de-muerte-en-2026/",
+      "fecha": "Fri, 11 Dec 2026 01:26:06 +0000",
+      "categoria": "Internacional",
+      "resumen": "Florida ejecutó a Willie Seth Crain, de 80 años, y alcanzó 22 ejecuciones en 2026, una cifra récord que supera la registrada en años anteriores."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Trump conversa con Gadi Eisenkot, el nuevo primer ministro de Israel: qué cambia en la relación entre ambos países",
+      "link": "https://www.prensalibre.com/internacional/trump-conversa-con-gadi-eisenkot-el-nuevo-primer-ministro-de-israel-que-cambia-en-la-relacion-entre-ambos-paises/",
+      "fecha": "Fri, 11 Dec 2026 01:13:01 +0000",
+      "categoria": "Internacional",
+      "resumen": "La llegada de Gadi Eisenkot al poder abre una nueva etapa en Israel, mientras Trump reafirma la alianza y la cooperación entre ambos países."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "¿Qué es lo más importante de la Navidad?",
+      "link": "https://www.prensalibre.com/vida/salud-y-familia/que-es-lo-mas-importante-de-la-navidad/",
+      "fecha": "Fri, 11 Dec 2026 01:06:49 +0000",
+      "categoria": "Salud y Familia",
+      "resumen": "Entre tamales, convivios y regalos, es fácil perder de vista lo esencial de la Navidad. Conozca cuál es el verdadero sentido de esta fiesta."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "El Niño y salario mínimo 2027: siete de cada 10 productores agrícolas podrían reducir o modificar la contratación de trabajadores",
+      "link": "https://www.prensalibre.com/economia/el-nino-y-salario-minimo-2027-siete-de-cada-10-productores-agricolas-podrian-reducir-o-modificar-la-contratacion-de-trabajadores/",
+      "fecha": "Fri, 11 Dec 2026 01:00:00 +0000",
+      "categoria": "Economía",
+      "resumen": "La Cámara del Agro de Guatemala (Camagro) solicita tres acciones al Gobierno y al Congreso ante el riesgo de pérdidas en la producción agrícola por el fenómeno de El Niño y el posible incremento de los costos laborales."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Sosep adjudicó Q89 mil 400 en desayunos para actividad de fin de año",
+      "link": "https://www.prensalibre.com/guatemala/comunitario/sosep-adjudico-q89-mil-400-en-desayunos-para-actividad-de-fin-de-ano/",
+      "fecha": "Fri, 11 Dec 2026 00:29:00 +0000",
+      "categoria": "Comunitario",
+      "resumen": "La Secretaría de Obras Sociales de la Esposa del Presidente (Sosep) llevó a cabo una actividad para presentar los resultados de su ejecución y los logros alcanzados en el 2026."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "El funcionario paraguayo destituido tras firmar un acuerdo con Kailasa, un país que no existe",
+      "link": "https://www.prensalibre.com/internacional/bbc-news-mundo-internacional/el-funcionario-paraguayo-destituido-tras-firmar-un-acuerdo-con-kailasa-un-pais-que-no-existe-2/",
+      "fecha": "Thu, 10 Dec 2026 23:55:17 +0000",
+      "categoria": "BBC News Mundo",
+      "resumen": "El gobierno de Paraguay destituyó a un alto funcionario por haber firmado un documento de cooperación con Estados Unidos de Kailasa, un país inexistente cuyo líder fue acusado de acoso y abuso sexual."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Ruta Interamericana: retiran bloqueo en el km 124 tras más de siete horas de protesta por daños causados por incendio de camión cisterna",
       "link": "https://www.prensalibre.com/guatemala/comunitario/bloqueo-en-la-ruta-interamericana-vecinos-exigen-el-pago-de-danos-causados-por-incendio-de-camion-cisterna-breaking/",
       "fecha": "Thu, 10 Dec 2026 23:49:59 +0000",
       "categoria": "Comunitario",
-      "resumen": "Pobladores bloquean el paso vehicular en la ruta Interamericana, donde un camión cisterna volcó y se incendió, lo que causó daños en comercios, una vivienda y dos vehículos."
+      "resumen": "La circulación vehicular fue restablecida cerca de Los Encuentros, donde vecinos bloquearon la ruta Interamericana para exigir una compensación por los daños sufridos durante el incendio de un camión cisterna."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Avión regresa a Los Ángeles por amenaza de bomba y video muestra la llegada de la policía",
+      "link": "https://www.prensalibre.com/internacional/avion-regresa-a-los-angeles-por-amenaza-de-bomba-y-video-muestra-la-llegada-de-la-policia/",
+      "fecha": "Thu, 10 Dec 2026 23:41:30 +0000",
+      "categoria": "Internacional",
+      "resumen": "Un avión con destino a Estambul regresó al aeropuerto de Los Ángeles porque uno de los pasajeros hizo una amenaza de bomba."
     },
     {
       "fuente": "Prensa Libre",
@@ -124,7 +404,7 @@
     },
     {
       "fuente": "Prensa Libre",
-      "titulo": "Reglamento Ley antilavado: qué deberán hacer abogados, notarios y otros profesionales para cumplir con la normativa",
+      "titulo": "Reglamento ley antilavado: qué deberán hacer abogados, notarios y otros profesionales para cumplir con la normativa",
       "link": "https://www.prensalibre.com/economia/reglamento-ley-antilavado-que-deberan-hacer-abogados-notarios-y-otros-profesionales-para-cumplir-con-la-normativa/",
       "fecha": "Thu, 10 Dec 2026 21:00:00 +0000",
       "categoria": "Economía",
@@ -513,286 +793,6 @@
       "fecha": "Thu, 10 Dec 2026 06:00:00 +0000",
       "categoria": "Columnas Diarias",
       "resumen": "Por las deudas del IUSI, pueden otorgarse pagos mensuales hasta de doce meses."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "He cubierto la guerra en Ucrania desde el principio… este fue mi momento más aterrador",
-      "link": "https://www.prensalibre.com/internacional/bbc-news-mundo-internacional/he-cubierto-la-guerra-en-ucrania-desde-el-principio-este-fue-mi-momento-mas-aterrador/",
-      "fecha": "Thu, 10 Dec 2026 04:59:30 +0000",
-      "categoria": "BBC News Mundo",
-      "resumen": "Durante los últimos cinco años, desde que el presidente ruso Vladimir Putin lanzó su invasión a gran escala de Ucrania, la periodista de la BBC Daria Taradai ha vivido y trabajado tanto en Lviv como en la capital, Kyiv."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Homicidios repuntan desde junio y Gobernación evalúa prolongar el estado de sitio en Zacapa e Izabal",
-      "link": "https://www.prensalibre.com/guatemala/comunitario/homicidios-repuntan-desde-junio-y-gobernacion-evalua-prolongar-el-estado-de-sitio-en-zacapa-e-izabal-breaking/",
-      "fecha": "Thu, 10 Dec 2026 03:09:01 +0000",
-      "categoria": "Comunitario",
-      "resumen": "El repunte de homicidios desde junio lleva a Gobernación a reforzar los operativos de seguridad, mientras evalúa prolongar el estado de sitio en Zacapa e Izabal y no descarta decretarlo en el departamento de Guatemala."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Spaceballs anuncia una secuela que parodiará películas como Dune, Star Wars y Avatar, con el regreso de Mel Brooks y Rick Moranis",
-      "link": "https://www.prensalibre.com/vida/escenario/spaceballs-anuncia-una-secuela-que-parodiara-peliculas-como-dune-star-wars-y-avatar-con-el-regreso-de-mel-brooks-y-rick-moranis/",
-      "fecha": "Thu, 10 Dec 2026 03:00:00 +0000",
-      "categoria": "Escenario",
-      "resumen": "Cuarenta años después del estreno de Spaceballs, parte del elenco original regresará para protagonizar una secuela que llegará a los cines. Estos son los actores que volverán y lo que se sabe sobre su estreno."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "&#8220;El efecto rebaño&#8221;: personas se llevan cargamento de pollo tras vuelco de camión y generan debate sobre la falta de empatía",
-      "link": "https://www.prensalibre.com/guatemala/sucesos/el-efecto-rebano-personas-se-llevan-cargamento-de-pollo-tras-vuelco-de-camion-y-generan-debate-sobre-la-falta-de-empatia/",
-      "fecha": "Thu, 10 Dec 2026 02:18:48 +0000",
-      "categoria": "Sucesos",
-      "resumen": "Mientras dos personas resultaron heridas en un accidente en la ruta al Pacífico, en Suchitepéquez, decenas de personas se llevaron la mercadería de un camión volcado."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "“Ojalá no tarde 10 años”: el príncipe Harry comparte su deseo de reconciliarse con la familia real británica",
-      "link": "https://www.prensalibre.com/vida/escenario/ojala-no-tarde-10-anos-el-principe-harry-comparte-su-deseo-de-reconciliarse-con-la-familia-real-britanica/",
-      "fecha": "Thu, 10 Dec 2026 02:00:00 +0000",
-      "categoria": "Escenario",
-      "resumen": "A meses de mudarse de nuevo al Reino Unido, el príncipe Harry habló sobre su deseo de reconciliarse con la familia real y cómo espera verse dentro de 10 años."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Sicom inicia recepción de denuncias y verificará los requisitos antes de proceder a la investigación",
-      "link": "https://www.prensalibre.com/economia/sicom-inicia-recepcion-de-denuncias-y-verificara-los-requisitos-antes-de-proceder-a-la-investigacion/",
-      "fecha": "Thu, 10 Dec 2026 02:00:00 +0000",
-      "categoria": "Economía",
-      "resumen": "La Superintendencia de Competencia (Sicom) recibió sus primeras cuatro denuncias por posibles prácticas anticompetitivas en Guatemala, luego de que cobró vigencia la segunda fase de la Ley de Competencia."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Identifican a mexicana hallada muerta en una maleta en Chimaltenango y MP investiga posible vínculo con otro caso",
-      "link": "https://www.prensalibre.com/guatemala/justicia/identifican-a-mexicana-hallada-muerta-en-una-maleta-en-chimaltenango-y-mp-investiga-posible-vinculo-con-otro-caso-breaking/",
-      "fecha": "Thu, 10 Dec 2026 01:46:48 +0000",
-      "categoria": "Justicia",
-      "resumen": "El MP confirmó la identidad de la mexicana cuyos restos fueron hallados en una maleta en Chimaltenango e investiga si su crimen está relacionado con la muerte de un hombre."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Nvidia reduce a US$1 el salario de Jensen Huang y revela qué pasará con sus acciones y bonificaciones",
-      "link": "https://www.prensalibre.com/internacional/nvidia-reduce-a-us1-el-salario-de-jensen-huang-y-revela-que-pasara-con-sus-acciones-y-bonificaciones/",
-      "fecha": "Thu, 10 Dec 2026 01:04:47 +0000",
-      "categoria": "Internacional",
-      "resumen": "Nvidia redujo a US$1 el salario anual de Jensen Huang hasta enero de 2028, además de suspender sus incentivos en efectivo y nuevas asignaciones de acciones."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Bad Bunny señala que la Casa Blanca actúa como en un “show de comedia” al hablar sobre el uso de “La mudanza” en un video del ICE",
-      "link": "https://www.prensalibre.com/vida/escenario/bad-bunny-senala-que-la-casa-blanca-actua-como-en-un-show-de-comedia-y-habla-sobre-el-uso-de-la-mudanza/",
-      "fecha": "Thu, 10 Dec 2026 01:00:00 +0000",
-      "categoria": "Escenario",
-      "resumen": "El cantante Bad Bunny criticó la decisión de la Casa Blanca de usar una de sus canciones en un video para promocionar la campaña de deportaciones del ICE. Esto dijo."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "GuateÍntegra: los retos empresariales ante la nueva ley antilavado y las elecciones generales del 2027",
-      "link": "https://www.prensalibre.com/economia/guateintegra-los-retos-empresariales-ante-la-nueva-ley-antilavado-y-las-elecciones-generales-del-2027/",
-      "fecha": "Thu, 10 Dec 2026 01:00:00 +0000",
-      "categoria": "Economía",
-      "resumen": "La capacitación en cumplimiento normativo y prevención del lavado de dinero u otros activos, en el contexto de la nueva legislación en el país, fue uno de los temas que despertó mayor interés en el programa GuateÍntegra de la Cámara de Industria de Guatemala (CIG)."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Bala perdida impacta una unidad de Transmetro y deja a un pasajero herido",
-      "link": "https://www.prensalibre.com/guatemala/sucesos/bala-perdida-impacta-una-unidad-de-transmetro-y-deja-a-un-pasajero-herido-breaking/",
-      "fecha": "Thu, 10 Dec 2026 00:50:10 +0000",
-      "categoria": "Sucesos",
-      "resumen": "Transmetro informó que fragmentos de una bala perdida rompieron la ventana de una de sus unidades y lesionaron a un pasajero en la estación Francos y Monroy."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Suspensión de cuentas si promueven violencia: los cambios que OpenAI implementará a ChatGPT",
-      "link": "https://www.prensalibre.com/internacional/suspension-de-cuentas-si-promueven-violencia-los-cambios-que-openai-implementara-a-chatgpt/",
-      "fecha": "Thu, 10 Dec 2026 00:37:54 +0000",
-      "categoria": "Internacional",
-      "resumen": "OpenAI informó sobre una serie de cambios en ChatGPT que buscan evitar conversaciones con riesgo de violencia."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Índice de Competitividad Local 2026: mejora el dinamismo empresarial, pero aumenta la dependencia de las remesas",
-      "link": "https://www.prensalibre.com/economia/indice-de-competitividad-local-2026-mejora-el-dinamismo-empresarial-pero-aumenta-la-dependencia-de-las-remesas/",
-      "fecha": "Wed, 09 Dec 2026 23:41:08 +0000",
-      "categoria": "Economía",
-      "resumen": "El Índice de Competitividad Local 2026 revela avances en 309 municipios, favorecidos por mejoras en el dinamismo empresarial, la inversión productiva y la adopción de tecnología. Sin embargo, 256 localidades retrocedieron en el tamaño del mercado."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "OEA busca reducir tensiones entre Guatemala y Belice y propone reunión bilateral para abordar asuntos de interés mutuo",
-      "link": "https://www.prensalibre.com/guatemala/politica/oea-busca-reducir-tensiones-entre-guatemala-y-belice-y-propone-reunion-bilateral-para-abordar-asuntos-de-interes-mutuo-breaking/",
-      "fecha": "Wed, 09 Dec 2026 23:09:15 +0000",
-      "categoria": "Política",
-      "resumen": "La OEA se reunió con autoridades de Guatemala y Belice y propuso un encuentro bilateral ante las tensiones relacionadas con el diferendo territorial."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Marco Rubio llama &#8220;desagradecido&#8221; al presidente Zelensky por cuestionar el apoyo de Trump a Ucrania",
-      "link": "https://www.prensalibre.com/internacional/bbc-news-mundo-internacional/marco-rubio-llama-desagradecido-al-presidente-zelensky-por-cuestionar-el-apoyo-de-trump-a-ucrania/",
-      "fecha": "Wed, 09 Dec 2026 23:01:04 +0000",
-      "categoria": "BBC News Mundo",
-      "resumen": "En una entrevista, Zelensky acusó al gobierno de Trump de no querer que Ucrania ganara la guerra contra Rusia."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "El universo de Chespirito regresa con nuevas producciones: qué se sabe sobre el regreso de Don Ramón, el Chapulín Colorado y el Chavo del 8",
-      "link": "https://www.prensalibre.com/vida/escenario/el-universo-de-chespirito-regresa-con-nuevas-producciones-que-se-sabe-sobre-el-regreso-de-don-ramon-el-chapulin-colorado-y-el-chavo-del-8/",
-      "fecha": "Wed, 09 Dec 2026 23:00:00 +0000",
-      "categoria": "Escenario",
-      "resumen": "Los personajes creados por Roberto Gómez Bolaños, que hicieron reír a generaciones de espectadores en Latinoamérica, regresarán con nuevas producciones de acción real y animadas."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Por qué la Reserva Federal subió de nuevo las tasas de interés en EE.UU. pese a la firme oposición de Trump",
-      "link": "https://www.prensalibre.com/economia/bbc-news-mundo-economia/por-que-la-reserva-federal-subio-de-nuevo-las-tasas-de-interes-en-ee-uu-pese-a-la-firme-oposicion-de-trump/",
-      "fecha": "Wed, 09 Dec 2026 22:48:02 +0000",
-      "categoria": "BBC News Mundo",
-      "resumen": "La Reserva Federal de Estados Unidos subió las tasas de interés e indicó que es probable que se produzcan más aumentos, a pesar de la presión del presidente Donald Trump para que, por el contrario, las reduzca."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "CSJ respalda a Codedes con un amparo y les garantiza recursos económicos para entrar al año electoral 2027",
-      "link": "https://www.prensalibre.com/guatemala/politica/csj-respalda-a-codedes-con-un-amparo-y-les-garantiza-recursos-economicos-para-entrar-al-ano-electoral-2027/",
-      "fecha": "Wed, 09 Dec 2026 22:32:49 +0000",
-      "categoria": "Guatemala",
-      "resumen": "El amparo fue resuelto antes que el presidente Bernardo Arévalo vete el presupuesto, que a decir de expertos tiene asignaciones para campaña política."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Malik Beasley admite que manipuló su rendimiento en la NBA para favorecer apuestas: &#8220;Sé lo que estaba haciendo&#8221;",
-      "link": "https://www.prensalibre.com/deportes/deporte-internacional/malik-beasley-admite-que-manipulo-su-rendimiento-en-la-nba-para-favorecer-apuestas-se-lo-que-estaba-haciendo/",
-      "fecha": "Wed, 09 Dec 2026 22:26:30 +0000",
-      "categoria": "Deporte Internacional",
-      "resumen": "El exescolta Malik Beasley reconoció su participación en una trama de apuestas ilegales que incluyó la manipulación de su rendimiento durante su etapa con los Milwaukee Bucks."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Cisterna cargada de combustible vuelca y se incendia en la ruta Interamericana; reportan viviendas afectadas",
-      "link": "https://www.prensalibre.com/guatemala/sucesos/cisterna-cargada-de-combustible-vuelca-y-se-incendia-en-la-ruta-interamericana-reportan-viviendas-afectadas-breaking/",
-      "fecha": "Wed, 09 Dec 2026 22:21:05 +0000",
-      "categoria": "Sucesos",
-      "resumen": "Bomberos trabajan para sofocar el incendio de un camión cisterna en Chichicastenango, donde reportes preliminares señalan que las llamas alcanzaron varias viviendas."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Real Madrid vence al Arsenal con autoridad y mantiene su paso perfecto en la Champions League: así fueron los goles",
-      "link": "https://www.prensalibre.com/deportes/futbol-internacional/real-madrid-vence-al-arsenal-con-autoridad-y-mantiene-su-paso-perfecto-en-la-champions-league-asi-fueron-los-goles/",
-      "fecha": "Wed, 09 Dec 2026 22:09:26 +0000",
-      "categoria": "Fútbol Internacional",
-      "resumen": "Con una actuación estelar de Kylian Mbappé, el Real Madrid vence 2-4 al Arsenal en Inglaterra, mantiene su paso perfecto en la Champions y reafirma su candidatura al título."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "La inteligencia detectó el riesgo de ataques contra discotecas, pero no evitó la muerte de 11 personas: ¿qué falló?",
-      "link": "https://www.prensalibre.com/guatemala/justicia/la-inteligencia-detecto-el-riesgo-de-ataques-contra-discotecas-pero-no-evito-la-muerte-de-11-personas-que-fallo/",
-      "fecha": "Wed, 09 Dec 2026 22:00:00 +0000",
-      "categoria": "Guatemala",
-      "resumen": "El Gobierno defiende la efectividad de la inteligencia policial, pese a que los operativos preventivos no evitaron dos atentados mortales contra centros nocturnos"
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Mbappé aprovecha su última oportunidad antes de cumplir los 28 años y supera un récord de Messi",
-      "link": "https://www.prensalibre.com/deportes/futbol-internacional/mbappe-aprovecha-su-ultima-oportunidad-antes-de-cumplir-los-28-anos-y-supera-un-record-de-messi/",
-      "fecha": "Wed, 09 Dec 2026 21:54:30 +0000",
-      "categoria": "Fútbol Internacional",
-      "resumen": "Con un doblete ante el Arsenal, Kylian Mbappé rompe otro récord de Lionel Messi y establece una nueva marca histórica en la Liga de Campeones."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Cuántos menores han tenido a su padre o su madre detenido por el ICE desde el regreso de Trump a la Casa Blanca",
-      "link": "https://www.prensalibre.com/internacional/cuantos-menores-han-tenido-a-su-padre-o-su-madre-detenido-por-el-ice-desde-el-regreso-de-trump-a-la-casa-blanca/",
-      "fecha": "Wed, 09 Dec 2026 21:49:53 +0000",
-      "categoria": "Internacional",
-      "resumen": "Estimaciones del Instituto Brookings señalan altas cifras de niños en Estados Unidos que han tenido a su padre o madre detenido por las autoridades migratorias."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "¿Es Marvin Amarini Villatoro realmente el mejor director técnico guatemalteco de toda la historia?",
-      "link": "https://www.prensalibre.com/deportes/futbol-nacional/es-marvin-amarini-villatoro-realmente-el-mejor-director-tecnico-guatemalteco-de-toda-la-historia/",
-      "fecha": "Wed, 09 Dec 2026 21:48:32 +0000",
-      "categoria": "Fútbol Nacional",
-      "resumen": "Para El Profe, al entrenador Marvin Amarini Villatoro aún le falta conquistar un campeonato internacional y ganar un título de liga en el extranjero."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Hugo Bautista del Cid asume como Procurador General de la Nación",
-      "link": "https://www.prensalibre.com/guatemala/politica/hugo-bautista-del-cid-asume-como-procurador-general-de-la-nacion/",
-      "fecha": "Wed, 09 Dec 2026 21:35:09 +0000",
-      "categoria": "Guatemala",
-      "resumen": "El presidente Bernardo Arévalo juramentó este 9 de diciembre al abogado Hugo Alfredo Bautista del Cid como procurador general de la Nación, en sustitución de Julio Saavedra, quien asumirá como embajador de Guatemala en Estados Unidos."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "EE. UU. acusa a &#8220;trabajador&#8221; de Megaspeed por desviar chips de Nvidia: cómo reaccionó la empresa",
-      "link": "https://www.prensalibre.com/internacional/ee-uu-acusa-a-trabajador-de-megaspeed-por-desviar-chips-de-nvidia-como-reacciono-la-empresa/",
-      "fecha": "Wed, 09 Dec 2026 21:24:20 +0000",
-      "categoria": "Internacional",
-      "resumen": "Megaspeed reaccionó a las acusaciones de EE. UU. contra un supuesto trabajador suyo de desviar chips de Nvidia hacia China."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Usac insiste en llevar a juicio a dos estudiantes que fueron absueltos por usurpación",
-      "link": "https://www.prensalibre.com/guatemala/justicia/usac-insiste-en-llevar-a-juicio-a-dos-estudiantes-que-fueron-absueltos-por-usurpacion/",
-      "fecha": "Wed, 09 Dec 2026 21:16:24 +0000",
-      "categoria": "Guatemala",
-      "resumen": "La representación legal de la Usac busca revertir la sentencia que absolvió a dos estudiantes acusados por usurpación agravada luego de las protestas del 2022."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "“La Navidad escrita en las estrellas”: así será la Noche Astral de diciembre en el Museo Miraflores",
-      "link": "https://www.prensalibre.com/vida/escenario/la-navidad-escrita-en-las-estrellas-asi-sera-la-noche-astral-de-diciembre-en-el-museo-miraflores/",
-      "fecha": "Wed, 09 Dec 2026 21:00:00 +0000",
-      "categoria": "Escenario",
-      "resumen": "Con el cierre del año, el Museo Miraflores anunció una nueva edición de la Noche Astral, dedicada a descubrir los misterios del cielo estrellado de diciembre. Así se llevará a cabo la actividad."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Luces Campero 2026: cómo llegar, horarios, parqueos, prohibiciones y rutas alternas por el espectáculo en el Campo Marte",
-      "link": "https://www.prensalibre.com/guatemala/comunitario/luces-campero-2026-como-llegar-horarios-parqueos-prohibiciones-y-rutas-alternas-por-el-espectaculo-en-el-campo-marte-breaking/",
-      "fecha": "Wed, 09 Dec 2026 20:24:32 +0000",
-      "categoria": "Comunitario",
-      "resumen": "La PMT desplegará unos 70 agentes por el espectáculo de Luces Campero 2026 en el Campo Marte y recomienda horarios de llegada, rutas alternas y medidas de seguridad."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Florida entre frentes fríos, amenazas de bomba, accidentes y una estancia de 23 días de Trump",
-      "link": "https://www.prensalibre.com/internacional/florida-entre-frentes-frios-amenazas-de-bomba-accidentes-y-una-estancia-de-23-dias-de-trump/",
-      "fecha": "Wed, 09 Dec 2026 20:21:38 +0000",
-      "categoria": "Internacional",
-      "resumen": "Los incidentes se producen en un contexto de refuerzo de las medidas de seguridad en torno a las instalaciones y propiedades vinculadas a Trump en Florida."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Noches de Luna: Zoológico La Aurora anuncia su primera actividad nocturna de 2027 para disfrutar en familia",
-      "link": "https://www.prensalibre.com/vida/escenario/noches-de-luna-zoologico-la-aurora-anuncia-su-primera-actividad-nocturna-de-2027-para-disfrutar-en-familia/",
-      "fecha": "Wed, 09 Dec 2026 20:00:00 +0000",
-      "categoria": "Escenario",
-      "resumen": "Bajo la luz de la luna y en uno de los recintos de conservación de especies, las familias guatemaltecas podrán ser parte de la primera edición de Noches de Luna de 2027, organizada por el Zoológico La Aurora."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "SIB: se aprueba el reglamento para implementar la nueva ley contra el lavado de dinero",
-      "link": "https://www.prensalibre.com/economia/sib-se-aprueba-el-reglamento-para-implementar-la-nueva-ley-contra-el-lavado-de-dinero-breaking/",
-      "fecha": "Wed, 09 Dec 2026 19:46:26 +0000",
-      "categoria": "Economía",
-      "resumen": "El reglamento establece los criterios técnicos para aplicar la nueva ley contra el lavado de dinero y fortalece los preparativos de Guatemala para la evaluación internacional del 2027 de Gafilat, asegura la Superintendencia de Bancos."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "&#8220;Tememos por nuestra vida&#8221;: los cubanos expulsados por EE.UU. que viven en un limbo en República Centroafricana",
-      "link": "https://www.prensalibre.com/internacional/bbc-news-mundo-internacional/tememos-por-nuestra-vida-los-cubanos-expulsados-por-ee-uu-que-viven-en-un-limbo-en-republica-centroafricana/",
-      "fecha": "Wed, 09 Dec 2026 19:29:50 +0000",
-      "categoria": "BBC News Mundo",
-      "resumen": "Ocho cubanos fueron entrevistados por la BBC después de que fueran expulsados desde EE.UU. a varios países africanos. Dicen que están en un \"limbo jurídico\"."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Ataque armado en bulevar Liberación provoca cierres viales: estas son las áreas afectadas",
-      "link": "https://www.prensalibre.com/guatemala/sucesos/ataque-armado-en-bulevar-liberacion-provoca-cierres-viales-estas-son-las-zonas-afectadas-breaking/",
-      "fecha": "Wed, 09 Dec 2026 19:07:19 +0000",
-      "categoria": "Sucesos",
-      "resumen": "Autoridades de tránsito y cuerpos de socorro informaron de un ataque armado cerca del bulevar Liberación que dejó un fallecido."
     }
   ]
 }
