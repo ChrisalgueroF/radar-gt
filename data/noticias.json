@@ -1,7 +1,207 @@
 {
-  "actualizado": "2026-12-12T07:31:42.638Z",
+  "actualizado": "2026-12-12T23:53:16.674Z",
   "total": 99,
   "noticias": [
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Cuilco conquista el Apertura 2026 tras vencer a Municipal con un doblete de Larissa Arias",
+      "link": "https://www.prensalibre.com/deportes/futbol-nacional/cuilco-conquista-su-segundo-titulo-nacional-tras-vencer-a-municipal-con-un-doblete-de-larissa-arias-breaking/",
+      "fecha": "Sat, 12 Dec 2026 23:17:00 +0000",
+      "categoria": "Fútbol Nacional",
+      "resumen": "El conjunto huehueteco se proclamó campeón del Torneo Apertura 2026 de la Liga Femenina de Guatemala, tras imponerse 2-0 a Municipal en el partido de vuelta y cerrar la serie con un marcador global de 3-1."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Justin Timberlake estrenó su docuserie: ¿cómo reaccionó Britney Spears?",
+      "link": "https://www.prensalibre.com/vida/escenario/justin-timberlake-estreno-su-docuserie-como-reacciono-britney-spears/",
+      "fecha": "Sat, 12 Dec 2026 23:10:00 +0000",
+      "categoria": "Escenario",
+      "resumen": "Britney Spears compartió un fragmento de su libro de memorias en el que recuerda el videoclip que Timberlake lanzó tras su ruptura y cómo reaccionó la prensa."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "EN VIVO &#124; Municipal vs. Mixco: siga el partido por el boleto a la final del Apertura 2026",
+      "link": "https://www.prensalibre.com/deportes/futbol-nacional/en-vivo-municipal-vs-mixco-siga-el-partido-por-el-boleto-a-la-final-del-apertura-2026-breaking/",
+      "fecha": "Sat, 12 Dec 2026 23:00:00 +0000",
+      "categoria": "Fútbol Nacional",
+      "resumen": "Los escarlatas, que avanzan con un empate, y los chicharroneros, obligados a ganar, se miden en el estadio Manuel Felipe Carrera tras el 2-2 de la ida para conocer al primer finalista del torneo."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Video: Un pueblo arrasado, 11 muertos y cientos de heridos en explosión en una fábrica serbia",
+      "link": "https://www.prensalibre.com/internacional/video-un-pueblo-arrasado-11-muertos-y-cientos-de-heridos-en-explosion-en-una-fabrica-serbia/",
+      "fecha": "Sat, 12 Dec 2026 20:48:34 +0000",
+      "categoria": "Internacional",
+      "resumen": "Al menos cuatro explosiones se sucedieron en una secuencia que comenzó sobre las 3.30 horas, informaron autoridades serbias."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Así se vive la devoción por la Virgen de Guadalupe en la Ciudad de Guatemala este 12 de diciembre de 2026",
+      "link": "https://www.prensalibre.com/vida/asi-se-vive-la-devocion-por-la-virgen-de-guadalupe-en-la-ciudad-de-guatemala-este-12-de-diciembre-de-2026/",
+      "fecha": "Sat, 12 Dec 2026 20:30:00 +0000",
+      "categoria": "Vida",
+      "resumen": "Familias guatemaltecas visitan el Santuario de Nuestra Señora de Guadalupe y acompañan el recorrido de la procesión que salió de ese templo y recorre calles de las zonas 1, 2 y 3 capitalinas."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Otra goleada del Barcelona: vence 6-0 al Málaga y sigue firme en el liderato de LaLiga",
+      "link": "https://www.prensalibre.com/deportes/futbol-internacional/otra-goleada-del-barcelona-vence-6-0-al-malaga-y-sigue-firme-en-el-liderato-de-laliga-breaking/",
+      "fecha": "Sat, 12 Dec 2026 19:33:00 +0000",
+      "categoria": "Fútbol Internacional",
+      "resumen": "El equipo de Hansi Flick sumó otra goleada en LaLiga y llegó a 48 puntos. Fermín López y Gabriel Jesús marcaron dos goles cada uno en el triunfo sobre el Málaga en La Rosaleda."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Accidente de tránsito deja al menos una decena de heridos en ruta Interamericana",
+      "link": "https://www.prensalibre.com/guatemala/sucesos/accidente-de-transito-deja-al-menos-una-decena-de-heridos-en-ruta-interamericana/",
+      "fecha": "Sat, 12 Dec 2026 19:15:59 +0000",
+      "categoria": "Sucesos",
+      "resumen": "Tránsito complicado por choque de un microbús y otro vehículo particular, informaron los Bomberos Municipales Departamentales."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Una hermosa representación a gran escala del nacimiento de Jesús",
+      "link": "https://www.prensalibre.com/economia/vida-empresarial/una-hermosa-representacion-a-gran-escala-del-nacimiento-de-jesus/",
+      "fecha": "Sat, 12 Dec 2026 19:10:43 +0000",
+      "categoria": "Vida Empresarial",
+      "resumen": "Como parte de la celebración de la Navidad, una época que invita a reencontrarnos con nuestras tradiciones, el Instituto de Recreación de los Trabajadores de la Empresa Privada de Guatemala (IRTRA) presenta su tradicional nacimiento navideño en Los Hostales del IRTRA, en Retalhuleu."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Municipal vs. Mixco: historial de semifinales y lo que se juega hoy en El Trébol",
+      "link": "https://www.prensalibre.com/deportes/futbol-nacional/mixco-vs-municipal-historial-de-semifinales-y-lo-que-se-juega-hoy-en-el-trebol-breaking/",
+      "fecha": "Sat, 12 Dec 2026 18:24:13 +0000",
+      "categoria": "Fútbol Nacional",
+      "resumen": "Los chicharroneros necesitan ganar como visitantes para meterse en la final del Apertura 2026, mientras los escarlatas avanzan con un empate."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "VIDEO: Así fue el gol 989 de Cristiano Ronaldo en el triunfo del Al Nassr ante el Al Shabab",
+      "link": "https://www.prensalibre.com/deportes/futbol-internacional/video-asi-fue-el-gol-989-de-cristiano-ronaldo-en-el-triunfo-del-al-nassr-ante-el-al-shabab-breaking/",
+      "fecha": "Sat, 12 Dec 2026 18:09:50 +0000",
+      "categoria": "Fútbol Internacional",
+      "resumen": "El portugués empató con un remate de derecha tras un pase de João Félix y el Al Nassr se impuso 2-1 para quedar segundo en la Liga Saudí, mientras Ronaldo queda a 11 goles de los mil."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "La madre de RJ Mitte difunde un video del actor grabado días antes de morir. ¿Qué mensaje dejó el actor?",
+      "link": "https://www.prensalibre.com/vida/escenario/la-madre-de-rj-mitte-difunde-un-video-del-actor-grabado-dias-antes-de-morir-que-mensaje-dejo-el-actor/",
+      "fecha": "Sat, 12 Dec 2026 18:02:15 +0000",
+      "categoria": "Escenario",
+      "resumen": "El actor de Breaking Bad grabó el mensaje para el Día Internacional de las Personas con Discapacidad. Su madre lo compartió en Instagram."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "EN VIVO &#124; Málaga vs. Barcelona: siga el minuto a minuto de la jornada 16 de LaLiga",
+      "link": "https://www.prensalibre.com/deportes/futbol-internacional/en-vivo-malaga-vs-barcelona-siga-el-minuto-a-minuto-de-la-jornada-16-de-laliga-breaking/",
+      "fecha": "Sat, 12 Dec 2026 17:30:00 +0000",
+      "categoria": "Fútbol Internacional",
+      "resumen": "El Barcelona visita al Málaga en La Rosaleda con la oportunidad de ampliar su ventaja sobre el Real Madrid y consolidarse en el liderato del campeonato español."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Alec Baldwin propone una categoría en los premios Óscar para actuaciones con IA",
+      "link": "https://www.prensalibre.com/vida/escenario/alec-baldwin-propone-una-categoria-en-los-premios-oscar-para-actuaciones-con-ia/",
+      "fecha": "Sat, 12 Dec 2026 16:28:36 +0000",
+      "categoria": "Escenario",
+      "resumen": "El actor plantea separar las actuaciones con inteligencia artificial de las interpretaciones humanas y defiende el uso de esa tecnología para reducir costos de producción."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Día de la Virgen de Guadalupe: Estas son las recomendaciones que emiten los Bomberos Voluntarios",
+      "link": "https://www.prensalibre.com/vida/dia-de-la-virgen-de-guadalupe-estas-son-las-recomendaciones-que-emiten-los-bomberos-voluntarios/",
+      "fecha": "Sat, 12 Dec 2026 15:32:13 +0000",
+      "categoria": "Vida",
+      "resumen": "Socorristas dieron recomendaciones de seguridad a quienes acuden al santuario de Nuestra Señora de Guadalupe, en zona 1 capitalina."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Gobernación entrega autopatrullas, fusiles y drones a la PNC",
+      "link": "https://www.prensalibre.com/guatemala/justicia/gobernacion-entrega-utopatrullas-fusiles-y-drones-a-la-pnc/",
+      "fecha": "Sat, 12 Dec 2026 14:26:14 +0000",
+      "categoria": "Justicia",
+      "resumen": "Vehículos y equipo serán destinados a reforzar las labores operativas de la Policía, principalmente en lugares de alto riesgo."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Municipal vs. Mixco: qué necesita cada equipo para avanzar a la final del Apertura 2026",
+      "link": "https://www.prensalibre.com/deportes/futbol-nacional/municipal-vs-mixco-que-necesita-cada-equipo-para-avanzar-a-la-final-del-apertura-2026-breaking/",
+      "fecha": "Sat, 12 Dec 2026 13:29:00 +0000",
+      "categoria": "Fútbol Nacional",
+      "resumen": "El empate en el partido de ida dejó abierta la eliminatoria. Los escarlatas buscarán aprovechar su ventaja deportiva, mientras los chicharroneros intentarán dar la sorpresa en El Trébol."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "En directo: Gobierno entrega vehículos nuevos a la PNC",
+      "link": "https://www.prensalibre.com/guatemala/justicia/en-directo-gobierno-entrega-vehiculos-nuevos-a-la-pnc/",
+      "fecha": "Sat, 12 Dec 2026 13:11:16 +0000",
+      "categoria": "Guatemala",
+      "resumen": "Al menos 500 vehículos se agregarán a la flota de la Polcía, informaron las autoridades."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Salario mínimo 2027: qué dice el IGSS sobre el aumento, la inflación y el empleo formal",
+      "link": "https://www.prensalibre.com/economia/salario-minimo-2027-que-dice-el-igss-sobre-el-aumento-la-inflacion-y-el-empleo-formal/",
+      "fecha": "Sat, 12 Dec 2026 12:00:00 +0000",
+      "categoria": "Economía",
+      "resumen": "El análisis técnico del IGSS identifica condiciones económicas favorables para un aumento al salario mínimo, menciona el precio de los combustibles y mantener el poder adquisitivo del trabajador, entre otros indicadores, pero advierte sobre algunos riesgos, entre estos, que el incremento no debe ser desproporcionado."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Ley Antilavado: cuándo comenzarán a aplicarse los nuevos controles en Guatemala",
+      "link": "https://www.prensalibre.com/economia/ley-antilavado-cuando-comenzaran-a-aplicarse-los-nuevos-controles-en-guatemala/",
+      "fecha": "Sat, 12 Dec 2026 11:45:00 +0000",
+      "categoria": "Economía",
+      "resumen": "Aunque el reglamento de la Ley Antilavado entrará en vigor el 18 de diciembre, las entidades tendrán hasta 180 días hábiles para implementar determinados controles."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "El sextante, el utensilio de hace 300 años clave en el espacio si falla la tecnología más sofisticada",
+      "link": "https://www.prensalibre.com/tecnologia-mig/bbc-news-mundo-tecnologia/el-sextante-el-utensilio-de-hace-300-anos-clave-en-el-espacio-si-falla-la-tecnologia-mas-sofisticada/",
+      "fecha": "Sat, 12 Dec 2026 11:39:36 +0000",
+      "categoria": "BBC News Mundo",
+      "resumen": "Un antiguo instrumento de navegación marítima ha resultado ser una alternativa para los astronautas en sus misiones cada vez más lejanas y peligrosas."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Giana Monami, la doctora que examina científicamente los milagros del santuario de Lourdes",
+      "link": "https://www.prensalibre.com/internacional/bbc-news-mundo-internacional/giana-monami-la-doctora-que-examina-cientificamente-los-milagros-del-santuario-de-lourdes/",
+      "fecha": "Sat, 12 Dec 2026 10:14:27 +0000",
+      "categoria": "BBC News Mundo",
+      "resumen": "La doctora italiana Giana Monami se dedica a aplicar la ciencia para poner a prueba las afirmaciones de curaciones instantáneas, inexplicables y permanentes."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Francisco Arredondo afrontará el Dakar 2027 en un regreso a los orígenes de la competencia",
+      "link": "https://www.prensalibre.com/deportes/francisco-arredondo-afrontara-el-dakar-2027-en-un-regreso-a-los-origenes-de-la-competencia-breaking/",
+      "fecha": "Sat, 12 Dec 2026 10:00:00 +0000",
+      "categoria": "Deportes",
+      "resumen": "El piloto guatemalteco vivirá una edición especial del rally más extremo del mundo, que volverá a conectar Europa con África y le traerá recuerdos de su debut en 2004."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Cierre del parole de reunificación familiar desata angustia y desprotección entre guatemaltecos en EE. UU.",
+      "link": "https://www.prensalibre.com/guatemala/cierre-del-parole-de-reunificacion-familiar-desata-angustia-y-desproteccion-entre-guatemaltecos-en-ee-uu/",
+      "fecha": "Sat, 12 Dec 2026 10:00:00 +0000",
+      "categoria": "Guatemala",
+      "resumen": "Líderes migrantes y expertos alertan que la cancelación del beneficio deja en la indefensión laboral y emocional a miles de familias guatemaltecas."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Ley Antilavado en Guatemala: quiénes deben inscribirse ante la IVE y cuáles son los plazos",
+      "link": "https://www.prensalibre.com/economia/ley-antilavado-en-guatemala-quienes-deben-inscribirse-ante-la-ive-y-cuales-son-los-plazos/",
+      "fecha": "Sat, 12 Dec 2026 10:00:00 +0000",
+      "categoria": "Economía",
+      "resumen": "El próximo 18 de diciembre entrará en vigor el reglamento de la Ley Antilavado, contenida en el decreto 15-2026, con lo que comenzará el período de inscripción ante la Intendencia de Verificación Especial (IVE). La normativa establece nuevas disposiciones y amplía las responsabilidades de las personas obligadas."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Una serie de explosiones en una fábrica de explosivos cerca de Belgrado, capital de Serbia, deja al menos 700 heridos",
+      "link": "https://www.prensalibre.com/internacional/bbc-news-mundo-internacional/una-serie-de-explosiones-en-una-fabrica-de-explosivos-cerca-de-belgrado-capital-de-serbia-deja-al-menos-700-heridos/",
+      "fecha": "Sat, 12 Dec 2026 09:24:38 +0000",
+      "categoria": "BBC News Mundo",
+      "resumen": "Las autoridades han evacuado a decenas de personas que viven cerca del complejo industrial Prva Iskra, especializado en la producción de explosivos."
+    },
     {
       "fuente": "Prensa Libre",
       "titulo": "El SP aún no define la distribución de 29 vehículos adjudicados, entre ellos dos camionetas blindadas",
@@ -593,206 +793,6 @@
       "fecha": "Fri, 11 Dec 2026 01:49:19 +0000",
       "categoria": "Comunitario",
       "resumen": "Llorando, asustada y con ropa en una maleta, una menor buscó en un centro comercial de Mixco el refugio que, de acuerdo con su testimonio, no encontró en su propia familia."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Comisión judicial del COG reduce beneficios económicos y solicita acompañamiento del MP",
-      "link": "https://www.prensalibre.com/guatemala/justicia/comision-judicial-del-cog-reduce-beneficios-economicos-y-solicita-acompanamiento-del-mp-breaking/",
-      "fecha": "Fri, 11 Dec 2026 01:42:39 +0000",
-      "categoria": "Justicia",
-      "resumen": "La comisión temporal del COG ordenó reducir de Q5 mil a Q3 mil el pago de dietas y de Q45 mil a Q15 mil los gastos de representación del presidente del Comité Ejecutivo."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Florida ejecuta a un hombre de 80 años y rompe su récord de pena de muerte en 2026",
-      "link": "https://www.prensalibre.com/internacional/florida-ejecuta-a-un-hombre-de-80-anos-y-rompe-su-record-de-pena-de-muerte-en-2026/",
-      "fecha": "Fri, 11 Dec 2026 01:26:06 +0000",
-      "categoria": "Internacional",
-      "resumen": "Florida ejecutó a Willie Seth Crain, de 80 años, y alcanzó 22 ejecuciones en 2026, una cifra récord que supera la registrada en años anteriores."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Trump conversa con Gadi Eisenkot, el nuevo primer ministro de Israel: qué cambia en la relación entre ambos países",
-      "link": "https://www.prensalibre.com/internacional/trump-conversa-con-gadi-eisenkot-el-nuevo-primer-ministro-de-israel-que-cambia-en-la-relacion-entre-ambos-paises/",
-      "fecha": "Fri, 11 Dec 2026 01:13:01 +0000",
-      "categoria": "Internacional",
-      "resumen": "La llegada de Gadi Eisenkot al poder abre una nueva etapa en Israel, mientras Trump reafirma la alianza y la cooperación entre ambos países."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "¿Qué es lo más importante de la Navidad?",
-      "link": "https://www.prensalibre.com/vida/salud-y-familia/que-es-lo-mas-importante-de-la-navidad/",
-      "fecha": "Fri, 11 Dec 2026 01:06:49 +0000",
-      "categoria": "Salud y Familia",
-      "resumen": "Entre tamales, convivios y regalos, es fácil perder de vista lo esencial de la Navidad. Conozca cuál es el verdadero sentido de esta fiesta."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "El Niño y salario mínimo 2027: siete de cada 10 productores agrícolas podrían reducir o modificar la contratación de trabajadores",
-      "link": "https://www.prensalibre.com/economia/el-nino-y-salario-minimo-2027-siete-de-cada-10-productores-agricolas-podrian-reducir-o-modificar-la-contratacion-de-trabajadores/",
-      "fecha": "Fri, 11 Dec 2026 01:00:00 +0000",
-      "categoria": "Economía",
-      "resumen": "La Cámara del Agro de Guatemala (Camagro) solicita tres acciones al Gobierno y al Congreso ante el riesgo de pérdidas en la producción agrícola por el fenómeno de El Niño y el posible incremento de los costos laborales."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Sosep adjudicó Q89 mil 400 en desayunos para actividad de fin de año",
-      "link": "https://www.prensalibre.com/guatemala/comunitario/sosep-adjudico-q89-mil-400-en-desayunos-para-actividad-de-fin-de-ano/",
-      "fecha": "Fri, 11 Dec 2026 00:29:00 +0000",
-      "categoria": "Comunitario",
-      "resumen": "La Secretaría de Obras Sociales de la Esposa del Presidente (Sosep) llevó a cabo una actividad para presentar los resultados de su ejecución y los logros alcanzados en el 2026."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "El funcionario paraguayo destituido tras firmar un acuerdo con Kailasa, un país que no existe",
-      "link": "https://www.prensalibre.com/internacional/bbc-news-mundo-internacional/el-funcionario-paraguayo-destituido-tras-firmar-un-acuerdo-con-kailasa-un-pais-que-no-existe-2/",
-      "fecha": "Thu, 10 Dec 2026 23:55:17 +0000",
-      "categoria": "BBC News Mundo",
-      "resumen": "El gobierno de Paraguay destituyó a un alto funcionario por haber firmado un documento de cooperación con Estados Unidos de Kailasa, un país inexistente cuyo líder fue acusado de acoso y abuso sexual."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Ruta Interamericana: retiran bloqueo en el km 124 tras más de siete horas de protesta por daños causados por incendio de camión cisterna",
-      "link": "https://www.prensalibre.com/guatemala/comunitario/bloqueo-en-la-ruta-interamericana-vecinos-exigen-el-pago-de-danos-causados-por-incendio-de-camion-cisterna-breaking/",
-      "fecha": "Thu, 10 Dec 2026 23:49:59 +0000",
-      "categoria": "Comunitario",
-      "resumen": "La circulación vehicular fue restablecida cerca de Los Encuentros, donde vecinos bloquearon la ruta Interamericana para exigir una compensación por los daños sufridos durante el incendio de un camión cisterna."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Avión regresa a Los Ángeles por amenaza de bomba y video muestra la llegada de la policía",
-      "link": "https://www.prensalibre.com/internacional/avion-regresa-a-los-angeles-por-amenaza-de-bomba-y-video-muestra-la-llegada-de-la-policia/",
-      "fecha": "Thu, 10 Dec 2026 23:41:30 +0000",
-      "categoria": "Internacional",
-      "resumen": "Un avión con destino a Estambul regresó al aeropuerto de Los Ángeles porque uno de los pasajeros hizo una amenaza de bomba."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Fiona sale al rescate: Cameron Diaz responde a las críticas por el rediseño de los personajes de “Shrek 5”",
-      "link": "https://www.prensalibre.com/vida/escenario/fiona-sale-al-rescate-cameron-diaz-responde-a-las-criticas-por-el-rediseno-de-los-personajes-de-shrek-5/",
-      "fecha": "Thu, 10 Dec 2026 23:20:15 +0000",
-      "categoria": "Escenario",
-      "resumen": "La actriz que da voz a Fiona defendió los cambios en la apariencia de los personajes y destacó la evolución de la animación a lo largo de la saga."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Copa ENERGUATE 2026 ya tiene campeones",
-      "link": "https://www.prensalibre.com/economia/vida-empresarial/copa-energuate-2026-ya-tiene-campeones/",
-      "fecha": "Thu, 10 Dec 2026 23:09:47 +0000",
-      "categoria": "Vida Empresarial",
-      "resumen": "Coatepeque, Quetzaltenango en la categoría Sub-14 femenina; y San Francisco El Alto, Totonicapán en las categorías Sub-10 masculina y Sub-14 masculina son los campeones de la Copa ENERGUATE en su edición 2026, consolidándose como uno de los programas deportivos y de integración comunitaria más importantes impulsados por ENERGUATE, la distribuidora de energía eléctrica más grande de Guatemala."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Xelajú MC desata la fiesta en el Mario Camposeco: golea 3-0 y deja contra las cuerdas a Antigua GFC",
-      "link": "https://www.prensalibre.com/deportes/futbol-nacional/xelaju-mc-desata-la-fiesta-en-el-mario-camposeco-golea-3-0-y-deja-contra-las-cuerdas-a-antigua-gfc/",
-      "fecha": "Thu, 10 Dec 2026 23:05:00 +0000",
-      "categoria": "Fútbol Nacional",
-      "resumen": "Xelajú MC firmó una actuación redonda ante su afición y venció 3-0 a Antigua GFC, resultado que lo acerca significativamente a la final del Torneo Apertura 2026."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Plan Águila: PNC detalla los resultados de los operativos policiales con apoyo de drones",
-      "link": "https://www.prensalibre.com/guatemala/comunitario/plan-aguila-pnc-detalla-los-resultados-de-los-operativos-policiales-con-apoyo-de-drones/",
-      "fecha": "Thu, 10 Dec 2026 23:03:17 +0000",
-      "categoria": "Comunitario",
-      "resumen": "La PNC reveló los resultados del plan Águila, una estrategia de vigilancia con drones que durante un mes permitió reforzar la seguridad y el control territorial en el Distrito Central."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Reglamento ley antilavado: estas son las infracciones que pueden generar multas para empresas y profesionales",
-      "link": "https://www.prensalibre.com/economia/reglamento-ley-antilavado-estas-son-las-infracciones-que-pueden-generar-multas-para-empresas-y-profesionales/",
-      "fecha": "Thu, 10 Dec 2026 23:00:00 +0000",
-      "categoria": "Economía",
-      "resumen": "El reglamento establece un régimen sancionatorio administrativo para quienes incumplan las obligaciones de prevención, identificación de clientes, monitoreo y reporte de operaciones. Las infracciones se clasifican en leves, moderadas y graves, y las sanciones pueden aumentar en caso de reincidencia."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Alianza estratégica para impulsar proyectos con pantallas LED en Guatemala",
-      "link": "https://www.prensalibre.com/economia/vida-empresarial/alianza-estrategica-para-impulsar-proyectos-con-pantallas-led-en-guatemala/",
-      "fecha": "Thu, 10 Dec 2026 22:28:24 +0000",
-      "categoria": "Vida Empresarial",
-      "resumen": "La tecnología LED de LG Electronics y la experiencia de SISTASA como integrador especializado se unen para ofrecer soluciones de visualización de calidad y mayor valor a proyectos empresariales. Esta combinación permitirá aportar valor a proyectos de comunicación visual, publicidad y transformación de espacios comerciales y corporativos."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Iglesia católica reconoce a Raquel Zelaya y Catalina Soberanis por su aporte a los Acuerdos de Paz",
-      "link": "https://www.prensalibre.com/guatemala/comunitario/iglesia-catolica-reconoce-a-raquel-zelaya-y-catalina-soberanis-por-su-aporte-a-los-acuerdos-de-paz/",
-      "fecha": "Thu, 10 Dec 2026 22:06:28 +0000",
-      "categoria": "Comunitario",
-      "resumen": "La Iglesia católica reconoció a Raquel Zelaya y Catalina Soberanis por su aporte histórico a las negociaciones que llevaron a la firma de la paz en 1996."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Quiénes eran Joseph Olsen y Gene Milner, los hombres que murieron en un accidente de helicóptero en Florida?",
-      "link": "https://www.prensalibre.com/internacional/quienes-eran-joseph-olsen-y-gene-milner-los-hombres-que-murieron-en-un-accidente-de-helicoptero-en-florida/",
-      "fecha": "Thu, 10 Dec 2026 22:06:10 +0000",
-      "categoria": "Internacional",
-      "resumen": "Las autoridades de EE. UU. dieron más detalles de las víctimas de un accidente de helicóptero ocurrido en Florida el pasado 2 de diciembre."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Transferencias de dinero: estos datos deberán acompañar las operaciones bajo el nuevo reglamento antilavado",
-      "link": "https://www.prensalibre.com/economia/transferencias-de-dinero-estos-datos-deberan-acompanar-las-operaciones-bajo-el-nuevo-reglamento-antilavado/",
-      "fecha": "Thu, 10 Dec 2026 22:00:00 +0000",
-      "categoria": "Economía",
-      "resumen": "El reglamento establece requisitos de identificación para las transferencias nacionales y transfronterizas, así como controles para las empresas que participan como intermediarias o prestan servicios de envío de fondos y valores."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Honduras entrega al FBI a hondureño acusado de asesinar a una guatemalteca en Pensilvania",
-      "link": "https://www.prensalibre.com/internacional/honduras-entrega-al-fbi-a-hondureno-acusado-de-asesinar-a-una-guatemalteca-en-pensilvania/",
-      "fecha": "Thu, 10 Dec 2026 21:54:14 +0000",
-      "categoria": "Internacional",
-      "resumen": "Honduras entregó al FBI a un hondureño requerido por su presunta participación en el asesinato de la guatemalteca María Bernarda Popol en Pensilvania."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Falsos policías y un rescate de US$100 millones: El caso de un secuestro en Los Ángeles, California",
-      "link": "https://www.prensalibre.com/internacional/falsos-policias-y-un-rescate-de-us100-millones-el-caso-de-un-secuestro-en-los-angeles-california/",
-      "fecha": "Thu, 10 Dec 2026 21:31:42 +0000",
-      "categoria": "Internacional",
-      "resumen": "Los dos hombres, supuestamente vestidos con uniformes de estilo policial, efectuaron una detención vehicular ilegal antes de esposar y retener a las víctimas."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Operativo revela seis puntos de extracción ilegal de jade y oro vinculados con Los Mendoza",
-      "link": "https://www.prensalibre.com/guatemala/operativo-revela-seis-puntos-de-extraccion-ilegal-de-jade-y-oro-vinculados-con-los-mendoza/",
-      "fecha": "Thu, 10 Dec 2026 21:31:16 +0000",
-      "categoria": "Guatemala",
-      "resumen": "El operativo documentó seis puntos de extracción ilegal de jade y oro en Montaña Chiclera, donde localizaron ocho máquinas y un posible vínculo con Los Mendoza."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Gadi Eisenkot se convierte en el nuevo primer ministro de Israel en reemplazo de Netanyahu tras ganar la votación en el Parlamento",
-      "link": "https://www.prensalibre.com/internacional/bbc-news-mundo-internacional/gadi-eisenkot-se-convierte-en-el-nuevo-primer-ministro-de-israel-en-reemplazo-de-netanyahu-tras-ganar-la-votacion-en-el-parlamento/",
-      "fecha": "Thu, 10 Dec 2026 21:11:26 +0000",
-      "categoria": "BBC News Mundo",
-      "resumen": "La investidura de Eisenkot pone fin al último mandato de Netanyahu, el primer ministro que más tiempo ha permanecido en el poder en Israel."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "¿Hackeos con IA?: Las fallas en sitios de desempleo de 17 estados que EE. UU. investiga",
-      "link": "https://www.prensalibre.com/internacional/hackeos-con-ia-las-fallas-en-sitios-de-desempleo-de-17-estados-que-ee-uu-investiga/",
-      "fecha": "Thu, 10 Dec 2026 21:01:53 +0000",
-      "categoria": "Internacional",
-      "resumen": "Una serie de supuestos ciberataques con IA habrían afectado los sitios web de desempleos de al menos 17 estados en EE. UU."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Reglamento ley antilavado: qué deberán hacer abogados, notarios y otros profesionales para cumplir con la normativa",
-      "link": "https://www.prensalibre.com/economia/reglamento-ley-antilavado-que-deberan-hacer-abogados-notarios-y-otros-profesionales-para-cumplir-con-la-normativa/",
-      "fecha": "Thu, 10 Dec 2026 21:00:00 +0000",
-      "categoria": "Economía",
-      "resumen": "El nuevo reglamento establece un régimen especial para determinados profesionales universitarios y notarios que realizan actividades reguladas por la ley. Entre las obligaciones figuran conservar registros de clientes, identificar operaciones inusuales y comunicar avisos a la IVE."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Xelajú MC vs. Antigua GFC EN VIVO: siga el minuto a minuto de la semifinal de ida del Apertura 2026",
-      "link": "https://www.prensalibre.com/deportes/futbol-nacional/xelaju-mc-vs-antigua-gfc-en-vivo-siga-el-minuto-a-minuto-de-la-semifinal-de-ida-del-apertura-2026/",
-      "fecha": "Thu, 10 Dec 2026 20:00:00 +0000",
-      "categoria": "Fútbol Nacional",
-      "resumen": "El estadio Mario Camposeco será el escenario donde Xelajú MC y Antigua GFC comiencen una semifinal que promete intensidad, emociones y un cupo en la final del Apertura 2026."
     }
   ]
 }
