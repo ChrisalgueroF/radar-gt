@@ -1,7 +1,231 @@
 {
-  "actualizado": "2026-12-16T07:55:56.103Z",
+  "actualizado": "2026-12-16T18:48:09.562Z",
   "total": 99,
   "noticias": [
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "La CC suspende la Ley Marco de Ciberseguridad un día antes de que entrara en vigor",
+      "link": "https://www.prensalibre.com/guatemala/justicia/la-cc-suspende-la-ley-marco-de-ciberseguridad-un-dia-antes-de-que-entrara-en-vigor-breaking/",
+      "fecha": "Wed, 16 Dec 2026 18:09:16 +0000",
+      "categoria": "Justicia",
+      "resumen": "La Corte de Constitucionalidad frenó el Decreto 26-2026. La ley suspendida facultaba a los jueces para ordenar la entrega de datos vinculados con una investigación penal y, a solicitud del MP, el registro de sistemas."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Luis Enrique suma otro trofeo con el PSG: la Intercontinental ya es su título número 14",
+      "link": "https://www.prensalibre.com/deportes/futbol-internacional/luis-enrique-suma-otro-trofeo-con-el-psg-la-intercontinental-ya-es-su-titulo-numero-14/",
+      "fecha": "Wed, 16 Dec 2026 18:06:11 +0000",
+      "categoria": "Fútbol Internacional",
+      "resumen": "El PSG de Luis Enrique sigue haciendo historia y demuestra su poderío internacional al conquistar su segunda Copa Intercontinental consecutiva."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Salario mínimo 2027 queda en manos de Arévalo tras falta de consenso entre trabajadores y empleadores",
+      "link": "https://www.prensalibre.com/economia/salario-minimo-2027-queda-en-manos-de-arevalo-tras-falta-de-consenso-entre-trabajadores-y-empleadores-breaking/",
+      "fecha": "Wed, 16 Dec 2026 18:01:19 +0000",
+      "categoria": "Economía",
+      "resumen": "Diputados del bloque VOS piden un incremento salarial de al menos 10%, mientras que el Mintrab señala que la decisión final corresponde al presidente Bernardo Arévalo."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Aguinaldo 2026: cuándo equivale a un salario completo y cómo calcularlo en otros casos",
+      "link": "https://www.prensalibre.com/guatemala/aguinaldo-2026-cuando-equivale-a-un-salario-completo-y-como-calcularlo-en-otros-casos/",
+      "fecha": "Wed, 16 Dec 2026 18:00:00 +0000",
+      "categoria": "Guatemala",
+      "resumen": "El salario ordinario y el tiempo laborado son los dos factores que determinan cuánto dinero debe recibir un trabajador en concepto de aguinaldo."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Florida bajo alerta por tormentas y frío: vuelos registran retrasos y cancelaciones en Orlando",
+      "link": "https://www.prensalibre.com/internacional/florida-bajo-alerta-por-tormentas-y-frio-vuelos-registran-retrasos-y-cancelaciones-en-orlando/",
+      "fecha": "Wed, 16 Dec 2026 17:50:45 +0000",
+      "categoria": "Internacional",
+      "resumen": "Se espera que las últimas bandas de lluvia y tormentas se alejen de Florida este jueves 17 de diciembre, debido al ingreso de una masa de aire más fresco y seco."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Bebé rescatada del vientre de su madre tras ataque frente a un club nocturno en la zona 4 recibe el alta médica",
+      "link": "https://www.prensalibre.com/guatemala/comunitario/bebe-rescatada-del-vientre-de-su-madre-tras-ataque-frente-a-un-club-nocturno-en-la-zona-4-recibe-el-alta-medica-breaking/",
+      "fecha": "Wed, 16 Dec 2026 17:25:51 +0000",
+      "categoria": "Comunitario",
+      "resumen": "Tras dos semanas en cuidados críticos, la recién nacida recibió el alta médica en condiciones estables y fue entregada a la PGN en compañía de su abuela materna."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "“Molesto, muy molesto”: así reaccionó Amarini Villatoro al fallo que dejó al Cartaginés fuera de la final",
+      "link": "https://www.prensalibre.com/deportes/futbol-internacional/molesto-muy-molesto-asi-reacciono-amarini-villatoro-al-fallo-que-dejo-al-cartagines-fuera-de-la-final/",
+      "fecha": "Wed, 16 Dec 2026 16:48:25 +0000",
+      "categoria": "Fútbol Internacional",
+      "resumen": "El entrenador guatemalteco, Amarini Villatoro, calificó la sanción de injusticia deportiva, advirtió sobre el precedente que podría sentar en el futbol costarricense y no descartó acudir al TAS."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Qué se sabe del asesinato de Crisman Monzón, directora de la cárcel Santa Teresa, zona 18",
+      "link": "https://www.prensalibre.com/guatemala/sucesos/que-se-sabe-del-asesinato-de-crisman-monzon-directora-de-la-carcel-santa-teresa-zona-18-breaking/",
+      "fecha": "Wed, 16 Dec 2026 16:33:44 +0000",
+      "categoria": "Sucesos",
+      "resumen": "La directora del centro carcelario para mujeres murió a consecuencia de múltiples heridas de bala. Las autoridades investigan las circunstancias del crimen."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Despiden a dos controladores aéreos tras accidente en aeropuerto LaGuardia: de qué los acusa EE. UU.",
+      "link": "https://www.prensalibre.com/internacional/despiden-a-dos-controladores-aereos-tras-accidente-en-aeropuerto-laguardia-de-que-los-acusa-ee-uu/",
+      "fecha": "Wed, 16 Dec 2026 16:24:55 +0000",
+      "categoria": "Internacional",
+      "resumen": "Seis trabajadores, incluidos dos controladores aéreos, fueron despedidos por el accidente en el aeropuerto LaGuardia en marzo de este año que dejó dos fallecidos."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Cameron Díaz tiene “Un mal día” con buenos resultados en Netflix: Todo sobre su nueva comedia",
+      "link": "https://www.prensalibre.com/vida/escenario/cameron-diaz-tiene-un-mal-dia-con-buenos-resultados-en-netflix-todo-sobre-su-nueva-comedia/",
+      "fecha": "Wed, 16 Dec 2026 16:20:00 +0000",
+      "categoria": "Escenario",
+      "resumen": "La actriz estadounidense vuelve a estelarizar una cinta en la que se convierte en una mamá a la que se le complica la vida cotidiana."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "¿GTA 6 llegará pronto a PC? Jugadores consiguen ejecutar el videojuego antes de su lanzamiento",
+      "link": "https://www.prensalibre.com/vida/escenario/gta-6-llegara-pronto-a-pc-jugadores-consiguen-ejecutar-el-videojuego-antes-de-su-lanzamiento/",
+      "fecha": "Wed, 16 Dec 2026 16:03:50 +0000",
+      "categoria": "Escenario",
+      "resumen": "La falta de información concreta ha propiciado la aparición de supuestos emuladores que se promocionan como versiones anticipadas de GTA VI."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "“Sí, claro que me asusté”: Marc Cucurella revela qué le dijo a Lionel Messi en la final del Mundial 2026",
+      "link": "https://www.prensalibre.com/deportes/futbol-internacional/si-claro-que-me-asuste-marc-cucurella-revela-que-le-dijo-a-lionel-messi-en-la-final-del-mundial-2026/",
+      "fecha": "Wed, 16 Dec 2026 15:56:43 +0000",
+      "categoria": "Fútbol Internacional",
+      "resumen": "Lo que parecía un cruce tenso entre Marc Cucurella y Lionel Messi en la final del Mundial 2026 escondía una inesperada muestra de admiración del defensor español hacia el argentino."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Mundial 2030: así se reparten los cupos entre la Concacaf, la Conmebol y las demás confederaciones",
+      "link": "https://www.prensalibre.com/deportes/futbol-internacional/mundial-2030-asi-se-reparten-los-cupos-entre-la-concacaf-la-conmebol-y-las-demas-confederaciones/",
+      "fecha": "Wed, 16 Dec 2026 15:35:03 +0000",
+      "categoria": "Fútbol Internacional",
+      "resumen": "Sudamérica contará con tres cupos directos adicionales para el Mundial 2030, según aprobó este miércoles el Consejo de la Fifa."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Capturan a presunto sicario implicado en el asesinato del jefe de Comunicación de la Municipalidad de Iztapa",
+      "link": "https://www.prensalibre.com/guatemala/justicia/capturan-a-presunto-sicario-implicado-en-el-asesinato-del-jefe-de-comunicacion-de-la-municipalidad-de-iztapa-breaking/",
+      "fecha": "Wed, 16 Dec 2026 14:58:27 +0000",
+      "categoria": "Justicia",
+      "resumen": "La PNC efectuó cuatro allanamientos como parte de la investigación por el crimen de un funcionario municipal de Iztapa, Escuintla."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Lotería de visas DV-2027: Juez ordena a EE. UU. reabrir las inscripciones y fija un plazo al gobierno",
+      "link": "https://www.prensalibre.com/internacional/loteria-de-visas-dv-2027-juez-ordena-a-ee-uu-reabrir-las-inscripciones-y-fija-un-plazo-al-gobierno/",
+      "fecha": "Wed, 16 Dec 2026 14:26:11 +0000",
+      "categoria": "Internacional",
+      "resumen": "La orden obliga al Gobierno de Donald Trump a cumplir un calendario de cuatro plazos que concluye en febrero, con la notificación a los ganadores."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Lionel Messi se convierte en el primer futbolista en ganar tres premios MVP de la MLS",
+      "link": "https://www.prensalibre.com/deportes/futbol-internacional/lionel-messi-se-convierte-en-el-primer-futbolista-en-ganar-tres-premios-mvp-de-la-mls/",
+      "fecha": "Wed, 16 Dec 2026 14:03:44 +0000",
+      "categoria": "Deportes",
+      "resumen": "El impacto de Lionel Messi en la MLS continúa creciendo, luego de recibir por tercera temporada seguida el reconocimiento al Jugador Más Valioso del campeonato."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Festival Arte, Café y Cacao llega a la zona 4 de la capital",
+      "link": "https://www.prensalibre.com/vida/escenario/festival-arte-cafe-y-cacao-llega-a-la-zona-4-de-la-capital/",
+      "fecha": "Wed, 16 Dec 2026 13:44:35 +0000",
+      "categoria": "Escenario",
+      "resumen": "Será una oportunidad de disfrutar y explorar  en familia  a través de los sentidos."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Cartaginés de Amarini Villatoro anuncia que apelará su eliminación en las semifinales del futbol costarricense",
+      "link": "https://www.prensalibre.com/deportes/futbol-internacional/cartagines-de-amarini-villatoro-anuncia-que-apelara-su-eliminacion-en-las-semifinales-del-futbol-costarricense/",
+      "fecha": "Wed, 16 Dec 2026 13:34:31 +0000",
+      "categoria": "Fútbol Internacional",
+      "resumen": "Cartaginés ganó la semifinal en la cancha, pero una decisión de UNAFUT cambió el desenlace y dejó a Amarini Villatoro al borde de perder una final."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Apertura 2026: Municipal vs. Xelajú, una final con dos grandes objetivos históricos",
+      "link": "https://www.prensalibre.com/deportes/futbol-nacional/apertura-2026-municipal-vs-xelaju-una-final-con-dos-grandes-objetivos-historicos-breaking/",
+      "fecha": "Wed, 16 Dec 2026 13:00:00 +0000",
+      "categoria": "Fútbol Nacional",
+      "resumen": "Municipal busca un bicampeonato que se le resiste desde 2010, mientras Xelajú quiere revancha y su octava corona para igualar a Aurora FC."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "PNC captura en Panajachel a estadounidense requerido por Costa Rica por el delito de violación",
+      "link": "https://www.prensalibre.com/guatemala/justicia/capturan-en-solola-a-hombre-requerido-por-costa-rica-y-suman-52-extraditables-en-el-2026-breaking/",
+      "fecha": "Wed, 16 Dec 2026 12:56:35 +0000",
+      "categoria": "Justicia",
+      "resumen": "Un estadounidense fue capturado en Panajachel durante un operativo de la PNC en cumplimiento de una orden de aprehensión con fines de extradición a Costa Rica."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Capturan al segundo sospechoso por la muerte del dueño de un gimnasio en San Benito, Petén",
+      "link": "https://www.prensalibre.com/guatemala/justicia/capturan-al-segundo-sospechoso-por-la-muerte-del-dueno-de-un-gimnasio-en-san-benito-peten-breaking/",
+      "fecha": "Wed, 16 Dec 2026 12:10:22 +0000",
+      "categoria": "Justicia",
+      "resumen": "La PNC localizó a un hombre durante un operativo en expendios de bebidas alcohólicas de San Francisco, Petén. Un juzgado lo requería por asesinato."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Accidente mortal en La Brigada y tráiler averiado en el Periférico complican el tránsito en la capital y Mixco",
+      "link": "https://www.prensalibre.com/guatemala/sucesos/accidente-mortal-en-la-brigada-y-trailer-averiado-en-el-periferico-complican-el-transito-en-la-capital-y-mixco-breaking/",
+      "fecha": "Wed, 16 Dec 2026 12:02:40 +0000",
+      "categoria": "Sucesos",
+      "resumen": "Un accidente mortal en Mixco y un tráiler averiado en el Periférico agravan las complicaciones viales propias de la temporada de fin de año."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "¿Cuándo comienzan las clases en Guatemala en el 2027? Esto se sabe sobre el inicio del ciclo escolar en los sectores público y privado",
+      "link": "https://www.prensalibre.com/vida/salud-y-familia/cuando-comienzan-las-clases-en-guatemala-en-el-2027-esto-se-sabe-sobre-el-inicio-del-ciclo-escolar-en-los-sectores-publico-y-privado/",
+      "fecha": "Wed, 16 Dec 2026 12:00:00 +0000",
+      "categoria": "Salud y Familia",
+      "resumen": "Estudiantes de los distintos niveles educativos se preparan para regresar a las aulas. Conozca qué se sabe sobre las fechas de inicio del ciclo escolar 2027."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Acusan de homicidio a un agente de inmigración de EE.UU. por la muerte a tiros del enfermero Alex Pretti en Mineápolis",
+      "link": "https://www.prensalibre.com/internacional/bbc-news-mundo-internacional/acusan-de-homicidio-a-un-agente-de-inmigracion-de-ee-uu-por-la-muerte-a-tiros-del-enfermero-alex-pretti-en-mineapolis/",
+      "fecha": "Wed, 16 Dec 2026 10:43:34 +0000",
+      "categoria": "BBC News Mundo",
+      "resumen": "El agente de la Patrulla Fronteriza, Jesús Ochoa, enfrenta dos cargos de asesinato en segundo grado, cuyas penas máximas son de 40 años de prisión."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Registro de propiedades y marcas en Guatemala: los cambios en los trámites para el 2027",
+      "link": "https://www.prensalibre.com/economia/registro-de-propiedades-y-marcas-en-guatemala-los-cambios-en-los-tramites-para-el-2027/",
+      "fecha": "Wed, 16 Dec 2026 10:00:00 +0000",
+      "categoria": "Economía",
+      "resumen": "La eliminación de duplicados físicos, la implementación de expedientes digitales y la reducción de tiempos para inscribir marcas son parte de los cambios anunciados por las autoridades registrales para el próximo año."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Asuetos de Navidad y Año Nuevo en Guatemala: qué establece el Código de Trabajo para el 24, 25 y 31 de diciembre y el 1 de enero",
+      "link": "https://www.prensalibre.com/vida/salud-y-familia/asuetos-de-navidad-y-ano-nuevo-en-guatemala-que-establece-el-codigo-de-trabajo-para-el-24-25-y-31-de-diciembre-y-el-1-de-enero/",
+      "fecha": "Wed, 16 Dec 2026 10:00:00 +0000",
+      "categoria": "Salud y Familia",
+      "resumen": "Los trabajadores del sector privado tienen derecho a descansos remunerados durante las festividades de Navidad y Año Nuevo, según establece el Código de Trabajo guatemalteco."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Elecciones 2027: Observadores piden al TSE detallar los criterios de selección para las JED",
+      "link": "https://www.prensalibre.com/guatemala/politica/elecciones-2027-observadores-piden-al-tse-detallar-los-criterios-de-seleccion-para-las-jed/",
+      "fecha": "Wed, 16 Dec 2026 10:00:00 +0000",
+      "categoria": "Guatemala",
+      "resumen": "El TSE debe elegir a 120 personas de 6 mil 731 inscritos para las 22 Juntas Electorales Departamentales, del Distrito Central, y de Voto en el Extranjero."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "¿Qué pasa si Municipal y Xelajú empatan en el marcador global? ¿Cuenta el gol de visitante o la posición en la tabla?",
+      "link": "https://www.prensalibre.com/deportes/futbol-nacional/que-pasa-si-municipal-y-xelaju-empatan-en-el-marcador-global-cuenta-el-gol-de-visitante-o-la-posicion-en-la-tabla/",
+      "fecha": "Wed, 16 Dec 2026 10:00:00 +0000",
+      "categoria": "Fútbol Nacional",
+      "resumen": "Municipal buscará su corona 34, mientras que Xelajú MC intentará sumar su octavo título cuando ambos clubes disputen una final que promete emociones de principio a fin."
+    },
     {
       "fuente": "Prensa Libre",
       "titulo": "Guatemala suma 163 días de estados de excepción en 2026; estrategia de seguridad es cuestionada por analistas",
@@ -569,230 +793,6 @@
       "fecha": "Tue, 15 Dec 2026 10:55:46 +0000",
       "categoria": "BBC News Mundo",
       "resumen": "Un pequeño pueblo de Oklahoma está lidiando con las consecuencias después de que una mujer de 70 años fuera rociada con gas pimienta y sometida a una descarga eléctrica con una pistola Taser."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Sophos celebra sus 28 años con una velada",
-      "link": "https://www.prensalibre.com/vida/escenario/sophos-celebra-sus-28-anos-con-una-velada/",
-      "fecha": "Tue, 15 Dec 2026 10:00:00 +0000",
-      "categoria": "Escenario",
-      "resumen": "Lecturas en voz alta, conciertos, un documental y actividades navideñas marcarán el aniversario de Sophos, librería que promueve el encuentro en torno a los libros."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Ley Antilavado en Guatemala: SIB traslada 58 informes de inteligencia financiera al Ministerio Público",
-      "link": "https://www.prensalibre.com/economia/ley-antilavado-en-guatemala-sib-traslada-58-informes-de-inteligencia-financiera-al-ministerio-publico/",
-      "fecha": "Tue, 15 Dec 2026 10:00:00 +0000",
-      "categoria": "Economía",
-      "resumen": "La nueva legislación permite fortalecer los mecanismos de análisis financiero sin depender exclusivamente de los reportes de transacciones sospechosas."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Abogados rechazan que la Junta Directiva del Cang se use como plataforma política para las elecciones del 2027",
-      "link": "https://www.prensalibre.com/guatemala/politica/abogados-rechazan-que-la-junta-directiva-del-cang-se-use-como-plataforma-politica-para-las-elecciones-del-2027/",
-      "fecha": "Tue, 15 Dec 2026 10:00:00 +0000",
-      "categoria": "Guatemala",
-      "resumen": "Patricia Gámez fue proclamada candidata vicepresidencial del partido Firmes, agrupación de la que forma parte el expresidente Alfonso Portillo, condenado por corrupción en el 2014."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "¿Cuándo logró Municipal su último bicampeonato de Liga Nacional? Ahora busca repetirlo ante Xelajú MC",
-      "link": "https://www.prensalibre.com/deportes/futbol-nacional/cuando-logro-municipal-su-ultimo-bicampeonato-de-liga-nacional-ahora-busca-repetirlo-ante-xelaju-mc/",
-      "fecha": "Tue, 15 Dec 2026 10:00:00 +0000",
-      "categoria": "Fútbol Nacional",
-      "resumen": "Municipal vuelve a una final con la oportunidad de defender su corona y conquistar títulos consecutivos por primera vez en 16 años."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Migrantes guatemaltecos en EE. UU. enfrentan refuerzo de control de domicilio y advertencias de sanciones",
-      "link": "https://www.prensalibre.com/guatemala/migrantes/migrantes-guatemaltecos-en-ee-uu-enfrentan-refuerzo-de-control-de-domicilio-y-advertencias-de-sanciones/",
-      "fecha": "Tue, 15 Dec 2026 10:00:00 +0000",
-      "categoria": "Guatemala",
-      "resumen": "La obligación también alcanza a residentes permanentes. No informar una mudanza puede derivar en multas, prisión y consecuencias migratorias, incluida una posible deportación."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "El reto de la UNOP para 2027 es sostener la atención del cáncer pediátrico con el mismo presupuesto",
-      "link": "https://www.prensalibre.com/guatemala/comunitario/el-reto-de-la-unop-para-2027-es-sostener-la-atencion-del-cancer-pediatrico-con-el-mismo-presupuesto/",
-      "fecha": "Tue, 15 Dec 2026 06:31:00 +0000",
-      "categoria": "Comunitario",
-      "resumen": "La UNOP atendió a 533 pacientes nuevos en 2026 y podría recibir a 550 en 2027 si obtiene más fondos para ampliar la cobertura."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Bajan los casos de desnutrición aguda infantil, suben las muertes y Salud prevé más casos en 2027",
-      "link": "https://www.prensalibre.com/guatemala/comunitario/bajan-los-casos-de-desnutricion-aguda-infantil-suben-las-muertes-y-salud-preve-mas-casos-en-2027/",
-      "fecha": "Tue, 15 Dec 2026 06:12:00 +0000",
-      "categoria": "Comunitario",
-      "resumen": "Las cifras de casos y muertes por desnutrición aguda infantil de 2026 aún no permiten determinar el impacto del fenómeno El Niño."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Caso Bantrab: queda firme la extinción de dominio de activos de DHK Finance por Q366 millones y US$2.3 millones",
-      "link": "https://www.prensalibre.com/economia/caso-bantrab-queda-firme-la-extincion-de-dominio-de-activos-de-dhk-finance-por-q366-millones-y-us2-3-millones/",
-      "fecha": "Tue, 15 Dec 2026 06:10:00 +0000",
-      "categoria": "Economía",
-      "resumen": "La Corte de Constitucionalidad determinó que DHK Finance, Inc., carecía de legitimación procesal para impugnar la suspensión definitiva del amparo con el que buscaba cuestionar la extinción de dominio de acciones y dividendos en el Banco de los Trabajadores (Bantrab)."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Posturas",
-      "link": "https://www.prensalibre.com/opinion/caricatura/posturas/",
-      "fecha": "Tue, 15 Dec 2026 06:07:00 +0000",
-      "categoria": "Caricatura",
-      "resumen": "Caricaturas de Fo"
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Estado de sitio sigue y la violencia también",
-      "link": "https://www.prensalibre.com/opinion/editorial/estado-de-sitio-sigue-y-la-violencia-tambien/",
-      "fecha": "Tue, 15 Dec 2026 06:06:00 +0000",
-      "categoria": "Editorial",
-      "resumen": "Una medida que restringe derechos constitucionales debe tener logros verificables y auditoría ciudadana."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Que la medicina no sea peor que la enfermedad",
-      "link": "https://www.prensalibre.com/opinion/columnasdiarias/que-la-medicina-no-sea-peor-que-la-enfermedad/",
-      "fecha": "Tue, 15 Dec 2026 06:05:00 +0000",
-      "categoria": "Columnas Diarias",
-      "resumen": "Dos leyes, un desafío: ¿Tiene el Estado como y con qué aplicarlas bien?"
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Los “días festivos” en Irán paralizan el sector público bajo presión de EE. UU.",
-      "link": "https://www.prensalibre.com/internacional/los-dias-festivos-en-iran-paralizan-el-sector-publico-bajo-presion-de-ee-uu/",
-      "fecha": "Tue, 15 Dec 2026 06:05:00 +0000",
-      "categoria": "Internacional",
-      "resumen": "Irán cerró sus oficinas públicas el 12 de diciembre, segundo día declarado festivo, en medio de una crisis energética agravada por la presión económica de Estados Unidos."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "La silla vacía en Navidad",
-      "link": "https://www.prensalibre.com/opinion/columnasdiarias/la-silla-vacia-en-navidad/",
-      "fecha": "Tue, 15 Dec 2026 06:04:00 +0000",
-      "categoria": "Columnas Diarias",
-      "resumen": "Jesús nació en una familia que huyó para proteger a su hijo: migrantes."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "El senador, el presidente y la fábrica de enemigos",
-      "link": "https://www.prensalibre.com/opinion/columnasdiarias/el-senador-el-presidente-y-la-fabrica-de-enemigos/",
-      "fecha": "Tue, 15 Dec 2026 06:03:00 +0000",
-      "categoria": "Columnas Diarias",
-      "resumen": "Los guatemaltecos eligieron un presidente para que gobernara, no para que otros explicaran por qué no consigue hacerlo."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "¿Y Huité, presidente?",
-      "link": "https://www.prensalibre.com/opinion/columnasdiarias/y-huite-presidente/",
-      "fecha": "Tue, 15 Dec 2026 06:02:00 +0000",
-      "categoria": "Columnas Diarias",
-      "resumen": "Quién ordenó el operativo, por qué participaron fuerzas élite y aeronaves militares sin coordinación con la PNC."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "American Pie y la cultura",
-      "link": "https://www.prensalibre.com/opinion/columnasdiarias/american-pie-y-la-cultura/",
-      "fecha": "Tue, 15 Dec 2026 06:01:00 +0000",
-      "categoria": "Columnas Diarias",
-      "resumen": "¿Qué queremos conservar?"
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Horóscopo de hoy martes 15 de diciembre de 2026",
-      "link": "https://www.prensalibre.com/vida/horoscopo-de-hoy-martes-15-de-diciembre-de-2026/",
-      "fecha": "Tue, 15 Dec 2026 06:01:00 +0000",
-      "categoria": "Vida",
-      "resumen": "Conozca su horóscopo del día según su signo zodiacal: Aries, Tauro, Géminis, Cáncer, Leo, Virgo, Libra, Escorpio, Sagitario, Capricornio, Acuario, Piscis."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "“Es una práctica bastante antigua”: MP alerta sobre personas que ofrecen influencias y mantiene la protección a fiscales",
-      "link": "https://www.prensalibre.com/guatemala/justicia/es-una-practica-bastante-antigua-mp-alerta-sobre-personas-que-ofrecen-influencias-y-mantiene-la-proteccion-a-fiscales/",
-      "fecha": "Tue, 15 Dec 2026 03:46:35 +0000",
-      "categoria": "Justicia",
-      "resumen": "El MP advierte que personas ajenas a la institución afirman tener vínculos con el fiscal general y su equipo para intimidar y obtener beneficios indebidos."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Patricia Gámez anuncia su renuncia al CANG luego de ser proclamada candidata vicepresidencial por Firmes",
-      "link": "https://www.prensalibre.com/guatemala/politica/patricia-gamez-anuncia-su-renuncia-al-cang-luego-de-ser-proclamada-candidata-vicepresidencial-por-firmes-breaking/",
-      "fecha": "Tue, 15 Dec 2026 03:05:27 +0000",
-      "categoria": "Política",
-      "resumen": "Patricia Gámez anunció su renuncia a la presidencia del Colegio de Abogados, luego de ser proclamada candidata a la Vicepresidencia por el partido Firmes y recibir cuestionamientos por su participación política."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Amarini Villatoro y Cartaginés disputarán la final ante Alajuelense: el mensaje del técnico guatemalteco",
-      "link": "https://www.prensalibre.com/deportes/futbol-nacional/amarini-villatoro-y-cartagines-disputaran-la-final-ante-alajuelense-el-mensaje-del-tecnico-guatemalteco-breaking/",
-      "fecha": "Tue, 15 Dec 2026 01:35:20 +0000",
-      "categoria": "Fútbol Nacional",
-      "resumen": "El entrenador nacional dejó clara su determinación de seguir luchando por el título y aseguró que no renunciará a su objetivo pese a los anteriores tropiezos ante el conjunto rojinegro."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Guatemala se ubica entre los 10 países que más remesas reciben en el mundo, según el BID",
-      "link": "https://www.prensalibre.com/economia/guatemala-se-ubica-entre-los-10-paises-que-mas-remesas-reciben-en-el-mundo-segun-el-bid/",
-      "fecha": "Tue, 15 Dec 2026 01:30:00 +0000",
-      "categoria": "Economía",
-      "resumen": "El organismo internacional estima que el país cerrará el 2026 con ingresos por US$26 mil 946 millones, un crecimiento del 5.5% respecto del año anterior."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Fortalece la capacidad de respuesta ante emergencias en Villa Nueva",
-      "link": "https://www.prensalibre.com/economia/vida-empresarial/fortalece-la-capacidad-de-respuesta-ante-emergencias-en-villa-nueva/",
-      "fecha": "Tue, 15 Dec 2026 01:17:46 +0000",
-      "categoria": "Vida Empresarial",
-      "resumen": "Zeta Gas Villa Nueva, en coordinación con Corporativo Zeta Gas México, realiza la donación de un camión cisterna con capacidad de 3,300 galones de agua, como parte de su compromiso con la responsabilidad social empresarial y el fortalecimiento interinstitucional."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Estafas digitales de fin de año: Así engañan con falsos premios, descuentos y promociones",
-      "link": "https://www.prensalibre.com/guatemala/comunitario/estafas-digitales-de-fin-de-ano-asi-enganan-con-falsos-premios-descuentos-y-promociones-breaking/",
-      "fecha": "Tue, 15 Dec 2026 01:11:56 +0000",
-      "categoria": "Comunitario",
-      "resumen": "La PNC alertó sobre estafas digitales durante las fiestas de fin de año, mediante mensajes con supuestos premios, descuentos y promociones."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "El fallecido inversor Warren Buffett dejó en su testamento millones de dólares para algunos de sus empleados más veteranos",
-      "link": "https://www.prensalibre.com/economia/bbc-news-mundo-economia/el-fallecido-inversor-warren-buffett-dejo-en-su-testamento-millones-de-dolares-para-algunos-de-sus-empleados-mas-veteranos/",
-      "fecha": "Tue, 15 Dec 2026 00:46:03 +0000",
-      "categoria": "BBC News Mundo",
-      "resumen": "Buffett deja una fortuna estimada en US$157.000 millones y sus tres hijos heredarán solo una fracción."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Así se celebra Año Nuevo alrededor del Mundo: cinco tradiciones en distintos países",
-      "link": "https://www.prensalibre.com/vida/asi-se-celebra-ano-nuevo-alrededor-del-mundo-cinco-tradiciones-en-distintos-paises/",
-      "fecha": "Tue, 15 Dec 2026 00:45:56 +0000",
-      "categoria": "Vida",
-      "resumen": "La noche del 31 de diciembre marca el cambio de año y se celebra de distintas maneras, según las costumbres y creencias de cada país."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "PGN considera insuficientes las pruebas del MP contra Nanci Sinto y Dulce Archila por pintas en el Congreso",
-      "link": "https://www.prensalibre.com/guatemala/justicia/pgn-considera-insuficientes-las-pruebas-del-mp-contra-nanci-sinto-y-dulce-archila-por-pintas-en-el-congreso/",
-      "fecha": "Tue, 15 Dec 2026 00:31:00 +0000",
-      "categoria": "Guatemala",
-      "resumen": "Las defensas y la PGN afirman que no hay pruebas que vinculen a Nanci Sinto y Dulce Archila con pintas en el Congreso. El MP pide seis años de prisión para cada una."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "¿Su pasaporte está por vencer? Así puede extender su vigencia por 18 meses sin costo y sin cita",
-      "link": "https://www.prensalibre.com/guatemala/comunitario/su-pasaporte-esta-por-vencer-asi-puede-extender-su-vigencia-por-18-meses-sin-costo-y-sin-cita/",
-      "fecha": "Mon, 14 Dec 2026 23:54:32 +0000",
-      "categoria": "Comunitario",
-      "resumen": "El Instituto Guatemalteco de Migración permite extender gratuitamente por 18 meses la vigencia del pasaporte ordinario vencido o próximo a vencer, sin necesidad de cita."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Reglamento de la Ley Antilavado: SIB aclara la fecha de vigencia y cómo se calculan los plazos",
-      "link": "https://www.prensalibre.com/economia/reglamento-de-la-ley-antilavado-sib-aclara-la-fecha-de-vigencia-y-como-se-calculan-los-plazos/",
-      "fecha": "Mon, 14 Dec 2026 23:14:06 +0000",
-      "categoria": "Economía",
-      "resumen": "La Superintendencia de Bancos explicó el fundamento legal para contabilizar los ocho días hábiles posteriores a la publicación de la normativa en el diario oficial."
     }
   ]
 }
