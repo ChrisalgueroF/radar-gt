@@ -1,7 +1,111 @@
 {
-  "actualizado": "2026-12-17T06:59:16.877Z",
+  "actualizado": "2026-12-17T14:11:54.819Z",
   "total": 99,
   "noticias": [
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "¿Por qué es tan importante la octava luna que busca Xelajú MC en la final contra Municipal?",
+      "link": "https://www.prensalibre.com/deportes/futbol-nacional/por-que-es-tan-importante-la-octava-luna-que-busca-xelaju-mc-en-la-final-contra-municipal/",
+      "fecha": "Thu, 17 Dec 2026 14:07:23 +0000",
+      "categoria": "Fútbol Nacional",
+      "resumen": "Si Xelajú se corona campeón del Apertura 2026, el triunfo irá más allá de saldar cuentas con los rojos, ya que los superchivos ascenderán un escalón en la historia del futbol nacional."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Condenan a siete personas por facilitar cuentas bancarias para recibir dinero de extorsiones",
+      "link": "https://www.prensalibre.com/guatemala/justicia/condenan-a-siete-personas-por-facilitar-cuentas-bancarias-para-recibir-dinero-de-extorsiones-breaking/",
+      "fecha": "Thu, 17 Dec 2026 12:58:00 +0000",
+      "categoria": "Justicia",
+      "resumen": "Siete personas fueron condenadas mediante el procedimiento especial de aceptación de cargos por su participación en extorsiones contra comerciantes y transportistas en Chimaltenango."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Capturan a presunto pandillero del Barrio 18 en San Juan Sacatepéquez tras quedar libre en septiembre",
+      "link": "https://www.prensalibre.com/guatemala/justicia/capturan-a-presunto-pandillero-del-barrio-18-en-san-juan-sacatepequez-tras-quedar-libre-en-septiembre-breaking/",
+      "fecha": "Thu, 17 Dec 2026 12:50:41 +0000",
+      "categoria": "Justicia",
+      "resumen": "El operativo se efectuó en la colonia Colinas 1, donde la PNC detuvo a “El Tono”, de 24 años. Según el reporte policial, el arma fue robada en la zona 5 capitalina."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Ataque armado en la colonia San Martín, Chinautla, deja tres muertos y una mujer herida",
+      "link": "https://www.prensalibre.com/guatemala/sucesos/ataque-armado-en-la-colonia-san-martin-chinautla-deja-tres-muertos-y-una-mujer-herida-breaking/",
+      "fecha": "Thu, 17 Dec 2026 12:29:25 +0000",
+      "categoria": "Sucesos",
+      "resumen": "Tres personas mueren y una resulta herida en ataque armado en la colonia San Martín, Chinautla, reportaron los Bomberos Voluntarios."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Posada de la Ciudad 2026: fecha, horario y recorrido por el Centro Histórico",
+      "link": "https://www.prensalibre.com/vida/salud-y-familia/posada-de-la-ciudad-2026-fecha-horario-y-recorrido-por-el-centro-historico/",
+      "fecha": "Thu, 17 Dec 2026 12:00:00 +0000",
+      "categoria": "Salud y Familia",
+      "resumen": "Las imágenes de la Virgen María y san José recorrerán las calles del Centro Histórico este fin de semana. Conozca los detalles de esta tradición de fe."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Salario mínimo 2027 mantendrá la diferenciación por circunscripciones económicas",
+      "link": "https://www.prensalibre.com/economia/salario-minimo-2027-mantendra-la-diferenciacion-por-circunscripciones-economicas/",
+      "fecha": "Thu, 17 Dec 2026 11:00:00 +0000",
+      "categoria": "Economía",
+      "resumen": "El Ministerio de Trabajo indicó que se mantendrán los montos de salario diferenciados entre el departamento de Guatemala y el resto del país, esto aunque los porcentajes de incremento podrían ser los mismos por circunscripción, pero la decisión final está en manos del presidente de la República."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "&#8220;Nos despedimos de ella porque pensábamos que se moría&#8221;: la bebé española salvada gracias a unos diminutos pulmones de una donante",
+      "link": "https://www.prensalibre.com/guatemala/nos-despedimos-de-ella-porque-pensabamos-que-se-moria-la-bebe-espanola-salvada-gracias-a-unos-diminutos-pulmones-de-una-donante/",
+      "fecha": "Thu, 17 Dec 2026 10:39:54 +0000",
+      "categoria": "Guatemala",
+      "resumen": "Julieta recibió un trasplante de ambos pulmones que le ha salvado la vida. Los órganos procedían de otra bebé que falleció a los tres días de nacer y que es considerada la donante más joven del mundo."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Cómo los nuevos productos para proteger cultivos pueden facilitar la exportación a Europa",
+      "link": "https://www.prensalibre.com/guatemala/guatemala-no-se-detiene/como-guatemala-puede-recuperar-mercado-en-europa-ante-restricciones-de-plaguicidas/",
+      "fecha": "Thu, 17 Dec 2026 10:05:00 +0000",
+      "categoria": "Guatemala No Se Detiene",
+      "resumen": "La disponibilidad limitada de productos para el control de plagas y el costo de sus sustitutos dificultan el cumplimiento de las exigencias europeas, según exportadores."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Xelajú MC vs Municipal: revancha, octava luna y bicampeonato en la final del Apertura 2026",
+      "link": "https://www.prensalibre.com/deportes/futbol-nacional/xelaju-mc-vs-municipal-revancha-octava-luna-y-bicampeonato-en-la-final-del-apertura-2026-breaking/",
+      "fecha": "Thu, 17 Dec 2026 10:00:00 +0000",
+      "categoria": "Fútbol Nacional",
+      "resumen": "Los superchivos buscarán cobrar revancha y conquistar su octavo título, mientras los rojos intentarán defender la corona y alcanzar el bicampeonato."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Estrenos en Navidad y Año Nuevo: qué películas y series ver en Netflix y HBO Max",
+      "link": "https://www.prensalibre.com/vida/escenario/estrenos-de-navidad-y-ano-nuevo-que-peliculas-y-series-ver-en-netflix-y-hbo-max/",
+      "fecha": "Thu, 17 Dec 2026 10:00:00 +0000",
+      "categoria": "Escenario",
+      "resumen": "Las plataformas de streaming anuncian estrenos de series y películas para quienes buscan opciones de entretenimiento en casa durante estas fiestas."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Diputados anticipan respaldo a la ampliación del estado de sitio, pese a cuestionamientos sobre sus resultados",
+      "link": "https://www.prensalibre.com/guatemala/politica/diputados-anticipan-respaldo-a-la-ampliacion-del-estado-de-sitio-pese-a-cuestionamientos-sobre-sus-resultados/",
+      "fecha": "Thu, 17 Dec 2026 10:00:00 +0000",
+      "categoria": "Guatemala",
+      "resumen": "El Congreso conocerá este jueves la medida de excepción, mientras algunos diputados demandan mejores resultados y plantean ampliar su alcance territorial."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "TSE ejecuta el 52.77% de su presupuesto del 2026 mientras prepara las elecciones del 2027",
+      "link": "https://www.prensalibre.com/guatemala/politica/tse-ejecuta-el-52-77-de-su-presupuesto-del-2026-mientras-prepara-las-elecciones-del-2027/",
+      "fecha": "Thu, 17 Dec 2026 10:00:00 +0000",
+      "categoria": "Guatemala",
+      "resumen": "Al 11 de diciembre, el Tribunal Supremo Electoral había ejecutado más de Q581 millones. Las compras aumentaron en el segundo semestre por los preparativos de los comicios."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Exportadores ven oportunidad para subir ventas de café, frutas y cacao a Canadá",
+      "link": "https://www.prensalibre.com/guatemala/guatemala-no-se-detiene/exportadores-pueden-subir-ventas-de-cafe-y-cacao-a-canada-pero-piden-apoyo-al-maga/",
+      "fecha": "Thu, 17 Dec 2026 10:00:00 +0000",
+      "categoria": "Guatemala No Se Detiene",
+      "resumen": "El cumplimiento de los requisitos sanitarios y la obtención de licencias figuran entre los desafíos de los productores guatemaltecos para ampliar sus exportaciones hacia Canadá."
+    },
     {
       "fuente": "Prensa Libre",
       "titulo": "Alertan sobre ofertas de trabajo en Rusia que buscan reclutar a guatemaltecos para la guerra contra Ucrania",
@@ -12,11 +116,11 @@
     },
     {
       "fuente": "Prensa Libre",
-      "titulo": "Canasta básica en Guatemala sube hasta un 7.2%: ¿cuánto debería aumentar el salario mínimo en el 2027?",
+      "titulo": "Canasta básica y salario mínimo en Guatemala: cuánto cuesta vivir y qué aumento salarial proponen para el 2027",
       "link": "https://www.prensalibre.com/economia/canasta-basica-en-guatemala-sube-hasta-un-7-2-cuanto-deberia-aumentar-el-salario-minimo-en-el-2027/",
       "fecha": "Thu, 17 Dec 2026 06:10:00 +0000",
       "categoria": "Economía",
-      "resumen": "Aunque en noviembre el costo de la canasta básica alimentaria, así como la ampliada, tuvieron leves bajas respecto del mes anterior, el acumulado durante el año reporta alzas. Mientras que  el gobierno está por anunciar oficialmente el aumento al salario mínimo para el 2027."
+      "resumen": "Aunque en noviembre el costo de la canasta básica alimentaria, así como la ampliada, tuvieron leves bajas respecto del mes anterior, el acumulado durante el año reporta alzas. Mientras que  el gobierno está por anunciar oficialmente cómo quedará el salario mínimo para el 2027."
     },
     {
       "fuente": "Prensa Libre",
@@ -689,110 +793,6 @@
       "fecha": "Wed, 16 Dec 2026 06:05:00 +0000",
       "categoria": "Salud y Familia",
       "resumen": "La luz solar influye positivamente en la salud de varias maneras importantes, dicen los expertos, que invitan a recibirla todos los días."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Los demócratas temen que las derrotas de Clinton y Harris hayan afianzado la barrera de género para llegar a la Casa Blanca",
-      "link": "https://www.prensalibre.com/internacional/los-democratas-temen-que-las-derrotas-de-clinton-y-harris-hayan-afianzado-la-barrera-de-genero-para-llegar-a-la-casa-blanca/",
-      "fecha": "Wed, 16 Dec 2026 06:05:00 +0000",
-      "categoria": "Internacional",
-      "resumen": "Tras las derrotas de Hillary Clinton y Kamala Harris ante Donald Trump, pocas mujeres demócratas se perfilan para competir en las primarias presidenciales del 2028."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "2027 y el juego de la oca",
-      "link": "https://www.prensalibre.com/opinion/columnasdiarias/2027-y-el-juego-de-la-oca/",
-      "fecha": "Wed, 16 Dec 2026 06:04:00 +0000",
-      "categoria": "Columnas Diarias",
-      "resumen": "Los votantes dividen a los candidatos entre aquellos que medianamente les convencen, aquellos a los que no votarán nunca y aquellos a los que tendrán que votar in extremis."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "EL G20",
-      "link": "https://www.prensalibre.com/opinion/columnasdiarias/el-g20/",
-      "fecha": "Wed, 16 Dec 2026 06:03:00 +0000",
-      "categoria": "Columnas Diarias",
-      "resumen": "Los países económicamente más desarrollados están en el G20 y los demás en el G77."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "De los estancos a la Ley de Competencia chapina",
-      "link": "https://www.prensalibre.com/opinion/columnasdiarias/de-los-estancos-a-la-ley-de-competencia-chapina/",
-      "fecha": "Wed, 16 Dec 2026 06:02:00 +0000",
-      "categoria": "Columnas Diarias",
-      "resumen": "La nueva ley busca identificar monopolios y evitar prácticas anticompetitivas que dañen el mercado."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Gracias, Chinautla",
-      "link": "https://www.prensalibre.com/opinion/columnasdiarias/gracias-chinautla/",
-      "fecha": "Wed, 16 Dec 2026 06:01:00 +0000",
-      "categoria": "Columnas Diarias",
-      "resumen": "Hoy te invitamos a visitar Santa Cruz, conocer a sus niños, ir a sus escuelas y ver su maravillosa educación ambiental."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Horóscopo de hoy miércoles 16 de diciembre de 2026",
-      "link": "https://www.prensalibre.com/vida/horoscopo-de-hoy-miercoles-16-de-diciembre-de-2026/",
-      "fecha": "Wed, 16 Dec 2026 06:01:00 +0000",
-      "categoria": "Vida",
-      "resumen": "Conozca su horóscopo del día según su signo zodiacal: Aries, Tauro, Géminis, Cáncer, Leo, Virgo, Libra, Escorpio, Sagitario, Capricornio, Acuario, Piscis."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Elevadores del aeropuerto La Aurora: 22 personas ingresan a un ascensor para cuatro y lo dañan",
-      "link": "https://www.prensalibre.com/guatemala/comunitario/elevadores-del-aeropuerto-la-aurora-22-personas-ingresan-a-un-ascensor-para-cuatro-y-lo-danan/",
-      "fecha": "Wed, 16 Dec 2026 02:51:41 +0000",
-      "categoria": "Comunitario",
-      "resumen": "El exceso de peso y los daños en las puertas del ascensor dejan sin servicio los elevadores externos de la terminal aérea en plena temporada alta de viajes de fin de año."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "SAT incorpora pagos con tarjetas, declaraciones con datos precargados y presentación de la planilla del IVA desde el celular",
-      "link": "https://www.prensalibre.com/economia/sat-incorpora-pagos-con-tarjetas-declaraciones-con-datos-precargados-y-presentacion-de-la-planilla-del-iva-desde-el-celular-breaking/",
-      "fecha": "Wed, 16 Dec 2026 02:24:28 +0000",
-      "categoria": "Economía",
-      "resumen": "La SAT habilita nuevas modalidades de pago de impuestos, simplifica las declaraciones tributarias y facilita la presentación de la planilla del IVA desde el celular."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "“Loco x volver World Tour”: cuándo será la preventa, cuánto costarán las entradas y cuándo llegará Maluma a Guatemala",
-      "link": "https://www.prensalibre.com/vida/escenario/loco-x-volver-world-tour-cuando-sera-la-preventa-cuanto-costaran-las-entradas-y-cuando-llegara-maluma-a-guatemala/",
-      "fecha": "Wed, 16 Dec 2026 02:00:00 +0000",
-      "categoria": "Escenario",
-      "resumen": "Maluma regresará a Guatemala como parte de su gira mundial “Loco x volver World Tour” para presentar su nuevo álbum y repasar sus éxitos musicales."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Clausura 2027: fecha de inicio, clásicos y calendario de la primera jornada",
-      "link": "https://www.prensalibre.com/deportes/futbol-nacional/clausura-2027-fecha-de-inicio-clasicos-y-calendario-de-la-primera-jornada-breaking/",
-      "fecha": "Wed, 16 Dec 2026 01:39:08 +0000",
-      "categoria": "Fútbol Nacional",
-      "resumen": "La Liga Nacional definió las fechas del campeonato, los clásicos entre Municipal y Comunicaciones y los enfrentamientos que abrirán el Clausura 2027."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "La polémica por el G20 en el club de Trump: qué respondió el mandatario sobre los posibles conflictos de interés",
-      "link": "https://www.prensalibre.com/internacional/la-polemica-por-el-g20-en-el-club-de-trump-que-respondio-el-mandatario-sobre-los-posibles-conflictos-de-interes/",
-      "fecha": "Wed, 16 Dec 2026 01:05:45 +0000",
-      "categoria": "Internacional",
-      "resumen": "Trump defendió la celebración del G20 en su club de golf privado y respondió a los cuestionamientos sobre posibles conflictos de interés y beneficios económicos."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Pago del aguinaldo inyectará más de Q8 mil millones a la economía en diciembre del 2026",
-      "link": "https://www.prensalibre.com/economia/pago-del-aguinaldo-inyectara-mas-de-q8-mil-millones-a-la-economia-en-diciembre-del-2026/",
-      "fecha": "Wed, 16 Dec 2026 01:00:00 +0000",
-      "categoria": "Economía",
-      "resumen": "Los sectores público y privado desembolsarán millonarios recursos para cumplir con la prestación laboral, lo que dinamizará la actividad comercial. El Banco de Guatemala programó una inyección adicional de efectivo para atender la demanda."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Qué busca el nuevo grupo de México, Brasil y Canadá y por qué Sheinbaum niega que sea una respuesta a Trump",
-      "link": "https://www.prensalibre.com/internacional/que-busca-el-nuevo-grupo-de-mexico-brasil-y-canada-y-por-que-sheinbaum-niega-que-sea-una-respuesta-a-trump/",
-      "fecha": "Wed, 16 Dec 2026 00:50:47 +0000",
-      "categoria": "Internacional",
-      "resumen": "Claudia Sheinbaum explicó los objetivos del nuevo grupo entre México, Brasil y Canadá y aclaró cómo se relaciona con Donald Trump y EE. UU."
     }
   ]
 }
