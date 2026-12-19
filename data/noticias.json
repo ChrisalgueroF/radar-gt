@@ -1,7 +1,111 @@
 {
-  "actualizado": "2026-12-18T21:45:40.483Z",
+  "actualizado": "2026-12-19T01:05:34.690Z",
   "total": 99,
   "noticias": [
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "De los créditos del CHN a un cheque por Q200 mil: las operaciones que investiga el MP en el caso Arzú",
+      "link": "https://www.prensalibre.com/guatemala/de-los-creditos-del-chn-a-un-cheque-por-q200-mil-las-operaciones-que-investiga-el-mp-en-el-caso-arzu/",
+      "fecha": "Sat, 19 Dec 2026 01:00:00 +0000",
+      "categoria": "Guatemala",
+      "resumen": "Informes financieros revelan irregularidades en la concesión de extrafinanciamientos a cuatro hijos de Roberto Arzú y a su jefe de seguridad, así como operaciones bancarias que incluyen un cheque por Q200 mil a nombre del aspirante presidencial."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Roberto Martínez podría convertirse en el nuevo seleccionador de Estados Unidos: lo que se sabe de la negociación",
+      "link": "https://www.prensalibre.com/deportes/deporte-internacional/roberto-martinez-podria-convertirse-en-el-nuevo-seleccionador-de-estados-unidos-lo-que-se-sabe-de-la-negociacion/",
+      "fecha": "Sat, 19 Dec 2026 00:59:27 +0000",
+      "categoria": "Deporte Internacional",
+      "resumen": "Roberto Martínez estaría cerca de asumir la dirección de la selección de Estados Unidos, tras su salida de Portugal y las negociaciones con la federación."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Capturas, incautaciones y homicidios, el balance del Gobierno tras 30 días de estado de sitio en Izabal y Zacapa",
+      "link": "https://www.prensalibre.com/guatemala/politica/capturas-incautaciones-y-homicidios-el-balance-del-gobierno-tras-30-dias-de-estado-de-sitio-en-izabal-y-zacapa/",
+      "fecha": "Sat, 19 Dec 2026 00:57:44 +0000",
+      "categoria": "Política",
+      "resumen": "Las autoridades presentan un balance de las capturas, incautaciones y operativos efectuados durante los primeros 30 días del estado de sitio en Izabal y Zacapa."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Los Tigres del Norte recuerdan los obstáculos que enfrentaron en EE. UU. y envían un mensaje a los migrantes",
+      "link": "https://www.prensalibre.com/internacional/los-tigres-del-norte-recuerdan-los-obstaculos-que-enfrentaron-en-ee-uu-y-envian-un-mensaje-a-los-migrantes/",
+      "fecha": "Sat, 19 Dec 2026 00:48:33 +0000",
+      "categoria": "Internacional",
+      "resumen": "Los Tigres del Norte denunciaron la discriminación que enfrentan los migrantes en Estados Unidos y recordaron las dificultades de su propia historia migrante."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Trump anticipa un cambio en Cuba antes de dos años y advierte que algunos funcionarios “van a caer”",
+      "link": "https://www.prensalibre.com/internacional/trump-anticipa-un-cambio-en-cuba-antes-de-dos-anos-y-advierte-que-algunos-funcionarios-van-a-caer/",
+      "fecha": "Sat, 19 Dec 2026 00:36:40 +0000",
+      "categoria": "Internacional",
+      "resumen": "Donald Trump anticipa un cambio “muy dramático” en Cuba antes de dos años, mientras EE. UU. aumenta la presión sobre el gobierno de Miguel Díaz-Canel."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "¿Existe evidencia astronómica de la estrella de Belén? Investigador analiza 529 millones de configuraciones heliocéntricas",
+      "link": "https://www.prensalibre.com/vida/ciencia/existe-evidencia-astronomica-de-la-estrella-de-belen-investigador-analiza-529-millones-de-configuraciones-heliocentricas/",
+      "fecha": "Sat, 19 Dec 2026 00:20:46 +0000",
+      "categoria": "Ciencia",
+      "resumen": "Uno de los misterios de la astronomía ha sido estudiado por un experto que buscó identificar, entre los fenómenos astronómicos, la estrella de Belén, a la que se atribuye haber guiado a los Reyes Magos."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Exportaciones de acuicultura y pesca de Guatemala podrían caer hasta un 3% en el 2027",
+      "link": "https://www.prensalibre.com/economia/exportaciones-de-acuicultura-y-pesca-de-guatemala-podrian-caer-hasta-un-3-en-el-2027/",
+      "fecha": "Sat, 19 Dec 2026 00:11:07 +0000",
+      "categoria": "Economía",
+      "resumen": "La competencia internacional, las exigencias regulatorias y el fenómeno de El Niño figuran entre los desafíos que enfrentará la industria, que busca diversificar sus productos y ampliar sus mercados."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Posibles robos de efectivo marcan dos ataques armados que dejan tres víctimas y afectan el tránsito capitalino",
+      "link": "https://www.prensalibre.com/guatemala/sucesos/posibles-robos-de-efectivo-marcan-dos-ataques-armados-que-dejan-tres-victimas-y-afectan-el-transito-capitalino-breaking/",
+      "fecha": "Fri, 18 Dec 2026 23:13:24 +0000",
+      "categoria": "Sucesos",
+      "resumen": "Dos ataques armados dejan un muerto y dos heridos, mientras las diligencias en la ruta al Pacífico afectan la movilidad en la capital."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Rastreo de Chips y desactivarlos si ingresan a China: la ley que EE. UU. busca aplicar a su tecnología",
+      "link": "https://www.prensalibre.com/internacional/rastreo-de-chips-y-desactivarlos-si-ingresan-a-china-la-ley-que-ee-uu-busca-aplicar-a-su-tecnologia/",
+      "fecha": "Fri, 18 Dec 2026 22:20:45 +0000",
+      "categoria": "Internacional",
+      "resumen": "EE. UU. buscaría aplicar una normativa para que las empresas tecnológicas instalen un software de seguimiento a sus chips de IA para evitar que estos ingresen a China."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Navidad 2026: tradiciones curiosas que hacen única su celebración en América Latina",
+      "link": "https://www.prensalibre.com/vida/salud-y-familia/navidad-2026-tradiciones-curiosas-que-hacen-unica-su-celebracion-en-america-latina/",
+      "fecha": "Fri, 18 Dec 2026 22:07:20 +0000",
+      "categoria": "Salud y Familia",
+      "resumen": "En América Latina, la celebración de la Navidad va más allá del 25 de diciembre y se extiende durante varios días, con tradiciones y costumbres que hacen de cada país un lugar único para vivir estas fiestas."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Instituto Guatemalteco de Migración adjudica por Q192.38 millones la emisión de pasaportes electrónicos",
+      "link": "https://www.prensalibre.com/guatemala/politica/instituto-guatemalteco-de-migracion-adjudica-por-q192-38-millones-la-emision-de-pasaportes-electronicos/",
+      "fecha": "Fri, 18 Dec 2026 21:59:21 +0000",
+      "categoria": "Guatemala",
+      "resumen": "El acuerdo directo con una empresa estatal francesa contempla 24 meses de ejecución, más de 511 mil libretas, y puertas automáticas de control migratorio (e-Gates) en dos aeropuertos del país."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Condenan a Luigi Mangione a más de 35 años de prisión por el asesinato del director de la mayor aseguradora de salud de EE.UU.",
+      "link": "https://www.prensalibre.com/guatemala/condenan-a-luigi-mangione-a-mas-de-35-anos-de-prision-por-el-asesinato-del-director-de-la-mayor-aseguradora-de-salud-de-ee-uu/",
+      "fecha": "Fri, 18 Dec 2026 21:48:42 +0000",
+      "categoria": "Guatemala",
+      "resumen": "Mangione fue condenado este viernes a más de 35 años de prisión por asesinar a tiros a Brian Thompson, director ejecutivo de UnitedHealthcare, la mayor aseguradora de salud de EE.UU."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Luigi Mangione, condenado a 35 años de prisión por la muerte del CEO de UnitedHealthcare: así transcurrió la audiencia",
+      "link": "https://www.prensalibre.com/internacional/luigi-mangione-condenado-a-35-anos-de-prision-por-la-muerte-del-ceo-de-unitedhealthcare-asi-transcurrio-la-audiencia/",
+      "fecha": "Fri, 18 Dec 2026 21:39:36 +0000",
+      "categoria": "Internacional",
+      "resumen": "El joven de 28 años que se declaró culpable de asesinar al director ejecutivo de UnitedHeatlhcare, recibió una condena de 35 años y cinco meses de prisión."
+    },
     {
       "fuente": "Prensa Libre",
       "titulo": "Abelardo Pinto renuncia al Mides a un mes de la convocatoria a las elecciones generales del 2027",
@@ -25,6 +129,14 @@
       "fecha": "Fri, 18 Dec 2026 20:32:32 +0000",
       "categoria": "Internacional",
       "resumen": "Al cortar la piedra artificial, se libera polvo de sílice cristalina que se deposita en los pulmones y provoca una respuesta inmunitaria agresiva."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Presidente Bernardo Arévalo expone las razones del veto al presupuesto de Q172 mil millones",
+      "link": "https://www.prensalibre.com/guatemala/politica/presidente-bernardo-arevalo-expone-las-razones-del-veto-al-presupuesto-de-q172-mil-millones/",
+      "fecha": "Fri, 18 Dec 2026 20:32:14 +0000",
+      "categoria": "Guatemala",
+      "resumen": "El presidente Bernardo Arévalo defendió su decisión de vetar el presupuesto del 2027 por Q172 mil millones y responsabilizó al Congreso de efectuar reducciones en rubros prioritarios como la salud, la educación y la seguridad."
     },
     {
       "fuente": "Prensa Libre",
@@ -681,118 +793,6 @@
       "fecha": "Thu, 17 Dec 2026 17:50:25 +0000",
       "categoria": "Fútbol Nacional",
       "resumen": "Las trayectorias de Guillermo \"El Pando\" Ramírez y Carlos \"El Pescado\" Ruiz reflejan el papel de la comunidad latina en el arraigo del futbol en EE. UU."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Guillermo del Toro anuncia su versión extendida de &#8220;Frankenstein&#8221;: ¿cuándo y dónde ver la película?",
-      "link": "https://www.prensalibre.com/vida/escenario/guillermo-del-toro-anuncia-su-version-extendida-de-frankenstein-cuando-y-donde-ver-la-pelicula/",
-      "fecha": "Thu, 17 Dec 2026 17:35:34 +0000",
-      "categoria": "Escenario",
-      "resumen": "\"Frankenstein: The Reborn Cut\" recupera escenas inéditas y añade comentarios del cineasta mexicano."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Nicolás Maduro y Cilia Flores defienden su inmunidad en nueva audiencia: cuál fue la reacción de la jueza",
-      "link": "https://www.prensalibre.com/internacional/nicolas-maduro-y-cilia-flores-defienden-su-inmunidad-en-nueva-audiencia-cual-fue-la-reaccion-de-la-jueza/",
-      "fecha": "Thu, 17 Dec 2026 17:31:34 +0000",
-      "categoria": "Internacional",
-      "resumen": "Este 17 de diciembre inició una nueva audiencia donde Nicolás Maduro y Cilia Flores defendieron su inmunidad tras ser detenidos el pasado 3 de enero."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "“Guardianes de la Navidad”: rutas alternas y recomendaciones por el desfile de los Bomberos Voluntarios",
-      "link": "https://www.prensalibre.com/vida/escenario/guardianes-de-la-navidad-rutas-alternas-y-recomendaciones-por-el-desfile-de-los-bomberos-voluntarios/",
-      "fecha": "Thu, 17 Dec 2026 16:57:58 +0000",
-      "categoria": "Escenario",
-      "resumen": "El espíritu navideño recorrerá parte de las calles de la ciudad de Guatemala durante el desfile de los Bomberos Voluntarios, denominado “Guardianes de la Navidad”. Conozca las rutas alternas."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Bomberos recuperan cuerpo de estadounidense reportado desaparecido en el lago de Atitlán",
-      "link": "https://www.prensalibre.com/guatemala/sucesos/bomberos-recuperan-cuerpo-de-estadounidense-reportado-desaparecido-en-el-lago-de-atitlan-breaking/",
-      "fecha": "Thu, 17 Dec 2026 16:55:50 +0000",
-      "categoria": "Sucesos",
-      "resumen": "Bomberos recuperan el cuerpo de un ciudadano estadounidense que desapareció durante un recorrido en kayak por el lago de Atitlán el 13 de diciembre."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Juzgado liga a proceso a fiscal de distrito por presunto uso personal de vehículos del MP",
-      "link": "https://www.prensalibre.com/guatemala/justicia/juzgado-liga-a-proceso-a-fiscal-de-distrito-por-presunto-uso-personal-de-vehiculos-del-mp/",
-      "fecha": "Thu, 17 Dec 2026 16:35:52 +0000",
-      "categoria": "Guatemala",
-      "resumen": "Un juzgado de Escuintla resolvió que la exfiscal de distrito enfrente un proceso penal. El MP informó que la removió del cargo."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "MP allana la Casa del Maestro, sede del sindicato magisterial liderado por Joviel Acevedo",
-      "link": "https://www.prensalibre.com/guatemala/justicia/mp-allana-la-casa-del-maestro-sede-del-sindicato-magisterial-liderado-por-joviel-acevedo-breaking/",
-      "fecha": "Thu, 17 Dec 2026 16:19:43 +0000",
-      "categoria": "Justicia",
-      "resumen": "Fiscales del Ministerio Público (MP) efectuaron un allanamiento en la Casa del Maestro, ubicada en la zona 1 de la capital."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "¿Habrá una tormenta durante Navidad en EE. UU.? Esto dice el pronóstico del NWS",
-      "link": "https://www.prensalibre.com/internacional/habra-una-tormenta-durante-navidad-en-ee-uu-esto-dice-el-pronostico-del-nws/",
-      "fecha": "Thu, 17 Dec 2026 16:07:36 +0000",
-      "categoria": "Internacional",
-      "resumen": "El NWS informa que a partir de este 17 de diciembre podrían registrarse lluvias y nevadas en varias zonas del Pacífico."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Avengers: Doomsday debuta con baja puntuación en Rotten Tomatoes y críticas divididas entre expertos y fanáticos",
-      "link": "https://www.prensalibre.com/vida/escenario/avengers-doomsday-debuta-con-baja-puntuacion-en-rotten-tomatoes-y-criticas-divididas-entre-expertos-y-fanaticos/",
-      "fecha": "Thu, 17 Dec 2026 16:00:00 +0000",
-      "categoria": "Escenario",
-      "resumen": "Una de las películas más ambiciosas del Universo Cinematográfico de Marvel (UCM), que reúne a personajes de distintas producciones de Marvel y de los X-Men, debutó con críticas divididas."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "“Los niños tienen que ser niños”: la idea detrás de la primera academia de Ronaldinho en Estados Unidos",
-      "link": "https://www.prensalibre.com/deportes/futbol-internacional/los-ninos-tienen-que-ser-ninos-la-idea-detras-de-la-primera-academia-de-ronaldinho-en-estados-unidos/",
-      "fecha": "Thu, 17 Dec 2026 15:40:44 +0000",
-      "categoria": "Deportes",
-      "resumen": "Ronaldinho llevará su modelo de academias a Estados Unidos, con el objetivo de formar nuevos talentos sin dejar de lado la diversión y creatividad."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Creo que la vacuna anticonceptiva me provocó 4 tumores cerebrales",
-      "link": "https://www.prensalibre.com/internacional/bbc-news-mundo-internacional/creo-que-la-vacuna-anticonceptiva-me-provoco-4-tumores-cerebrales/",
-      "fecha": "Thu, 17 Dec 2026 15:35:28 +0000",
-      "categoria": "BBC News Mundo",
-      "resumen": "Michelle es una de las cientos de mujeres que se han sumado a las acciones legales contra Pfizer, fabricante de la vacuna Depo-Provera."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Matt Evans busca el Gol del Año 2026 de Concacaf: Así se puede votar por el guatemalteco",
-      "link": "https://www.prensalibre.com/deportes/futbol-nacional/matt-evans-busca-el-gol-del-ano-2026-de-concacaf-asi-se-puede-votar-por-el-guatemalteco/",
-      "fecha": "Thu, 17 Dec 2026 15:31:42 +0000",
-      "categoria": "Fútbol Nacional",
-      "resumen": "La Concacaf anunció las 15 anotaciones nominadas al premio al gol del año 2026, entre las que destaca la de Matt Evans ante Surinam en El Trébol."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Operativo contra el narcomenudeo deja 10 capturados, decomiso de droga y dos menores rescatados",
-      "link": "https://www.prensalibre.com/guatemala/justicia/operativo-contra-el-narcomenudeo-deja-10-capturados-decomiso-de-droga-y-dos-menores-rescatados-breaking/",
-      "fecha": "Thu, 17 Dec 2026 15:12:33 +0000",
-      "categoria": "Justicia",
-      "resumen": "Allanamientos en Quetzaltenango, Suchitepéquez y San Marcos dejan 10 capturados por su presunta participación en distintos delitos."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "¿Puede el Manchester City jugar torneos europeos si desciende al Championship?",
-      "link": "https://www.prensalibre.com/deportes/futbol-internacional/puede-el-manchester-city-jugar-torneos-europeos-si-desciende-al-championship/",
-      "fecha": "Thu, 17 Dec 2026 14:58:20 +0000",
-      "categoria": "Fútbol Internacional",
-      "resumen": "El Manchester City podría sufrir un histórico descenso en Inglaterra y, aun así, disputar competiciones europeas la próxima temporada."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Final del Torneo Apertura 2026: ¿a qué hora juegan Xelajú MC y Municipal el partido de ida?",
-      "link": "https://www.prensalibre.com/deportes/futbol-nacional/final-del-torneo-apertura-2026-a-que-hora-juegan-xelaju-mc-y-municipal-el-partido-de-ida/",
-      "fecha": "Thu, 17 Dec 2026 14:50:00 +0000",
-      "categoria": "Fútbol Nacional",
-      "resumen": "Xelajú MC y Municipal abren este jueves la gran final del Apertura 2026, en un duelo que promete emociones en el estadio Mario Camposeco."
     }
   ]
 }
