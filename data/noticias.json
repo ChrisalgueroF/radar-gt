@@ -1,7 +1,95 @@
 {
-  "actualizado": "2026-12-19T13:57:38.740Z",
+  "actualizado": "2026-12-19T18:14:10.407Z",
   "total": 99,
   "noticias": [
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "España extradita a Guatemala a hombre requerido por la justicia por el delito de violación",
+      "link": "https://www.prensalibre.com/guatemala/justicia/espana-extradita-a-guatemala-a-hombre-requerido-por-la-justicia-por-el-delito-de-violacion-breaking/",
+      "fecha": "Sat, 19 Dec 2026 17:38:20 +0000",
+      "categoria": "Justicia",
+      "resumen": "España extradita a Guatemala a un hombre con orden de captura por el delito de violación con agravación de la pena."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Extradición de alias Chino: cómo funcionaba la organización criminal investigada en Costa Rica y Florida",
+      "link": "https://www.prensalibre.com/internacional/extradicion-de-alias-chino-como-funcionaba-la-organizacion-criminal-investigada-en-costa-rica-y-florida/",
+      "fecha": "Sat, 19 Dec 2026 17:38:19 +0000",
+      "categoria": "Internacional",
+      "resumen": "Costa Rica extraditó a Estados Unidos a Guobin Tam Zhang, alias Chino, señalado de liderar una red de narcotráfico con vínculos en Florida."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Municipal vs. Xelajú MC: fecha, hora y dónde ver la final de vuelta del Apertura 2026",
+      "link": "https://www.prensalibre.com/deportes/futbol-nacional/municipal-vs-xelaju-mc-fecha-hora-y-donde-ver-la-final-de-vuelta-del-apertura-2026/",
+      "fecha": "Sat, 19 Dec 2026 17:30:00 +0000",
+      "categoria": "Fútbol Nacional",
+      "resumen": "El Trébol será escenario de una final decisiva entre Municipal y Xelajú MC, que lucharán por conquistar la gloria del Apertura 2026."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Desfile navideño de los Bomberos Voluntarios 2026: claves para asistir al evento que recorrerá el Periférico con bandas escolares y carrozas",
+      "link": "https://www.prensalibre.com/vida/escenario/desfile-navideno-de-los-bomberos-voluntarios-2026-claves-para-asistir-al-evento-que-recorrera-el-periferico-con-bandas-escolares-y-carrozas/",
+      "fecha": "Sat, 19 Dec 2026 17:27:50 +0000",
+      "categoria": "Escenario",
+      "resumen": "Parte del Anillo Periférico será el escenario del desfile Guardianes de la Navidad, en el que los Bomberos Voluntarios llevarán la magia de la época a las familias guatemaltecas."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Quién es Ignacio Luna Navas, el acusado de patear a un agente del ICE y robar una cámara corporal en Los Ángeles",
+      "link": "https://www.prensalibre.com/internacional/estados-unidos/quien-es-ignacio-luna-navas-el-acusado-de-patear-a-un-agente-del-ice-y-robar-una-camara-corporal-en-los-angeles/",
+      "fecha": "Sat, 19 Dec 2026 17:17:15 +0000",
+      "categoria": "Estados Unidos",
+      "resumen": "Ignacio Luna Navas, de 21 años, podría afrontar hasta 20 años de prisión si lo declaran culpable del cargo federal de agresión. El acusado niega la agresión."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "El Salvador concluye juicio contra 563 miembros del Barrio 18: qué delitos se les atribuyen y qué pena solicita la Fiscalía",
+      "link": "https://www.prensalibre.com/internacional/el-salvador-concluye-juicio-contra-563-miembros-del-barrio-18-que-delitos-se-les-atribuyen-y-que-pena-solicita-la-fiscalia/",
+      "fecha": "Sat, 19 Dec 2026 17:03:34 +0000",
+      "categoria": "Internacional",
+      "resumen": "El Salvador concluyó el juicio contra 563 presuntos miembros del Barrio 18, mientras la Fiscalía solicita cadena perpetua por varios delitos graves."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Disparos al aire, amenazas y un presunto sicario abatido tras enfrentamiento con la PNC en San José Pinula",
+      "link": "https://www.prensalibre.com/guatemala/justicia/disparos-al-aire-amenazas-y-un-presunto-sicario-abatido-tras-enfrentamiento-con-la-pnc-en-san-jose-pinula-breaking/",
+      "fecha": "Sat, 19 Dec 2026 16:49:49 +0000",
+      "categoria": "Justicia",
+      "resumen": "Presunto sicario muere tras un enfrentamiento armado con agentes de la Policía Nacional Civil en la aldea Las Anonas, San José Pinula."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Municipal vs. Xelajú: resultados de sus últimos 10 partidos antes de la final del Apertura 2026",
+      "link": "https://www.prensalibre.com/deportes/futbol-nacional/municipal-vs-xelaju-resultados-de-sus-ultimos-10-partidos-antes-de-la-final-del-apertura-2026-breaking/",
+      "fecha": "Sat, 19 Dec 2026 16:44:00 +0000",
+      "categoria": "Fútbol Nacional",
+      "resumen": "Los rojos dominan el historial reciente con seis victorias, pero Xelajú ganó los dos cruces más cercanos y llegan con ventaja al estadio Manuel Felipe Carrera en El Trébol"
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "¿Qué prepara Estados Unidos en Cuba? CNN revela planes para una posible operación militar",
+      "link": "https://www.prensalibre.com/internacional/que-prepara-estados-unidos-en-cuba-cnn-revela-planes-para-una-posible-operacion-militar/",
+      "fecha": "Sat, 19 Dec 2026 15:51:32 +0000",
+      "categoria": "Internacional",
+      "resumen": "CNN informa que el Pentágono prepara una posible operación militar en Cuba, mientras Washington mantiene la presión económica y política sobre la isla."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "BermudAir inaugura la ruta Guatemala-Boston y estos serán los días de vuelo y la capacidad de pasajeros",
+      "link": "https://www.prensalibre.com/economia/bermudair-inaugura-la-ruta-guatemala-boston-y-estos-seran-los-dias-de-vuelo-y-la-capacidad-de-pasajeros-breaking/",
+      "fecha": "Sat, 19 Dec 2026 15:22:01 +0000",
+      "categoria": "Economía",
+      "resumen": "La Dirección General de Aeronáutica Civil compartió detalles de una nueva conexión que suma el Aeropuerto Internacional La Aurora."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Dónde fueron los epicentros y qué magnitudes alcanzaron los cuatro temblores sensibles en Guatemala en las últimas horas",
+      "link": "https://www.prensalibre.com/guatemala/comunitario/donde-fueron-los-epicentros-y-que-magnitudes-alcanzaron-los-cuatro-temblores-sensibles-en-guatemala-en-las-ultimas-horas-breaking/",
+      "fecha": "Sat, 19 Dec 2026 13:47:45 +0000",
+      "categoria": "Comunitario",
+      "resumen": "Cuatro temblores fueron sensibles en Guatemala en las últimas horas y el Insivumeh detalló sus magnitudes y epicentros."
+    },
     {
       "fuente": "Prensa Libre",
       "titulo": "¿Cambió de trabajo en el 2026? Esto debe saber sobre cuánto ISR debe pagar o recuperar",
@@ -705,94 +793,6 @@
       "fecha": "Fri, 18 Dec 2026 02:51:37 +0000",
       "categoria": "Sucesos",
       "resumen": "Autoridades costarricenses decomisan 725 kilos de cocaína en dos cargamentos que tenían como destino Guatemala y Bélgica."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Muerte de turista estadounidense en Atitlán: ¿cuáles son los riesgos de navegar en el lago?",
-      "link": "https://www.prensalibre.com/guatemala/sucesos/muerte-de-turista-estadounidense-en-atitlan-cuales-son-los-riesgos-de-navegar-en-el-lago/",
-      "fecha": "Fri, 18 Dec 2026 02:16:17 +0000",
-      "categoria": "Sucesos",
-      "resumen": "La muerte de un turista estadounidense que desapareció tras salir en kayak en el lago de Atitlán reaviva las preocupaciones por las condiciones de navegación y las medidas de seguridad para los visitantes."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Diputada revela presunto caso de acoso a atletas guatemaltecas y pide investigar a un dirigente del COG",
-      "link": "https://www.prensalibre.com/guatemala/justicia/diputada-revela-presunto-caso-de-acoso-a-atletas-guatemaltecas-y-pide-investigar-a-un-dirigente-del-cog-breaking/",
-      "fecha": "Fri, 18 Dec 2026 02:06:38 +0000",
-      "categoria": "Justicia",
-      "resumen": "La diputada Karina Paz revela señalamientos de presunto acoso a atletas guatemaltecas y anuncia que presentará una denuncia ante el Ministerio Público."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Los que nos dejaron en este 2026 que ahora termina",
-      "link": "https://www.prensalibre.com/vida/escenario/los-que-nos-dejaron-en-este-2026-que-ahora-termina/",
-      "fecha": "Fri, 18 Dec 2026 01:57:25 +0000",
-      "categoria": "Escenario",
-      "resumen": "De los platós de Hollywood a los grandes escenarios, pasando por los despachos de escritores y las casas reales europeas, el mundo ha despedido en este 2026 que ahora termina a una generación irrepetible. Son referentes que moldearon nuestro imaginario cultural durante décadas."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Asignación familiar del IGSS: qué es este beneficio y a qué familiares puede inscribir un pensionado por vejez",
-      "link": "https://www.prensalibre.com/economia/asignacion-familiar-del-igss-que-es-este-beneficio-y-a-que-familiares-puede-inscribir-un-pensionado-por-vejez/",
-      "fecha": "Fri, 18 Dec 2026 01:28:29 +0000",
-      "categoria": "Economía",
-      "resumen": "Los pensionados por vejez del IGSS pueden solicitar una asignación familiar por sus hijos, cónyuge e incluso sus padres, siempre que cumplan determinados requisitos."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Caso Epstein: por qué el Congreso de EE. UU. anuló el veto de Trump y qué pasará con los documentos",
-      "link": "https://www.prensalibre.com/internacional/caso-epstein-por-que-el-congreso-de-ee-uu-anulo-el-veto-de-trump-y-que-pasara-con-los-documentos/",
-      "fecha": "Fri, 18 Dec 2026 01:27:32 +0000",
-      "categoria": "Internacional",
-      "resumen": "El Congreso de EE. UU. anuló el veto de Trump a la ley Epstein. La decisión abre nuevas vías para exigir documentos aún ocultos del caso."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Narnia en Netflix: Meryl Streep le presta su voz a Aslan y desata polémica",
-      "link": "https://www.prensalibre.com/vida/escenario/narnia-en-netflix-meryl-streep-le-presta-su-voz-a-aslan-y-desata-polemica/",
-      "fecha": "Fri, 18 Dec 2026 01:25:27 +0000",
-      "categoria": "Escenario",
-      "resumen": "La plataforma de streaming publicó el nuevo tráiler de su adaptación cinematográfica de la saga basada en los libros de C. S. Lewis y desató el enojo de muchos admiradores."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Empresas y autoridades asumen su compromiso con la integridad",
-      "link": "https://www.prensalibre.com/economia/vida-empresarial/empresas-y-autoridades-asumen-su-compromiso-con-la-integridad/",
-      "fecha": "Fri, 18 Dec 2026 01:12:11 +0000",
-      "categoria": "Vida Empresarial",
-      "resumen": "GuateIntegra, la Cámara de Industria de Guatemala (CIG), ICC Guatemala y Bantrab, reunieron a empresas, equipos de cumplimiento, autoridades nacionales y expertos internacionales para el Integrity Day 2026: Integridad que Construye País, en torno a un mismo eje: la integridad como condición para el desarrollo económico del país."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Los Caballeros Templarios: audios revelan presunto reclutamiento de exkaibiles guatemaltecos; Ejército se desliga",
-      "link": "https://www.prensalibre.com/guatemala/los-caballeros-templarios-audios-revelan-presunto-reclutamiento-de-kaibiles-guatemaltecos-ejercito-se-desliga/",
-      "fecha": "Fri, 18 Dec 2026 01:00:00 +0000",
-      "categoria": "Guatemala",
-      "resumen": "Audios revelan cómo Los Caballeros Templarios buscarían reclutar a exkaibiles guatemaltecos, atraídos por pagos de hasta 40 mil pesos mensuales. Defensa afirma que los exintegrantes del Ejército responden individualmente por sus actos."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Netflix transmitirá los Mundiales 2030 y 2034: cuánto pagó por los derechos y qué incluye el acuerdo con la FIFA",
-      "link": "https://www.prensalibre.com/deportes/deporte-internacional/netflix-transmitira-los-mundiales-2030-y-2034-cuanto-pago-por-los-derechos-y-que-incluye-el-acuerdo-con-la-fifa/",
-      "fecha": "Fri, 18 Dec 2026 00:33:13 +0000",
-      "categoria": "Deporte Internacional",
-      "resumen": "Netflix adquirió los derechos de transmisión de los Mundiales 2030 y 2034 en Estados Unidos, en un acuerdo histórico con la FIFA."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Extraditan a EE. UU. al Señor de los jets, señalado de coordinar el ingreso de cocaína a Guatemala",
-      "link": "https://www.prensalibre.com/guatemala/justicia/extraditan-a-ee-uu-al-senor-de-los-jets-senalado-de-coordinar-el-ingreso-de-cocaina-a-guatemala/",
-      "fecha": "Fri, 18 Dec 2026 00:30:00 +0000",
-      "categoria": "Guatemala",
-      "resumen": "Max Vinicio Olivares Reyes, conocido como el Señor de los jets, habría coordinado en Guatemala el traslado de los cargamentos de cocaína procedentes de Venezuela y Colombia."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "CC ordena investigar a siete magistrados de Apelaciones por incumplir una resolución en el caso Fedecocagua",
-      "link": "https://www.prensalibre.com/guatemala/justicia/cc-ordena-investigar-a-siete-magistrados-de-apelaciones-por-incumplir-una-resolucion-en-el-caso-fedecocagua/",
-      "fecha": "Thu, 17 Dec 2026 23:47:58 +0000",
-      "categoria": "Justicia",
-      "resumen": "La CC multa a siete magistrados de Apelaciones y ordena investigarlos por posible desobediencia en el caso Fedecocagua."
     }
   ]
 }
