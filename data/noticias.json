@@ -1,7 +1,87 @@
 {
-  "actualizado": "2026-12-19T21:57:23.440Z",
+  "actualizado": "2026-12-20T00:44:20.266Z",
   "total": 99,
   "noticias": [
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "“Guardianes de la Navidad”: avanza el desfile navideño de los Bomberos Voluntarios por el Anillo Periférico",
+      "link": "https://www.prensalibre.com/vida/escenario/guardianes-de-la-navidad-avanza-el-desfile-navideno-de-los-bomberos-voluntarios-por-el-anillo-periferico/",
+      "fecha": "Sun, 20 Dec 2026 00:27:55 +0000",
+      "categoria": "Escenario",
+      "resumen": "La magia de la Navidad se extiende a lo largo del Anillo Periférico durante el desfile de los Bomberos Voluntarios, encargados de llevar alegría y un mensaje de prevención a los guatemaltecos. Así se vive este evento."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Nuevo revés para el Cartaginés de Amarini Villatoro: Unafut rechaza su recurso y el club volverá a apelar",
+      "link": "https://www.prensalibre.com/deportes/futbol-internacional/nuevo-reves-para-el-cartagines-de-amarini-villatoro-unafut-rechaza-su-recurso-y-el-club-volvera-a-apelar-breaking-breaking/",
+      "fecha": "Sun, 20 Dec 2026 00:14:00 +0000",
+      "categoria": "Fútbol Internacional",
+      "resumen": "Club Cartaginés manifestó su inconformidad con la resolución y anunció que agotará las vías legales para recuperar su derecho a disputar la final de la segunda fase del futbol costarricense."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Capturan a cinco personas durante allanamientos en la zona 19 capitalina, San Miguel Petapa, Villa Canales y Suchitepéquez",
+      "link": "https://www.prensalibre.com/guatemala/justicia/capturan-a-cinco-personas-durante-allanamientos-en-la-zona-19-capitalina-san-miguel-petapa-villa-canales-y-suchitepequez-breaking/",
+      "fecha": "Sun, 20 Dec 2026 00:04:30 +0000",
+      "categoria": "Justicia",
+      "resumen": "Entre los detenidos resalta una de las personas señaladas de hacerse pasar por fiscales del MP para simular un allanamiento y sustraer dinero de una vivienda en la zona 7 de Mixco."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "El nacimiento de Cristo: Zero A.D.: ¿qué se sabe de la película que destacó en la taquilla de EE. UU. antes de Avengers: Doomsday y Dune: Parte tres?",
+      "link": "https://www.prensalibre.com/vida/escenario/el-nacimiento-de-cristo-zero-a-d-que-se-sabe-de-la-pelicula-que-destaco-en-la-taquilla-de-ee-uu-antes-de-avengers-doomsday-y-dune-parte-tres/",
+      "fecha": "Sun, 20 Dec 2026 00:04:18 +0000",
+      "categoria": "Escenario",
+      "resumen": "Con una historia que profundiza en las decisiones que tomó Herodes ante el nacimiento del Mesías, la película El nacimiento de Cristo: Zero A.D. destaca en la taquilla estadounidense."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Rumania acusa a Rusia de atacar tres buques de carga en aguas territoriales de ese país miembro de la OTAN",
+      "link": "https://www.prensalibre.com/internacional/bbc-news-mundo-internacional/rumania-acusa-a-rusia-de-atacar-tres-buques-de-carga-en-aguas-territoriales-de-ese-pais-miembro-de-la-otan/",
+      "fecha": "Sat, 19 Dec 2026 22:57:42 +0000",
+      "categoria": "BBC News Mundo",
+      "resumen": "En Europa ha crecido la preocupación por las medidas rusas contra los países que apoyan a Ucrania."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Tres personas sobreviven a otro ataque de Estados Unidos contra una lancha en el Pacífico",
+      "link": "https://www.prensalibre.com/internacional/tres-personas-sobreviven-a-otro-ataque-de-estados-unidos-contra-una-lancha-en-el-pacifico/",
+      "fecha": "Sat, 19 Dec 2026 22:16:59 +0000",
+      "categoria": "Internacional",
+      "resumen": "El Comando Sur atribuyó a informes de inteligencia el vínculo de la embarcación con el narcotráfico y notificó a la Guardia Costera para activar el rescate."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Video: Mario Gila sufre una fuerte lesión de rodilla en el partido entre Milan y Como",
+      "link": "https://www.prensalibre.com/deportes/futbol-internacional/video-mario-gila-sufre-una-fuerte-lesion-de-rodilla-en-el-partido-entre-milan-y-como-breaking/",
+      "fecha": "Sat, 19 Dec 2026 22:02:00 +0000",
+      "categoria": "Fútbol Internacional",
+      "resumen": "El defensor español Mario Gila se lesionó la rodilla izquierda tras un choque con Maxence Caqueret y salió en camilla durante el empate 1-1 en San Siro."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Raphinha firma un doblete y el Barcelona despide el año con una goleada a la Real Sociedad",
+      "link": "https://www.prensalibre.com/deportes/futbol-internacional/raphinha-firma-un-doblete-y-el-barcelona-despide-el-ano-con-una-goleada-breaking/",
+      "fecha": "Sat, 19 Dec 2026 22:02:00 +0000",
+      "categoria": "Fútbol Internacional",
+      "resumen": "El brasileño marcó dos veces en los primeros cinco minutos y João Cancelo selló el 3-0 en el Spotify Camp Nou. El equipo de Hansi Flick jugó más de un tiempo con diez y cerró 2026 como líder de LaLiga."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "The Chosen: La crucifixión llegará a los cines: ¿cuándo se estrenará la producción que marcará el final de la sexta temporada?",
+      "link": "https://www.prensalibre.com/vida/escenario/the-chosen-la-crucifixion-llegara-a-los-cines-cuando-se-estrenara-la-produccion-que-marcara-el-final-de-la-sexta-temporada/",
+      "fecha": "Sat, 19 Dec 2026 21:58:05 +0000",
+      "categoria": "Escenario",
+      "resumen": "Una de las producciones más exitosas sobre la vida de Jesús se prepara para llevar el final de su sexta temporada a los cines con The Chosen: La crucifixión, que relata los acontecimientos en el Gólgota."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Ejército se pronuncia por videos de supuesto comando armado en el canal de Chiquimulilla",
+      "link": "https://www.prensalibre.com/guatemala/sucesos/ejercito-se-pronuncia-por-videos-de-supuesto-comando-armado-en-el-canal-de-chiquimulilla-breaking/",
+      "fecha": "Sat, 19 Dec 2026 21:57:24 +0000",
+      "categoria": "Sucesos",
+      "resumen": "El Ejército de Guatemala informó que mantiene operaciones de vigilancia y patrullaje en Escuintla y que verifica las circunstancias de un incidente difundido en redes sociales."
+    },
     {
       "fuente": "Prensa Libre",
       "titulo": "Delcy Rodríguez goza de inmunidad en EE. UU. “mientras permanezca en el cargo”, según el Gobierno de Trump",
@@ -9,6 +89,22 @@
       "fecha": "Sat, 19 Dec 2026 21:51:09 +0000",
       "categoria": "Estados Unidos",
       "resumen": "Un juez federal de Miami desestimó los reclamos contra la presidenta encargada de Venezuela en una demanda por torturas y secuestros que incluye a Nicolás Maduro."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Capturan a dos personas cuando pretendían ingresar ropa, tequila y whisky a los reos de la Granja Penal Canadá",
+      "link": "https://www.prensalibre.com/guatemala/justicia/capturan-a-dos-personas-cuando-pretendian-ingresar-ropa-tequila-y-whisky-a-los-reos-de-la-granja-penal-canada-breaking/",
+      "fecha": "Sat, 19 Dec 2026 21:42:28 +0000",
+      "categoria": "Justicia",
+      "resumen": "Las autoridades capturaron a dos personas que presuntamente intentaban introducir productos y sustancias prohibidos en la Granja Penal Canadá."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Asazgua advierte de que los efectos de El Niño podrían extenderse hasta la zafra 2027-2028 y garantiza el suministro local de azúcar",
+      "link": "https://www.prensalibre.com/economia/asazgua-advierte-de-que-los-efectos-de-el-nino-podrian-extenderse-hasta-la-zafra-2027-2028-y-garantiza-el-suministro-local-de-azucar/",
+      "fecha": "Sat, 19 Dec 2026 21:04:21 +0000",
+      "categoria": "Economía",
+      "resumen": "Álvaro Enrique Ruiz asumió recientemente la presidencia de Asazgua y expuso las perspectivas de la zafra 2026-2027, luego de que el Banco de Guatemala confirmara los efectos del fenómeno de El Niño en el sector azucarero y su incidencia en el desempeño de la economía nacional."
     },
     {
       "fuente": "Prensa Libre",
@@ -25,6 +121,14 @@
       "fecha": "Sat, 19 Dec 2026 20:40:23 +0000",
       "categoria": "Comunitario",
       "resumen": "Omar Pérez Rivera fue nombrado por el papa León XIV administrador apostólico del Vicariato Apostólico de Izabal."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Presupuesto 2027 iniciará con Q164 mil millones tras veto de Arévalo mientras la ejecución del gasto del 2026 alcanza el 87%",
+      "link": "https://www.prensalibre.com/economia/presupuesto-2027-iniciara-con-q164-mil-millones-tras-veto-de-arevalo-mientras-la-ejecucion-del-gasto-del-2026-alcanza-el-87/",
+      "fecha": "Sat, 19 Dec 2026 20:07:14 +0000",
+      "categoria": "Economía",
+      "resumen": "El Minfin confirmó que el presupuesto del 2027 iniciará con un monto de Q164 mil 163 millones, tras el veto del presidente Bernardo Arévalo al plan de gasto de Q172 mil millones aprobado por el Congreso de la República."
     },
     {
       "fuente": "Prensa Libre",
@@ -689,110 +793,6 @@
       "fecha": "Fri, 18 Dec 2026 13:01:00 +0000",
       "categoria": "Fútbol Nacional",
       "resumen": "El técnico valoró la reacción de su equipo, reveló dificultades físicas en algunos jugadores y ya piensa en el partido de vuelta."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "&#8220;Estaba haciendo todo como se debe&#8221;: los partidarios de Trump que piden la liberación de un inmigrante nacido en El Salvador detenido por ICE",
-      "link": "https://www.prensalibre.com/internacional/bbc-news-mundo-internacional/estaba-haciendo-todo-como-se-debe-los-partidarios-de-trump-que-piden-la-liberacion-de-un-inmigrante-nacido-en-el-salvador-detenido-por-ice/",
-      "fecha": "Fri, 18 Dec 2026 12:41:06 +0000",
-      "categoria": "BBC News Mundo",
-      "resumen": "Los republicanos de una zona rural de Arkansas que votó abrumadoramente por Donald Trump en 2024 se han sumado a los vecinos para pedir la liberación de Gerardo Hernández."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Así queda el horario de restricción al transporte pesado por Navidad y Año Nuevo en Guatemala",
-      "link": "https://www.prensalibre.com/guatemala/comunitario/asi-queda-el-horario-de-restriccion-al-transporte-pesado-por-navidad-y-ano-nuevo-en-guatemala-breaking/",
-      "fecha": "Fri, 18 Dec 2026 12:36:36 +0000",
-      "categoria": "Comunitario",
-      "resumen": "El Ministerio de Comunicaciones, Infraestructura y Vivienda (CIV) publica las restricciones de circulación del transporte pesado en Guatemala durante las fiestas de fin de año."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Cómo preparar la receta de fruit cake navideño, paso a paso",
-      "link": "https://www.prensalibre.com/vida/salud-y-familia/como-preparar-la-receta-de-fruit-cake-navideno-paso-a-paso/",
-      "fecha": "Fri, 18 Dec 2026 12:00:00 +0000",
-      "categoria": "Salud y Familia",
-      "resumen": "La maceración de frutas y el cremado son dos técnicas utilizadas para la preparación de un delicioso fruit cake, postre por excelencia de la temporada de fin de año."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Bernardo Arévalo veta el presupuesto del 2027 y señala recortes en salud y educación",
-      "link": "https://www.prensalibre.com/guatemala/politica/bernardo-arevalo-veta-el-presupuesto-del-2027-y-senala-recortes-en-salud-y-educacion-breaking/",
-      "fecha": "Fri, 18 Dec 2026 11:57:53 +0000",
-      "categoria": "Política",
-      "resumen": "El presupuesto aprobado por el Congreso asciende a Q172 mil 420 millones. El Ejecutivo cuestiona cómo se calcularon los ingresos y se distribuyeron los fondos."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Sicilia aprueba pagar a los jóvenes cientos de euros al mes para evitar que emigren de la isla",
-      "link": "https://www.prensalibre.com/economia/bbc-news-mundo-economia/sicilia-aprueba-pagar-a-los-jovenes-cientos-de-euros-al-mes-para-evitar-que-emigren-de-la-isla/",
-      "fecha": "Fri, 18 Dec 2026 11:26:15 +0000",
-      "categoria": "BBC News Mundo",
-      "resumen": "Esta medida es el incentivo más reciente destinado a frenar la emigración desde una de las regiones más pobres de Italia."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "CHN advierte limitaciones para financiar primeras viviendas y analistas piden evaluar el programa",
-      "link": "https://www.prensalibre.com/economia/chn-advierte-limitaciones-para-financiar-primeras-viviendas-y-analistas-piden-evaluar-el-programa/",
-      "fecha": "Fri, 18 Dec 2026 11:00:00 +0000",
-      "categoria": "Economía",
-      "resumen": "La asignación solicitada para el próximo año permitiría financiar unas 2 mil 273 viviendas. Expertos consideran necesario medir el impacto del programa en la reducción del déficit habitacional."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Cartaginés de Amarini Villatoro prepara ofensiva legal contra final del futbol de Costa Rica",
-      "link": "https://www.prensalibre.com/deportes/futbol-nacional/cartagines-de-amarini-villatoro-prepara-ofensiva-legal-contra-final-del-futbol-de-costa-rica-breaking/",
-      "fecha": "Fri, 18 Dec 2026 10:20:00 +0000",
-      "categoria": "Fútbol Nacional",
-      "resumen": "El equipo de Amarini Villatoro solicitará medidas cautelares para frenar una eventual serie entre Sporting FC y Alajuelense mientras reclama su clasificación."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "“Espero quedar campeón con esta gran institución”: el deseo de Yair Jaén tras el triunfo de Xelajú ante Municipal",
-      "link": "https://www.prensalibre.com/deportes/futbol-nacional/espero-quedar-campeon-con-esta-gran-institucion-el-deseo-de-yair-jaen-tras-el-triunfo-de-xelaju-ante-municipal/",
-      "fecha": "Fri, 18 Dec 2026 10:00:00 +0000",
-      "categoria": "Fútbol Nacional",
-      "resumen": "Yair Jaén pasó de una noche marcada por la fiebre a convertirse en una de las figuras de Xelajú MC en la remontada frente a Municipal."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Camping en Guatemala: seis lugares para disfrutar de la naturaleza y sus paisajes",
-      "link": "https://www.prensalibre.com/vida/escenario/camping-en-guatemala-seis-lugares-para-disfrutar-de-la-naturaleza-y-sus-paisajes/",
-      "fecha": "Fri, 18 Dec 2026 10:00:00 +0000",
-      "categoria": "Escenario",
-      "resumen": "Bajo la luz de la Luna y las estrellas, acampar es una de las actividades ideales para compartir en pareja, con amigos e incluso con la familia. Conozca algunos destinos."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Economía de Guatemala crecerá 4.2% en el 2026 pese al impacto del fenómeno de El Niño",
-      "link": "https://www.prensalibre.com/economia/economia-de-guatemala-crecera-4-2-en-el-2026-pese-al-impacto-del-fenomeno-de-el-nino/",
-      "fecha": "Fri, 18 Dec 2026 10:00:00 +0000",
-      "categoria": "Economía",
-      "resumen": "La economía guatemalteca cerrará el 2026 con un crecimiento del 4.2%, pese a los efectos del fenómeno de El Niño, que afectó principalmente a la actividad agrícola y restó una décima de punto porcentual al crecimiento económico, según la evaluación de la política monetaria."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "¿Puede Guatemala ser un destino para ensamblar computadoras, celulares y drones?",
-      "link": "https://www.prensalibre.com/guatemala/guatemala-no-se-detiene/puede-guatemala-ser-un-destino-para-ensamblar-computadoras-celulares-y-drones/",
-      "fecha": "Fri, 18 Dec 2026 10:00:00 +0000",
-      "categoria": "Guatemala No Se Detiene",
-      "resumen": "La ubicación geográfica del país representa una oportunidad para atraer industrias tecnológicas, pero su aprovechamiento requiere infraestructura que integre el transporte aéreo, marítimo y terrestre."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Elecciones 2027: TSE niega acercamientos con empresa cuestionada en Paraguay",
-      "link": "https://www.prensalibre.com/guatemala/politica/elecciones-2027-tse-niega-acercamientos-con-empresa-cuestionada-en-paraguay/",
-      "fecha": "Fri, 18 Dec 2026 06:12:00 +0000",
-      "categoria": "Guatemala",
-      "resumen": "Comitia-MSA, investigada por presuntas irregularidades en contrataciones electorales en Paraguay, participó en un congreso convocado por el TSE de Guatemala, que niega acercamientos con empresas de cara a las elecciones del 2027."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Archivos Epstein",
-      "link": "https://www.prensalibre.com/opinion/caricatura/archivos-epstein/",
-      "fecha": "Fri, 18 Dec 2026 06:06:00 +0000",
-      "categoria": "Caricatura",
-      "resumen": "Caricatura de Fo"
     }
   ]
 }
