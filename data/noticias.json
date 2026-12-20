@@ -1,7 +1,55 @@
 {
-  "actualizado": "2026-12-20T11:57:56.178Z",
+  "actualizado": "2026-12-20T17:10:33.767Z",
   "total": 99,
   "noticias": [
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "OpenAI afirma haber resuelto otro de los siete grandes problemas matemáticos del milenio: ¿cuál es y qué significa?",
+      "link": "https://www.prensalibre.com/vida/ciencia/openai-afirma-haber-resuelto-otro-de-los-siete-grandes-problemas-matematicos-del-milenio-cual-es-y-que-significa/",
+      "fecha": "Sun, 20 Dec 2026 16:21:38 +0000",
+      "categoria": "Ciencia",
+      "resumen": "OpenAI asegura haber resuelto la conjetura de Birch y Swinnerton-Dyer, pero su propuesta aún debe superar una revisión independiente."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Capturan a hombre vinculado con falso allanamiento en Mixco donde robaron dinero y otros bienes",
+      "link": "https://www.prensalibre.com/guatemala/justicia/capturan-a-hombre-vinculado-con-falso-allanamiento-en-mixco-donde-robaron-dinero-y-otros-bienes-breaking/",
+      "fecha": "Sun, 20 Dec 2026 16:15:52 +0000",
+      "categoria": "Justicia",
+      "resumen": "Las autoridades investigan un caso en el que personas con uniformes similares a los del MP y la PNC ingresaron a un inmueble con el pretexto de efectuar un allanamiento."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Trump anuncia que desclasificará un informe sobre supuesto fraude electoral en EE. UU.: qué se sabe",
+      "link": "https://www.prensalibre.com/internacional/trump-anuncia-que-desclasificara-un-informe-sobre-supuesto-fraude-electoral-en-ee-uu-que-se-sabe/",
+      "fecha": "Sun, 20 Dec 2026 15:19:16 +0000",
+      "categoria": "Internacional",
+      "resumen": "Trump anunció que desclasificará un informe sobre supuesto fraude electoral e injerencia extranjera en las elecciones de medio mandato de noviembre."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Accidentes de tránsito dejan heridos este domingo en Guatemala y estas son las rutas afectadas",
+      "link": "https://www.prensalibre.com/guatemala/sucesos/accidentes-de-transito-dejan-heridos-este-domingo-en-guatemala-y-estas-son-las-rutas-afectadas-breaking/",
+      "fecha": "Sun, 20 Dec 2026 14:50:17 +0000",
+      "categoria": "Sucesos",
+      "resumen": "Accidentes de tránsito dejan personas heridas y complican la circulación en distintas rutas de Guatemala este domingo 20 de diciembre."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "“El mundo en el siglo XXI”: la perspectiva histórica de Luis Fernando Andrade Falla",
+      "link": "https://www.prensalibre.com/vida/el-mundo-en-el-siglo-xxi-la-perspectiva-historica-de-luis-fernando-andrade-falla/",
+      "fecha": "Sun, 20 Dec 2026 13:30:00 +0000",
+      "categoria": "Vida",
+      "resumen": "El libro que presenta el diplomático y escritor plantea una visión de las dinámicas mundiales entre el 2001 y el 2006."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Cómo la desaparición de Agatha Christie se volvió el mayor misterio de la escritora británica",
+      "link": "https://www.prensalibre.com/internacional/bbc-news-mundo-internacional/como-la-desaparicion-de-agatha-christie-se-volvio-el-mayor-misterio-de-la-escritora-britanica/",
+      "fecha": "Sun, 20 Dec 2026 12:10:48 +0000",
+      "categoria": "BBC News Mundo",
+      "resumen": "Hace un siglo, la autora de novelas de misterio desapareció durante 11 días, y hasta el día de hoy, nadie sabe muy bien qué pasó."
+    },
     {
       "fuente": "Prensa Libre",
       "titulo": "&#8220;Nunca había visto nada igual en mis 25 años informando sobre ciberseguridad&#8221;: qué es Artex, la herramienta de IA que está potenciando hackeos masivos",
@@ -745,54 +793,6 @@
       "fecha": "Fri, 18 Dec 2026 20:45:54 +0000",
       "categoria": "Política",
       "resumen": "La salida de Abelardo Pinto del Mides ocurre ocho días antes de que venza el plazo de renuncia para los ministros con aspiraciones presidenciales."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Lunas llenas en el 2027: qué nombre reciben y en qué fechas serán visibles en Guatemala",
-      "link": "https://www.prensalibre.com/vida/ciencia/lunas-llenas-en-el-2027-que-nombre-reciben-y-en-que-fechas-seran-visibles-en-guatemala/",
-      "fecha": "Fri, 18 Dec 2026 20:43:35 +0000",
-      "categoria": "Ciencia",
-      "resumen": "En el 2027, los guatemaltecos podrán apreciar 12 lunas llenas, si las condiciones meteorológicas lo permiten. Conozca los nombres y las fechas de cada una."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Encimeras de cuarzo bajo la lupa: California prohíbe su fabricación por los casos de silicosis",
-      "link": "https://www.prensalibre.com/internacional/encimeras-de-cuarzo-bajo-la-lupa-california-prohibe-su-fabricacion-por-los-casos-de-silicosis/",
-      "fecha": "Fri, 18 Dec 2026 20:32:32 +0000",
-      "categoria": "Internacional",
-      "resumen": "Al cortar la piedra artificial, se libera polvo de sílice cristalina que se deposita en los pulmones y provoca una respuesta inmunitaria agresiva."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Presidente Bernardo Arévalo expone las razones del veto al presupuesto de Q172 mil millones",
-      "link": "https://www.prensalibre.com/guatemala/politica/presidente-bernardo-arevalo-expone-las-razones-del-veto-al-presupuesto-de-q172-mil-millones/",
-      "fecha": "Fri, 18 Dec 2026 20:32:14 +0000",
-      "categoria": "Guatemala",
-      "resumen": "El presidente Bernardo Arévalo defendió su decisión de vetar el presupuesto del 2027 por Q172 mil millones y responsabilizó al Congreso de efectuar reducciones en rubros prioritarios como la salud, la educación y la seguridad."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Ricardo Falla recibe el Premio Nacional de Literatura Miguel Ángel Asturias 2026",
-      "link": "https://www.prensalibre.com/vida/escenario/ricardo-falla-recibe-el-premio-nacional-de-literatura-miguel-angel-asturias-2026/",
-      "fecha": "Fri, 18 Dec 2026 20:14:10 +0000",
-      "categoria": "Escenario",
-      "resumen": "En una ceremonia celebrada en el Salón de Recepciones del Palacio Nacional de la Cultura, se entregó la distinción al autor de “Masacres de la selva”, “Negreaba de zopilotes” y “Al atardecer de la vida”."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Queda en libertad un hombre que estuvo al borde de la ejecución 9 veces en EE.UU.",
-      "link": "https://www.prensalibre.com/internacional/bbc-news-mundo-internacional/queda-en-libertad-un-hombre-que-estuvo-al-borde-de-la-ejecucion-9-veces-en-ee-uu/",
-      "fecha": "Fri, 18 Dec 2026 20:01:29 +0000",
-      "categoria": "BBC News Mundo",
-      "resumen": "Richard Glossip fue declarado culpable de asesinato en 1997 y su lucha por demostrar su inocencia recibió el apoyo de varias celebridades."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Texas bajo la mira del ICE: Reportan que la agencia prepara más redadas antes de Navidad",
-      "link": "https://www.prensalibre.com/internacional/texas-bajo-la-mira-del-ice-reportan-que-la-agencia-prepara-mas-redadas-antes-de-navidad/",
-      "fecha": "Fri, 18 Dec 2026 18:18:29 +0000",
-      "categoria": "Internacional",
-      "resumen": "El senador electo James Talarico afirmó que el ICE encerraría al niño Jesús en un centro de detención de Texas si su familia llegara hoy a EE. UU."
     }
   ]
 }
