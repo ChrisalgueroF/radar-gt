@@ -1,7 +1,159 @@
 {
-  "actualizado": "2026-12-21T01:01:44.589Z",
+  "actualizado": "2026-12-21T08:38:59.534Z",
   "total": 99,
   "noticias": [
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Los tres factores que podrían impulsar las remesas familiares en Guatemala durante el 2027",
+      "link": "https://www.prensalibre.com/economia/los-tres-factores-que-podrian-impulsar-las-remesas-familiares-en-guatemala-durante-el-2027/",
+      "fecha": "Mon, 21 Dec 2026 06:10:00 +0000",
+      "categoria": "Economía",
+      "resumen": "Guatemala elevó las proyecciones de ingresos por remesas familiares para el 2026, cuyo monto se acercaría a los US$27 mil millones, equivalente al 20.2% del producto interno bruto (PIB), según las autoridades monetarias."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Los Abelardos",
+      "link": "https://www.prensalibre.com/opinion/caricatura/los-abelardos/",
+      "fecha": "Mon, 21 Dec 2026 06:07:00 +0000",
+      "categoria": "Caricatura",
+      "resumen": "Caricaturas de Fo"
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Ciudadanía honrada bajo asedio de reos",
+      "link": "https://www.prensalibre.com/opinion/editorial/ciudadania-honrada-bajo-asedio-de-reos/",
+      "fecha": "Mon, 21 Dec 2026 06:06:00 +0000",
+      "categoria": "Editorial",
+      "resumen": "El Ministerio de Gobernación debería abordar con consecuencia los sistemas de acompañamiento a funcionarios penitenciarios."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Decisiones por mayoría causan confusión y duda",
+      "link": "https://www.prensalibre.com/opinion/columnasdiarias/decisiones-por-mayoria-causan-confusion-y-duda/",
+      "fecha": "Mon, 21 Dec 2026 06:05:00 +0000",
+      "categoria": "Columnas Diarias",
+      "resumen": "Los veredictos por mayoría de votos, no unanimidad, de las altas cortes siembran desconfianza en la población."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "El escándalo de Nvidia agrava los problemas de Trump y el Senado busca más testimonios de su gabinete",
+      "link": "https://www.prensalibre.com/internacional/trump-nvidia-escandalo-senado-gabinete-chips-china/",
+      "fecha": "Mon, 21 Dec 2026 06:05:00 +0000",
+      "categoria": "Internacional",
+      "resumen": "El Senado estadounidense busca nuevos testimonios de funcionarios del gabinete de Donald Trump tras las declaraciones de Howard Lutnick sobre el desvío de chips avanzados."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Infraestructura requiere presupuesto",
+      "link": "https://www.prensalibre.com/opinion/columnasdiarias/infraestructura-requiere-presupuesto/",
+      "fecha": "Mon, 21 Dec 2026 06:04:00 +0000",
+      "categoria": "Columnas Diarias",
+      "resumen": "Hay que priorizar los recursos hacia los proyectos."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Navidad: tiempo de dar y recibir",
+      "link": "https://www.prensalibre.com/opinion/columnasdiarias/navidad-tiempo-de-dar-y-recibir/",
+      "fecha": "Mon, 21 Dec 2026 06:03:00 +0000",
+      "categoria": "Columnas Diarias",
+      "resumen": "Las fiestas de fin de año son una oportunidad para compartir, reconciliarnos y renovar la esperanza."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Un Estado que funcione",
+      "link": "https://www.prensalibre.com/opinion/columnasdiarias/un-estado-que-funcione/",
+      "fecha": "Mon, 21 Dec 2026 06:02:00 +0000",
+      "categoria": "Columnas Diarias",
+      "resumen": "Guatemala necesita recuperar la capacidad del Estado para proveer servicios esenciales."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Voluntad de concordia",
+      "link": "https://www.prensalibre.com/opinion/columnasdiarias/voluntad-de-concordia/",
+      "fecha": "Mon, 21 Dec 2026 06:01:00 +0000",
+      "categoria": "Columnas Diarias",
+      "resumen": "Debe sujetarse la inteligencia artificial a la voluntad humana."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Elecciones 2027: Amparo busca evitar la discrecionalidad para la futura inscripción de candidatos",
+      "link": "https://www.prensalibre.com/guatemala/politica/elecciones-2027-amparo-busca-evitar-la-discrecionalidad-para-la-futura-inscripcion-de-candidatos/",
+      "fecha": "Mon, 21 Dec 2026 06:01:00 +0000",
+      "categoria": "Guatemala",
+      "resumen": "El TSE planifica la convocatoria a elecciones generales para el 22 de enero, lo que dará paso a la inscripción de futuros candidatos desde el 23 de ese mes."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Horóscopo de hoy lunes 21 de diciembre de 2026",
+      "link": "https://www.prensalibre.com/vida/horoscopo-de-hoy-lunes-21-de-diciembre-de-2026/",
+      "fecha": "Mon, 21 Dec 2026 06:01:00 +0000",
+      "categoria": "Vida",
+      "resumen": "Conozca su horóscopo del día según su signo zodiacal: Aries, Tauro, Géminis, Cáncer, Leo, Virgo, Libra, Escorpio, Sagitario, Capricornio, Acuario, Piscis."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "¡Quetzaltenango está de fiesta! La afición superchiva celebra la conquista del Apertura 2026",
+      "link": "https://www.prensalibre.com/deportes/futbol-nacional/quetzaltenango-esta-de-fiesta-la-aficion-superchiva-celebra-la-conquista-del-apertura-2026-breaking/",
+      "fecha": "Mon, 21 Dec 2026 03:30:00 +0000",
+      "categoria": "Fútbol Nacional",
+      "resumen": "El corazón de Quetzaltenango se convirtió en el escenario de una fiesta teñida de rojo y azul, tras la conquista del título del Apertura 2026 de Xelajú MC."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "“Va para mis padrecitos en el cielo”: Roberto Hernández tras conquistar el Torneo Apertura 2026",
+      "link": "https://www.prensalibre.com/deportes/futbol-nacional/va-para-mis-padrecitos-en-el-cielo-roberto-hernandez-tras-conquistar-el-torneo-apertura-2026-breaking/",
+      "fecha": "Mon, 21 Dec 2026 03:25:54 +0000",
+      "categoria": "Fútbol Nacional",
+      "resumen": "El técnico mexicano conquistó su primer título con Xelajú MC, a casi un año de su llegada al conjunto quetzalteco, y dedicó el campeonato a sus padres."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Así fue el error de Braulio Linares en la final del Apertura 2026 ante Xelajú",
+      "link": "https://www.prensalibre.com/deportes/futbol-nacional/asi-fue-el-error-de-braulio-linares-en-la-final-del-apertura-2026-ante-xelaju-breaking/",
+      "fecha": "Mon, 21 Dec 2026 02:24:07 +0000",
+      "categoria": "Fútbol Nacional",
+      "resumen": "Yair Jaén se anticipó al intento de despeje de Braulio Linares, portero de Municipal, y marcó el 1-1 que le dio a Xelajú MC su octavo título de Liga Nacional, con un 3-2 en el global."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "¡Xelajú es campeón! Los superchivos conquistan su octava luna ante Municipal en el Apertura 2026",
+      "link": "https://www.prensalibre.com/deportes/futbol-internacional-clasico-espanol/xelaju-es-campeon-los-superchivos-conquistan-su-octava-luna-ante-municipal-en-el-apertura-2026-breaking/",
+      "fecha": "Mon, 21 Dec 2026 02:03:00 +0000",
+      "categoria": "Fútbol Internacional Clasico espanol",
+      "resumen": "Yair Jaén marcó el gol del empate y Estuardo Sicán sostuvo el 1-1 en la vuelta. Xelajú MC se impuso 3-2 en el global ante Municipal y conquistó su octavo título de Liga Nacional en el Apertura 2026."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Ricardo Arjona sorprende en el Estadio Banorte con invitados especiales: Los Ángeles Azules y Gaby Moreno",
+      "link": "https://www.prensalibre.com/vida/escenario/ricardo-arjona-sorprende-en-el-estadio-banorte-con-invitados-especiales-los-angeles-azules-y-gaby-moreno/",
+      "fecha": "Mon, 21 Dec 2026 01:36:42 +0000",
+      "categoria": "Escenario",
+      "resumen": "En su primera noche en la Ciudad de México, el cantautor Ricardo Arjona sorprendió al público con invitados especiales como Los Ángeles Azules y Gaby Moreno. Esto fue lo que sucedió."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Video: Aficionados lanzan botellas al interior del estadio luego de que les prohibieran el ingreso",
+      "link": "https://www.prensalibre.com/guatemala/video-aficionados-lanzan-botellas-al-interior-del-estadio-luego-de-que-les-prohibieran-el-ingreso/",
+      "fecha": "Mon, 21 Dec 2026 01:14:58 +0000",
+      "categoria": "Guatemala",
+      "resumen": "Aficionados lanzaron botellas hacia el interior del estadio Manuel Felipe Carrera, del Trébol, durante la final entre Municipal y Xelajú MC, luego de que se les prohibiera el ingreso por la General Norte."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Senado de EE. UU. deja pendiente la nominación de embajador para Guatemala, confirma las de El Salvador y Paraguay y rechaza la de Colombia",
+      "link": "https://www.prensalibre.com/internacional/senado-de-ee-uu-deja-pendiente-la-nominacion-de-embajador-para-guatemala-confirma-las-de-el-salvador-y-paraguay-y-rechaza-la-de-colombia/",
+      "fecha": "Mon, 21 Dec 2026 01:13:16 +0000",
+      "categoria": "Internacional",
+      "resumen": "Mark Abreu y Paul Kalmbach fueron confirmados como embajadores para El Salvador y Paraguay. La nominación de Pedro Cabrera para Guatemala sigue pendiente en el Senado de Estados Unidos."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Picop vuelca en Retalhuleu y deja al menos 10 personas heridas",
+      "link": "https://www.prensalibre.com/guatemala/sucesos/picop-vuelca-en-caballo-blanco-y-deja-al-menos-10-personas-heridas-breaking/",
+      "fecha": "Mon, 21 Dec 2026 00:59:56 +0000",
+      "categoria": "Sucesos",
+      "resumen": "Las personas que viajaban en el vehículo que volcó regresaban de asistir a un servicio religioso."
+    },
     {
       "fuente": "Prensa Libre",
       "titulo": "Ataques contra aspirantes a un cargo de elección o autoridades municipales marca el 2026 y enciende alertas ante las elecciones del 2027",
@@ -84,7 +236,7 @@
     },
     {
       "fuente": "Prensa Libre",
-      "titulo": "Apple incluye Apple TV, Apple Arcade y música sin costo adicional en iCloud+: estos son los 13 países beneficiados",
+      "titulo": "Apple incluye Apple TV, Apple Arcade y Apple Music Select sin costo adicional en iCloud+: estos son los 13 países beneficiados",
       "link": "https://www.prensalibre.com/vida/escenario/apple-incluye-apple-tv-apple-arcade-y-musica-sin-costo-adicional-en-icloud-estos-son-los-13-paises-beneficiados/",
       "fecha": "Sun, 20 Dec 2026 20:16:08 +0000",
       "categoria": "Escenario",
@@ -641,158 +793,6 @@
       "fecha": "Sat, 19 Dec 2026 16:44:00 +0000",
       "categoria": "Fútbol Nacional",
       "resumen": "Los rojos dominan el historial reciente con seis victorias, pero Xelajú ganó los dos cruces más cercanos y llegan con ventaja al estadio Manuel Felipe Carrera en El Trébol"
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "¿Qué prepara Estados Unidos en Cuba? CNN revela planes para una posible operación militar",
-      "link": "https://www.prensalibre.com/internacional/que-prepara-estados-unidos-en-cuba-cnn-revela-planes-para-una-posible-operacion-militar/",
-      "fecha": "Sat, 19 Dec 2026 15:51:32 +0000",
-      "categoria": "Internacional",
-      "resumen": "CNN informa que el Pentágono prepara una posible operación militar en Cuba, mientras Washington mantiene la presión económica y política sobre la isla."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "BermudAir inaugura la ruta Guatemala-Boston y estos serán los días de vuelo y la capacidad de pasajeros",
-      "link": "https://www.prensalibre.com/economia/bermudair-inaugura-la-ruta-guatemala-boston-y-estos-seran-los-dias-de-vuelo-y-la-capacidad-de-pasajeros-breaking/",
-      "fecha": "Sat, 19 Dec 2026 15:22:01 +0000",
-      "categoria": "Economía",
-      "resumen": "La Dirección General de Aeronáutica Civil compartió detalles de una nueva conexión que suma el Aeropuerto Internacional La Aurora."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Dónde fueron los epicentros y qué magnitudes alcanzaron los cuatro temblores sensibles en Guatemala en las últimas horas",
-      "link": "https://www.prensalibre.com/guatemala/comunitario/donde-fueron-los-epicentros-y-que-magnitudes-alcanzaron-los-cuatro-temblores-sensibles-en-guatemala-en-las-ultimas-horas-breaking/",
-      "fecha": "Sat, 19 Dec 2026 13:47:45 +0000",
-      "categoria": "Comunitario",
-      "resumen": "Cuatro temblores fueron sensibles en Guatemala en las últimas horas y el Insivumeh detalló sus magnitudes y epicentros."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "¿Cambió de trabajo en el 2026? Esto debe saber sobre cuánto ISR debe pagar o recuperar",
-      "link": "https://www.prensalibre.com/economia/cambio-de-trabajo-en-el-2026-esto-debe-saber-sobre-cuanto-isr-debe-pagar-o-recuperar/",
-      "fecha": "Sat, 19 Dec 2026 13:00:00 +0000",
-      "categoria": "Economía",
-      "resumen": "El cambio de empleo puede modificar las retenciones del ISR y generar un impuesto pendiente de pago o una devolución al trabajador."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Prevén reactivar ventanilla para agilizar permisos de construcción en enero de 2027",
-      "link": "https://www.prensalibre.com/economia/preven-reactivar-ventanilla-para-agilizar-permisos-de-construccion-en-enero-de-2027/",
-      "fecha": "Sat, 19 Dec 2026 11:00:00 +0000",
-      "categoria": "Economía",
-      "resumen": "Las ocho instituciones que integran la plataforma acordaron renovar su participaron mediante convenios bilaterales, cuya firma está prevista para la semana del 11 de enero."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Una &#8220;Cenicienta de la vida real&#8221;: la chica pobre de Gales que se convirtió en una princesa nórdica",
-      "link": "https://www.prensalibre.com/internacional/bbc-news-mundo-internacional/una-cenicienta-de-la-vida-real-la-chica-pobre-de-gales-que-se-convirtio-en-una-princesa-nordica/",
-      "fecha": "Sat, 19 Dec 2026 10:59:14 +0000",
-      "categoria": "BBC News Mundo",
-      "resumen": "En Suecia, la recuerdan con cariño como la abuela de la nación. En su tierra natal, pocos han oído hablar de ella. ¿Cómo pasó de ser vivir en la pobreza a un palacio real?"
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "&#8220;Es casi como una obsesión&#8221;: julmust, el refresco navideño sueco que rivaliza con Coca-Cola",
-      "link": "https://www.prensalibre.com/internacional/bbc-news-mundo-internacional/es-casi-como-una-obsesion-julmust-el-refresco-navideno-sueco-que-rivaliza-con-coca-cola/",
-      "fecha": "Sat, 19 Dec 2026 10:04:55 +0000",
-      "categoria": "BBC News Mundo",
-      "resumen": "Solo tres personas conocen su receta secreta, pero casi toda la nación la consume. ¿Qué hace del julmust un elemento indispensable de la Navidad sueca?"
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Cinco eventos, cuatro emergencias médicas y dos enfermedades mantienen en alerta al sistema de salud",
-      "link": "https://www.prensalibre.com/guatemala/comunitario/cinco-eventos-cuatro-emergencias-medicas-y-dos-enfermedades-mantienen-en-alerta-al-sistema-de-salud/",
-      "fecha": "Sat, 19 Dec 2026 10:01:00 +0000",
-      "categoria": "Comunitario",
-      "resumen": "El Ministerio de Salud está en alerta amarilla institucional por las fiestas de fin de año, en anaranjada por la tos ferina y en roja por el sarampión."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Apertura 2026: La emotiva dedicatoria de Yair Jaén tras su gol ante Municipal",
-      "link": "https://www.prensalibre.com/deportes/futbol-nacional/apertura-2026-la-emotiva-dedicatoria-de-yair-jaen-tras-su-gol-ante-municipal-breaking/",
-      "fecha": "Sat, 19 Dec 2026 10:00:00 +0000",
-      "categoria": "Fútbol Nacional",
-      "resumen": "Yair Jaén fue protagonista de la remontada de Xelajú ante Municipal y dedicó su anotación a su hija recién nacida, a quien vive lejos por el futbol."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Presupuesto 2027 en Guatemala: qué sigue tras el veto presidencial y cuáles son las alternativas del Gobierno",
-      "link": "https://www.prensalibre.com/economia/presupuesto-2027-en-guatemala-que-sigue-tras-el-veto-presidencial-y-cuales-son-las-alternativas-del-gobierno/",
-      "fecha": "Sat, 19 Dec 2026 06:10:00 +0000",
-      "categoria": "Economía",
-      "resumen": "Aunque el Congreso aprobó un presupuesto de Q172 mil 420 millones para el ejercicio fiscal del 2027, el presidente Bernardo Arévalo vetó el decreto y cuestionó los recortes en varios rubros del gasto público. La readecuación presupuestaria y una eventual ampliación figuran entre las alternativas del Ejecutivo."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Estados Unidos aprueba nueva ley agrícola tras ocho años: estos son los beneficios para los productores",
-      "link": "https://www.prensalibre.com/economia/estados-unidos-aprueba-nueva-ley-agricola-tras-ocho-anos-estos-son-los-beneficios-para-los-productores/",
-      "fecha": "Sat, 19 Dec 2026 06:10:00 +0000",
-      "categoria": "Economía",
-      "resumen": "El Congreso avaló mayores créditos, oportunidades de exportación y medidas de apoyo al campo ante el encarecimiento de los insumos."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Orden de captura",
-      "link": "https://www.prensalibre.com/opinion/caricatura/orden-de-captura/",
-      "fecha": "Sat, 19 Dec 2026 06:06:00 +0000",
-      "categoria": "Caricatura",
-      "resumen": "Caricatura de Fo"
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Presupuesto no debe ser botín politiquero",
-      "link": "https://www.prensalibre.com/opinion/editorial/presupuesto-no-debe-ser-botin-politiquero/",
-      "fecha": "Sat, 19 Dec 2026 06:05:00 +0000",
-      "categoria": "Editorial",
-      "resumen": "El presupuesto no le pertenece al presidente, tampoco a los diputados ni a los partidos políticos."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "El Niño, que ya provoca condiciones extremas, podría alcanzar dos picos en el 2027",
-      "link": "https://www.prensalibre.com/internacional/el-nino-segundo-pico-2027-efectos-climaticos-centroamerica/",
-      "fecha": "Sat, 19 Dec 2026 06:05:00 +0000",
-      "categoria": "Internacional",
-      "resumen": "Los pronósticos de un segundo pico de calentamiento en el océano Pacífico apuntan a una prolongación de los efectos de El Niño, especialmente en América."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Debemos tomar postura por lo que es justo",
-      "link": "https://www.prensalibre.com/opinion/columnasdiarias/debemos-tomar-postura-por-lo-que-es-justo/",
-      "fecha": "Sat, 19 Dec 2026 06:04:00 +0000",
-      "categoria": "Columnas Diarias",
-      "resumen": "Nuestros principios sin dudarlo serán puestos a prueba cuando defendemos la justicia."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Un tiempo para cultivar la paz y la alegría",
-      "link": "https://www.prensalibre.com/opinion/columnasdiarias/un-tiempo-para-cultivar-la-paz-y-la-alegria/",
-      "fecha": "Sat, 19 Dec 2026 06:03:00 +0000",
-      "categoria": "Columnas Diarias",
-      "resumen": "Que seamos testigos de muchas reconciliaciones en nuestros hogares y comunidades."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Escalar un volcán no debe ser un negocio sin reglas",
-      "link": "https://www.prensalibre.com/opinion/columnasdiarias/escalar-un-volcan-no-debe-ser-un-negocio-sin-reglas/",
-      "fecha": "Sat, 19 Dec 2026 06:02:00 +0000",
-      "categoria": "Columnas Diarias",
-      "resumen": "Jesús demostró, mediante su vida y sus obras, el poder del amor."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Declaran patrimonio cultural, un estorbo",
-      "link": "https://www.prensalibre.com/opinion/columnasdiarias/declaran-patrimonio-cultural-un-estorbo/",
-      "fecha": "Sat, 19 Dec 2026 06:01:00 +0000",
-      "categoria": "Columnas Diarias",
-      "resumen": "Como siempre, fueron los profesionales, vecinos y entidades de cultura, quienes alzamos la voz."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Horóscopo de hoy sábado 19 de diciembre de 2026",
-      "link": "https://www.prensalibre.com/vida/horoscopo-de-hoy-sabado-19-de-diciembre-de-2026/",
-      "fecha": "Sat, 19 Dec 2026 06:01:00 +0000",
-      "categoria": "Vida",
-      "resumen": "Conozca su horóscopo del día según su signo zodiacal: Aries, Tauro, Géminis, Cáncer, Leo, Virgo, Libra, Escorpio, Sagitario, Capricornio, Acuario, Piscis."
     }
   ]
 }
