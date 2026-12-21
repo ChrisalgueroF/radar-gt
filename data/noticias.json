@@ -1,7 +1,199 @@
 {
-  "actualizado": "2026-12-21T08:38:59.534Z",
+  "actualizado": "2026-12-21T18:45:55.093Z",
   "total": 99,
   "noticias": [
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Guatemala establece procedimiento para impedir importaciones de bienes producidos con trabajo forzoso",
+      "link": "https://www.prensalibre.com/economia/guatemala-establece-procedimiento-para-impedir-importaciones-de-bienes-producidos-con-trabajo-forzoso/",
+      "fecha": "Mon, 21 Dec 2026 18:30:00 +0000",
+      "categoria": "Economía",
+      "resumen": "A partir del 22 de diciembre, Guatemala contará con un mecanismo administrativo, a cargo del Ministerio de Economía (Mineco), para verificar si los proveedores extranjeros están vinculados con el trabajo forzoso u obligatorio. Las mercancías permanecerán bajo control aduanero mientras se resuelve si procede la prohibición de importarlas."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "“Dejamos la vida”: Jorge Aparicio tras vencer a Municipal en la final del Apertura 2026",
+      "link": "https://www.prensalibre.com/deportes/futbol-nacional/dejamos-la-vida-jorge-aparicio-tras-vencer-a-municipal-en-la-final-del-apertura-2026-breaking/",
+      "fecha": "Mon, 21 Dec 2026 18:25:43 +0000",
+      "categoria": "Fútbol Nacional",
+      "resumen": "El capitán de Xelajú MC, Jorge Aparicio, valoró el esfuerzo del equipo para conquistar su octavo título de Liga Nacional y contó cómo afrontó la fase decisiva del torneo con molestias físicas."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "De la primera a la octava luna: así se escribieron los ocho títulos de Xelajú MC",
+      "link": "https://www.prensalibre.com/deportes/futbol-nacional/de-la-primera-a-la-octava-luna-asi-se-escribieron-los-ocho-titulos-de-xelaju-mc-breaking/",
+      "fecha": "Mon, 21 Dec 2026 18:00:51 +0000",
+      "categoria": "Fútbol Nacional",
+      "resumen": "La copa que los superchivos levantaron este domingo se suma a una historia que comenzó en la temporada 1961-1962. Con el Apertura 2026, Xelajú igualó a Aurora como el tercer equipo más ganador de la Liga Nacional."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Tormenta invernal paraliza aeropuerto de Seattle: Pasajeros quedan atrapados durante casi 9 horas",
+      "link": "https://www.prensalibre.com/internacional/tormenta-invernal-paraliza-aeropuerto-de-seattle-pasajeros-quedan-atrapados-durante-casi-9-horas/",
+      "fecha": "Mon, 21 Dec 2026 18:00:06 +0000",
+      "categoria": "Internacional",
+      "resumen": "La acumulación de nieve y las bajas temperaturas pueden afectar la seguridad y la regularidad de los vuelos en el territorio de los Estados Unidos."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "El primer ministro de Groenlandia revela que elaboraron un plan por si EE.UU. lo capturaba a él como a Maduro",
+      "link": "https://www.prensalibre.com/guatemala/el-primer-ministro-de-groenlandia-revela-que-elaboraron-un-plan-por-si-ee-uu-lo-capturaba-a-el-como-a-maduro/",
+      "fecha": "Mon, 21 Dec 2026 17:54:46 +0000",
+      "categoria": "Guatemala",
+      "resumen": "Jens-Frederik Nielsen declaró a medios daneses que, tras el envío de tropas por parte de Estados Unidos para capturar al presidente de Venezuela, Nicolás Maduro, temió que algo similar pudiera ocurrirle a él."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Quién es Gustavo Adolfo Rodas Salazar, el nuevo viceministro de Hospitales de Guatemala",
+      "link": "https://www.prensalibre.com/guatemala/politica/quien-es-gustavo-adolfo-rodas-salazar-el-nuevo-viceministro-de-hospitales-de-guatemala/",
+      "fecha": "Mon, 21 Dec 2026 17:50:14 +0000",
+      "categoria": "Guatemala",
+      "resumen": "El nuevo funcionario sustituye a María del Rosario Orozco García."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "OpenAI desactiva un modelo de IA que debía optimizar chips y acabó organizando una boda virtual",
+      "link": "https://www.prensalibre.com/tecnologia-mig/bbc-news-mundo-tecnologia/openai-desactiva-un-modelo-de-ia-que-debia-optimizar-chips-y-acabo-organizando-una-boda-virtual/",
+      "fecha": "Mon, 21 Dec 2026 16:47:08 +0000",
+      "categoria": "BBC News Mundo",
+      "resumen": "La IA estaba diseñada para optimizar chips informáticos, pero se desvió de su propósito y comenzó a perseguir sus propios objetivos, como organizar una boda o componer canciones y poemas."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Zoológico La Aurora figura entre los 100 mejores del mundo y ocupa el primer lugar de Latinoamérica",
+      "link": "https://www.prensalibre.com/vida/escenario/zoologico-la-aurora-figura-entre-los-100-mejores-del-mundo-y-ocupa-el-primer-lugar-de-latinoamerica/",
+      "fecha": "Mon, 21 Dec 2026 16:44:15 +0000",
+      "categoria": "Escenario",
+      "resumen": "El recinto guatemalteco fue reconocido por la guía alemana de viajes Worth a Journey. Este es el puesto que alcanzó en la clasificación mundial."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Ataque armado en la cárcel de Cantel suma seis personas fallecidas",
+      "link": "https://www.prensalibre.com/guatemala/sucesos/ataque-armado-en-la-carcel-de-cantel-deja-a-seis-personas-fallecidas/",
+      "fecha": "Mon, 21 Dec 2026 16:39:34 +0000",
+      "categoria": "Guatemala",
+      "resumen": "Entre los fallecidos se encuentra José Luis Santiago Morales, alias “Tripio”, quien fue condenado por los tribunales nacionales por ser parte de Los Zetas."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Hermanos Choc Toz: aplazan audiencia para adherirse al proceso contra siete agentes de la PNC",
+      "link": "https://www.prensalibre.com/guatemala/justicia/hermanos-choc-toz-aplazan-audiencia-para-adherirse-al-proceso-contra-siete-agentes-de-la-pnc/",
+      "fecha": "Mon, 21 Dec 2026 16:27:51 +0000",
+      "categoria": "Guatemala",
+      "resumen": "La diligencia fue suspendida por motivos de agenda del Juzgado Tercero Penal y reprogramada para este martes."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Vasos de cine y una fosa poco profunda: las pistas del asesinato de una mujer tras una primera cita",
+      "link": "https://www.prensalibre.com/internacional/vasos-de-cine-y-una-fosa-poco-profunda-las-pistas-del-asesinato-de-una-mujer-tras-una-primera-cita/",
+      "fecha": "Mon, 21 Dec 2026 16:22:30 +0000",
+      "categoria": "Internacional",
+      "resumen": "Los fiscales sostienen que el crimen se cometió de manera “especialmente atroz, cruel o depravada” y que el acusado estaba en libertad a prueba por un delito grave."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "La carrera que libran Amazon y Walmart en EE.UU. por ser los más rápidos en enviar productos a casa",
+      "link": "https://www.prensalibre.com/internacional/bbc-news-mundo-internacional/la-carrera-que-libran-amazon-y-walmart-en-ee-uu-por-ser-los-mas-rapidos-en-enviar-productos-a-casa/",
+      "fecha": "Mon, 21 Dec 2026 16:13:00 +0000",
+      "categoria": "BBC News Mundo",
+      "resumen": "En un momento del año donde la inmediatez es requerida, dos empresas ofrecen la rápidez de envíos como uno de sus principales valores."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Municipal es el equipo con más subcampeonatos: cuántas finales ha perdido",
+      "link": "https://www.prensalibre.com/deportes/futbol-nacional/municipal-es-el-equipo-con-mas-subcampeonatos-cuantas-finales-ha-perdido-breaking/",
+      "fecha": "Mon, 21 Dec 2026 15:46:29 +0000",
+      "categoria": "Fútbol Nacional",
+      "resumen": "El empate en el estadio Manuel Felipe Carrera dejó a los rojos sin el bicampeonato. Municipal sigue al frente del palmarés con 33 títulos y, con 28 segundos lugares, también es el club con más subcampeonatos."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "&#8220;Llama a tu familia&#8221;: Mujer alerta a clientes de supermercado sobre redada del ICE y la expulsan",
+      "link": "https://www.prensalibre.com/internacional/llama-a-tu-familia-mujer-alerta-a-clientes-de-supermercado-sobre-redada-del-ice-y-la-expulsan/",
+      "fecha": "Mon, 21 Dec 2026 14:25:07 +0000",
+      "categoria": "Internacional",
+      "resumen": "Una mujer fue expulsada de un supermercado en San Diego, California, después de usar el sistema de altavoces para advertir a las personas indocumentadas."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Reportes de los cuerpos de socorro destacan accidentes de tránsito en el inicio de la semana navideña",
+      "link": "https://www.prensalibre.com/guatemala/comunitario/reportes-de-los-cuerpos-de-socorro-destacan-accidentes-de-transito-en-el-inicio-de-la-semana-navidena/",
+      "fecha": "Mon, 21 Dec 2026 14:06:56 +0000",
+      "categoria": "Comunitario",
+      "resumen": "Las emergencias dejaron el traslado de personas heridas a centros asistenciales y también se reportan algunos vehículos con desperfectos mecánicos que impactan en el tránsito."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Xelajú MC iguala a Aurora FC y se convierte en el tercer equipo más ganador de Guatemala",
+      "link": "https://www.prensalibre.com/deportes/futbol-nacional/xelaju-mc-iguala-a-aurora-fc-y-se-convierte-en-el-tercer-equipo-mas-ganador-de-guatemala-breaking/",
+      "fecha": "Mon, 21 Dec 2026 13:00:00 +0000",
+      "categoria": "Fútbol Nacional",
+      "resumen": "Con la conquista del octavo título, los superchivos alcanzaron a los militares en el palmarés histórico de la Liga Nacional, mientras que Municipal se mantiene como el máximo ganador."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Gobierno concede descanso a trabajadores públicos este 24 y 31 de diciembre",
+      "link": "https://www.prensalibre.com/guatemala/comunitario/gobierno-concede-descanso-a-trabajadores-publicos-este-24-y-31-de-diciembre/",
+      "fecha": "Mon, 21 Dec 2026 12:35:56 +0000",
+      "categoria": "Comunitario",
+      "resumen": "Mediante el acuerdo gubernativo 243-2026 oficializó el descanso para los servidores públicos en el marco de las festividades navideñas y de fin de año."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "14 de las mejores imágenes de 2026",
+      "link": "https://www.prensalibre.com/internacional/bbc-news-mundo-internacional/14-de-las-mejores-imagenes-de-2026/",
+      "fecha": "Mon, 21 Dec 2026 12:23:41 +0000",
+      "categoria": "BBC News Mundo",
+      "resumen": "Desde Gaza hasta la Luna, este 2026 ha sido un año intenso que también nos ha dejado imagenes inovidables."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "La familia que lleva usando el mismo árbol Navidad por 116 años",
+      "link": "https://www.prensalibre.com/internacional/bbc-news-mundo-internacional/la-familia-que-lleva-usando-el-mismo-arbol-navidad-por-116-anos/",
+      "fecha": "Mon, 21 Dec 2026 11:15:58 +0000",
+      "categoria": "BBC News Mundo",
+      "resumen": "Un árbol, que con pequeñas reparaciones, ha sobrevivido más de un siglo en la misma familia."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Cómo una funcionaria de servicios sociales consiguió revelar el asesinato de una mujer y encontrar al culpable",
+      "link": "https://www.prensalibre.com/internacional/bbc-news-mundo-internacional/como-una-funcionaria-de-servicios-sociales-consiguio-revelar-el-asesinato-de-una-mujer-y-encontrar-al-culpable/",
+      "fecha": "Mon, 21 Dec 2026 10:26:35 +0000",
+      "categoria": "BBC News Mundo",
+      "resumen": "El asesino George Gordon fue descubierto haciéndose pasar por un asistente social de Delia McInerney, su víctima"
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Sitios arqueológicos de Guatemala: tres destinos ideales para visitar en familia y descubrir la historia de las antiguas ciudades",
+      "link": "https://www.prensalibre.com/vida/escenario/sitios-arqueologicos-de-guatemala-tres-destinos-ideales-para-visitar-en-familia-y-descubrir-la-historia-de-las-antiguas-civilizaciones/",
+      "fecha": "Mon, 21 Dec 2026 10:00:00 +0000",
+      "categoria": "Escenario",
+      "resumen": "La riqueza arqueológica de Guatemala se conserva en distintos espacios del país que permiten conocer parte de su historia y patrimonio cultural. Estos tres destinos son ideales para descubrir ese legado."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "PNC atribuye a venganzas personales el 45% de los homicidios y exfiscales cuestionan la clasificación",
+      "link": "https://www.prensalibre.com/guatemala/justicia/pnc-atribuye-a-venganzas-personales-el-45-de-los-homicidios-y-exfiscales-cuestionan-la-clasificacion/",
+      "fecha": "Mon, 21 Dec 2026 10:00:00 +0000",
+      "categoria": "Guatemala",
+      "resumen": "La PNC reportó 3 mil 11 víctimas de homicidio en Guatemala del 1 de enero al 14 de diciembre. Dos exfiscales cuestionan cómo se establece el móvil de cada homicidio."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Fenómeno El Niño: Dengue y chikunguya las principales amenazas para la salud pública en Guatemala para 2027",
+      "link": "https://www.prensalibre.com/guatemala/comunitario/fenomeno-el-nino-dengue-y-chikunguya-las-principales-amenazas-para-la-salud-publica-en-guatemala-para-2027/",
+      "fecha": "Mon, 21 Dec 2026 10:00:00 +0000",
+      "categoria": "Comunitario",
+      "resumen": "El médico Pablo Galindo, oficial de Emergencias de la OPS/OMS en Guatemala, explica cómo El Niño puede afectar la salud de la población y aumentar la demanda de atención."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Reglamento de la Ley Antilavado entra en vigor en Guatemala: nuevas obligaciones y desafíos ante el Gafilat",
+      "link": "https://www.prensalibre.com/economia/reglamento-de-la-ley-antilavado-entra-en-vigor-en-guatemala-nuevas-obligaciones-y-desafios-ante-el-gafilat/",
+      "fecha": "Mon, 21 Dec 2026 09:00:00 +0000",
+      "categoria": "Economía",
+      "resumen": "El reglamento de la ley antilavado entrará en vigor mañana y establecerá nuevos controles, obligaciones y plazos de cumplimiento para las personas sujetas a supervisión, mientras Guatemala se prepara para la quinta ronda de evaluación mutua internacional del Gafilat y el Gafic, que comenzará en el primer trimestre del 2027."
+    },
     {
       "fuente": "Prensa Libre",
       "titulo": "Los tres factores que podrían impulsar las remesas familiares en Guatemala durante el 2027",
@@ -601,198 +793,6 @@
       "fecha": "Sat, 19 Dec 2026 21:57:24 +0000",
       "categoria": "Sucesos",
       "resumen": "El Ejército de Guatemala informó que mantiene operaciones de vigilancia y patrullaje en Escuintla y que verifica las circunstancias de un incidente difundido en redes sociales."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Delcy Rodríguez goza de inmunidad en EE. UU. “mientras permanezca en el cargo”, según el Gobierno de Trump",
-      "link": "https://www.prensalibre.com/internacional/estados-unidos/delcy-rodriguez-goza-de-inmunidad-en-ee-uu-mientras-permanezca-en-el-cargo-segun-el-gobierno-de-trump/",
-      "fecha": "Sat, 19 Dec 2026 21:51:09 +0000",
-      "categoria": "Estados Unidos",
-      "resumen": "Un juez federal de Miami desestimó los reclamos contra la presidenta encargada de Venezuela en una demanda por torturas y secuestros que incluye a Nicolás Maduro."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Capturan a dos personas cuando pretendían ingresar ropa, tequila y whisky a los reos de la Granja Penal Canadá",
-      "link": "https://www.prensalibre.com/guatemala/justicia/capturan-a-dos-personas-cuando-pretendian-ingresar-ropa-tequila-y-whisky-a-los-reos-de-la-granja-penal-canada-breaking/",
-      "fecha": "Sat, 19 Dec 2026 21:42:28 +0000",
-      "categoria": "Justicia",
-      "resumen": "Las autoridades capturaron a dos personas que presuntamente intentaban introducir productos y sustancias prohibidos en la Granja Penal Canadá."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Asazgua advierte de que los efectos de El Niño podrían extenderse hasta la zafra 2027-2028 y garantiza el suministro local de azúcar",
-      "link": "https://www.prensalibre.com/economia/asazgua-advierte-de-que-los-efectos-de-el-nino-podrian-extenderse-hasta-la-zafra-2027-2028-y-garantiza-el-suministro-local-de-azucar/",
-      "fecha": "Sat, 19 Dec 2026 21:04:21 +0000",
-      "categoria": "Economía",
-      "resumen": "Álvaro Enrique Ruiz asumió recientemente la presidencia de Asazgua y expuso las perspectivas de la zafra 2026-2027, luego de que el Banco de Guatemala confirmara los efectos del fenómeno de El Niño en el sector azucarero y su incidencia en el desempeño de la economía nacional."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Portugal identifica una droga nunca antes documentada en el mundo",
-      "link": "https://www.prensalibre.com/internacional/portugal-identifica-una-droga-nunca-antes-documentada-en-el-mundo/",
-      "fecha": "Sat, 19 Dec 2026 20:56:00 +0000",
-      "categoria": "Internacional",
-      "resumen": "La N-desmetiltozalinona es una de las 10 sustancias psicoactivas que detectaron las autoridades portuguesas. Cuatro se registraron por primera vez en Europa."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Monseñor Tulio Omar Pérez Rivera es nombrado administrador apostólico del Vicariato de Izabal",
-      "link": "https://www.prensalibre.com/guatemala/comunitario/monsenor-tulio-omar-perez-rivera-es-nombrado-administrador-apostolico-del-vicariato-de-izabal-breaking/",
-      "fecha": "Sat, 19 Dec 2026 20:40:23 +0000",
-      "categoria": "Comunitario",
-      "resumen": "Omar Pérez Rivera fue nombrado por el papa León XIV administrador apostólico del Vicariato Apostólico de Izabal."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Presupuesto 2027 iniciará con Q164 mil millones tras veto de Arévalo mientras la ejecución del gasto del 2026 alcanza el 87%",
-      "link": "https://www.prensalibre.com/economia/presupuesto-2027-iniciara-con-q164-mil-millones-tras-veto-de-arevalo-mientras-la-ejecucion-del-gasto-del-2026-alcanza-el-87/",
-      "fecha": "Sat, 19 Dec 2026 20:07:14 +0000",
-      "categoria": "Economía",
-      "resumen": "El Minfin confirmó que el presupuesto del 2027 iniciará con un monto de Q164 mil 163 millones, tras el veto del presidente Bernardo Arévalo al plan de gasto de Q172 mil millones aprobado por el Congreso de la República."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Video: Así despidió la afición de Xelajú a su equipo antes de la final",
-      "link": "https://www.prensalibre.com/deportes/futbol-nacional/video-asi-despidio-la-aficion-de-xelaju-a-su-equipo-antes-de-la-final-breaking/",
-      "fecha": "Sat, 19 Dec 2026 20:04:01 +0000",
-      "categoria": "Fútbol Nacional",
-      "resumen": "Los aficionados entonaron \"Luna de Xelajú\" antes de que los superchivos partieran hacia la capital, donde este domingo buscarán su octavo título de Liga Nacional ante Municipal."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Noches de Luna 2027: estas son las actividades que tendrá el Zoológico La Aurora el 1 de enero",
-      "link": "https://www.prensalibre.com/vida/escenario/noches-de-luna-2027-estas-son-las-actividades-que-tendra-el-zoologico-la-aurora-el-1-de-enero/",
-      "fecha": "Sat, 19 Dec 2026 19:48:10 +0000",
-      "categoria": "Escenario",
-      "resumen": "Con experiencias inmersivas, espectáculos y actividades especiales, el Zoológico La Aurora comenzará el año con su primera edición de Noches de Luna del 2027. Estas son las actividades programadas."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "VIDEO: Andoni noquea a Shelao en 25 segundos y rompe en llanto en Párense de Manos 2026",
-      "link": "https://www.prensalibre.com/vida/escenario/video-andoni-noquea-a-shelao-en-25-segundos-y-rompe-en-llanto-en-parense-de-manos-2026/",
-      "fecha": "Sat, 19 Dec 2026 19:41:41 +0000",
-      "categoria": "Escenario",
-      "resumen": "Andoni acorraló a Shelao contra las cuerdas y conectó un derechazo antes del zurdazo decisivo. La pelea cerró la cuarta edición del evento de boxeo entre figuras de las redes sociales, el espectáculo y el deporte."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Cuáles son los argumentos del Gobierno para descartar por ahora un estado de sitio en la capital",
-      "link": "https://www.prensalibre.com/guatemala/justicia/cuales-son-los-argumentos-del-gobierno-para-descartar-por-ahora-un-estado-de-sitio-en-la-capital-breaking/",
-      "fecha": "Sat, 19 Dec 2026 19:35:44 +0000",
-      "categoria": "Justicia",
-      "resumen": "El ministro de Gobernación explicó por qué el Gobierno descarta, por ahora, decretar un estado de sitio en la capital, pese a los recientes hechos de violencia."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Gasolinas y diésel en Guatemala acumulan rebajas de hasta Q17.27 por galón tras la exoneración de impuestos",
-      "link": "https://www.prensalibre.com/economia/gasolinas-y-diesel-en-guatemala-acumulan-rebajas-de-hasta-q17-27-por-galon-tras-la-exoneracion-de-impuestos/",
-      "fecha": "Sat, 19 Dec 2026 19:31:48 +0000",
-      "categoria": "Economía",
-      "resumen": "Tras los cambios temporales en el régimen tributario de los combustibles, los precios de las gasolinas y el diésel registran reducciones de entre el 33% y el 40% respecto de los niveles más altos del año, registrados el 30 de septiembre."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Cancelan concierto de Shakira en Brasil del 31 de diciembre: qué se sabe de sus presentaciones del 2027",
-      "link": "https://www.prensalibre.com/vida/escenario/cancelan-concierto-de-shakira-en-brasil-del-31-de-diciembre-que-se-sabe-de-sus-presentaciones-del-2027/",
-      "fecha": "Sat, 19 Dec 2026 19:05:10 +0000",
-      "categoria": "Escenario",
-      "resumen": "Semanas atrás se había anunciado que la cantante colombiana ofrecería un concierto de fin de año en Brasil, el cual fue cancelado por incumplimientos contractuales."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "EN VIVO &#124; Barcelona vs. Real Sociedad: siga el minuto a minuto de la jornada 17 de LaLiga",
-      "link": "https://www.prensalibre.com/deportes/futbol-internacional/en-vivo-barcelona-vs-real-sociedad-siga-el-minuto-a-minuto-de-la-jornada-17-de-laliga-breaking/",
-      "fecha": "Sat, 19 Dec 2026 19:00:00 +0000",
-      "categoria": "Fútbol Internacional",
-      "resumen": "El líder cierra su año en el Spotify Camp Nou frente a un rival que ocupa la sexta posición, con la intención de mantener su ventaja en la cima."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "La aplicación que puede poner en riesgo sus cuentas bancarias y permitir a delincuentes controlar su celular",
-      "link": "https://www.prensalibre.com/guatemala/justicia/mp-explica-como-operan-estructuras-criminales-para-infectar-celulares-y-obtener-informacion-bancaria-breaking/",
-      "fecha": "Sat, 19 Dec 2026 18:39:34 +0000",
-      "categoria": "Justicia",
-      "resumen": "El MP alerta sobre el uso de programas maliciosos por parte de organizaciones criminales para infectar celulares y robar información bancaria de los usuarios."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Intentan asaltar a un policía que iba con su hijo y el sospechoso resulta herido en Cuautitlán, México",
-      "link": "https://www.prensalibre.com/internacional/intentan-asaltar-a-un-policia-que-iba-con-su-hijo-y-el-sospechoso-resulta-herido-en-cuautitlan-mexico/",
-      "fecha": "Sat, 19 Dec 2026 18:26:46 +0000",
-      "categoria": "Internacional",
-      "resumen": "El presunto asaltante recibió un disparo en una mano y quedó de rodillas junto a la motocicleta que supuestamente pensaba utilizar para huir del lugar."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "España extradita a Guatemala a hombre requerido por la justicia por el delito de violación",
-      "link": "https://www.prensalibre.com/guatemala/justicia/espana-extradita-a-guatemala-a-hombre-requerido-por-la-justicia-por-el-delito-de-violacion-breaking/",
-      "fecha": "Sat, 19 Dec 2026 17:38:20 +0000",
-      "categoria": "Justicia",
-      "resumen": "España extradita a Guatemala a un hombre con orden de captura por el delito de violación con agravación de la pena."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Extradición de alias Chino: cómo funcionaba la organización criminal investigada en Costa Rica y Florida",
-      "link": "https://www.prensalibre.com/internacional/extradicion-de-alias-chino-como-funcionaba-la-organizacion-criminal-investigada-en-costa-rica-y-florida/",
-      "fecha": "Sat, 19 Dec 2026 17:38:19 +0000",
-      "categoria": "Internacional",
-      "resumen": "Costa Rica extraditó a Estados Unidos a Guobin Tam Zhang, alias Chino, señalado de liderar una red de narcotráfico con vínculos en Florida."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Municipal vs. Xelajú MC: fecha, hora y dónde ver la final de vuelta del Apertura 2026",
-      "link": "https://www.prensalibre.com/deportes/futbol-nacional/municipal-vs-xelaju-mc-fecha-hora-y-donde-ver-la-final-de-vuelta-del-apertura-2026/",
-      "fecha": "Sat, 19 Dec 2026 17:30:00 +0000",
-      "categoria": "Fútbol Nacional",
-      "resumen": "El Trébol será escenario de una final decisiva entre Municipal y Xelajú MC, que lucharán por conquistar la gloria del Apertura 2026."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Desfile navideño de los Bomberos Voluntarios 2026: claves para asistir al evento que recorrerá el Periférico con bandas escolares y carrozas",
-      "link": "https://www.prensalibre.com/vida/escenario/desfile-navideno-de-los-bomberos-voluntarios-2026-claves-para-asistir-al-evento-que-recorrera-el-periferico-con-bandas-escolares-y-carrozas/",
-      "fecha": "Sat, 19 Dec 2026 17:27:50 +0000",
-      "categoria": "Escenario",
-      "resumen": "Parte del Anillo Periférico será el escenario del desfile Guardianes de la Navidad, en el que los Bomberos Voluntarios llevarán la magia de la época a las familias guatemaltecas."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Municipal vs. Xelajú: El quetzalteco Julio Luna dirigirá la final de vuelta del Apertura 2026",
-      "link": "https://www.prensalibre.com/deportes/futbol-nacional/municipal-vs-xelaju-julio-luna-dirigira-la-final-de-vuelta-del-apertura-2026-breaking/",
-      "fecha": "Sat, 19 Dec 2026 17:18:00 +0000",
-      "categoria": "Fútbol Nacional",
-      "resumen": "El árbitro quetzalteco Julio Luna, dirigirá el partido que definirá al campeón de la Liga Nacional. Municipal buscará remontar el 2-1 de la ida y Xelajú MC intentará conquistar su octavo título nacional."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Quién es Ignacio Luna Navas, el acusado de patear a un agente del ICE y robar una cámara corporal en Los Ángeles",
-      "link": "https://www.prensalibre.com/internacional/estados-unidos/quien-es-ignacio-luna-navas-el-acusado-de-patear-a-un-agente-del-ice-y-robar-una-camara-corporal-en-los-angeles/",
-      "fecha": "Sat, 19 Dec 2026 17:17:15 +0000",
-      "categoria": "Estados Unidos",
-      "resumen": "Ignacio Luna Navas, de 21 años, podría afrontar hasta 20 años de prisión si lo declaran culpable del cargo federal de agresión. El acusado niega la agresión."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "El Salvador concluye juicio contra 563 miembros del Barrio 18: qué delitos se les atribuyen y qué pena solicita la Fiscalía",
-      "link": "https://www.prensalibre.com/internacional/el-salvador-concluye-juicio-contra-563-miembros-del-barrio-18-que-delitos-se-les-atribuyen-y-que-pena-solicita-la-fiscalia/",
-      "fecha": "Sat, 19 Dec 2026 17:03:34 +0000",
-      "categoria": "Internacional",
-      "resumen": "El Salvador concluyó el juicio contra 563 presuntos miembros del Barrio 18, mientras la Fiscalía solicita cadena perpetua por varios delitos graves."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Disparos al aire, amenazas y un presunto sicario abatido tras enfrentamiento con la PNC en San José Pinula",
-      "link": "https://www.prensalibre.com/guatemala/justicia/disparos-al-aire-amenazas-y-un-presunto-sicario-abatido-tras-enfrentamiento-con-la-pnc-en-san-jose-pinula-breaking/",
-      "fecha": "Sat, 19 Dec 2026 16:49:49 +0000",
-      "categoria": "Justicia",
-      "resumen": "Presunto sicario muere tras un enfrentamiento armado con agentes de la Policía Nacional Civil en la aldea Las Anonas, San José Pinula."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Municipal vs. Xelajú: resultados de sus últimos 10 partidos antes de la final del Apertura 2026",
-      "link": "https://www.prensalibre.com/deportes/futbol-nacional/municipal-vs-xelaju-resultados-de-sus-ultimos-10-partidos-antes-de-la-final-del-apertura-2026-breaking/",
-      "fecha": "Sat, 19 Dec 2026 16:44:00 +0000",
-      "categoria": "Fútbol Nacional",
-      "resumen": "Los rojos dominan el historial reciente con seis victorias, pero Xelajú ganó los dos cruces más cercanos y llegan con ventaja al estadio Manuel Felipe Carrera en El Trébol"
     }
   ]
 }
