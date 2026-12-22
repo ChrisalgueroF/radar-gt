@@ -1,7 +1,71 @@
 {
-  "actualizado": "2026-12-22T08:39:25.660Z",
+  "actualizado": "2026-12-22T16:34:07.214Z",
   "total": 99,
   "noticias": [
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Sheinbaum rechaza una intervención de EE. UU. en Cuba: &#8220;No pueden decidir el futuro de un país&#8221;",
+      "link": "https://www.prensalibre.com/internacional/sheinbaum-rechaza-una-intervencion-de-ee-uu-en-cuba-no-pueden-decidir-el-futuro-de-un-pais/",
+      "fecha": "Tue, 22 Dec 2026 15:45:54 +0000",
+      "categoria": "Internacional",
+      "resumen": "Sheinbaum se pronunció después de que el secretario de prensa de la Casa Blanca sugiriera que EE. UU. podría seguir en Cuba una estrategia similar a la de Venezuela."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Municipal recibe multa por los incidentes en la final ante Xelajú en El Trébol",
+      "link": "https://www.prensalibre.com/deportes/futbol-nacional/municipal-recibe-multa-por-los-incidentes-en-la-final-ante-xelaju-en-el-estadio-breakig/",
+      "fecha": "Tue, 22 Dec 2026 14:34:10 +0000",
+      "categoria": "Fútbol Nacional",
+      "resumen": "El Órgano Disciplinario de la Liga Nacional sancionó a Municipal por los incidentes en la final ante Xelajú MC. Según el informe arbitral, dos bengalas alcanzaron al árbitro central y al cuarto árbitro al terminar el partido."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Por qué fueron expulsados Jonathan Franco y Erik López en la final entre Municipal y Xelajú",
+      "link": "https://www.prensalibre.com/deportes/futbol-nacional/por-que-fueron-expulsados-jonathan-franco-y-erik-lopez-en-la-final-entre-municipal-y-xelaju-breaking/",
+      "fecha": "Tue, 22 Dec 2026 13:43:41 +0000",
+      "categoria": "Fútbol Nacional",
+      "resumen": "El acta arbitral consignó las dos expulsiones en el minuto 90+8 de la final de vuelta del Apertura 2026. Los jugadores de Municipal fueron reportados por dirigir insultos al equipo arbitral."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "OJ solo funcionará con juzgados de turno desde la tarde del 22 de diciembre a la mañana del 28 de diciembre",
+      "link": "https://www.prensalibre.com/guatemala/politica/oj-solo-funcionara-con-juzgados-de-turno-desde-la-tarde-del-22-de-diciembre-a-la-manana-del-28-de-diciembre/",
+      "fecha": "Tue, 22 Dec 2026 13:37:37 +0000",
+      "categoria": "Guatemala",
+      "resumen": "La razón obedece a los descansos concebidos por las autoridades del Organismo Judicial (OJ) por motivo de la Noche Buena y la Navidad."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Escándalo de Nvidia: el Congreso de EE.UU. aprueba restricciones a la exportación de chips de IA y China amenaza con represalias",
+      "link": "https://www.prensalibre.com/internacional/bbc-news-mundo-internacional/escandalo-de-nvidia-el-congreso-de-ee-uu-aprueba-restricciones-a-la-exportacion-de-chips-de-ia-y-china-amenaza-con-represalias/",
+      "fecha": "Tue, 22 Dec 2026 13:04:47 +0000",
+      "categoria": "BBC News Mundo",
+      "resumen": "El Ministerio de Comercio chino acusó a EE.UU. de utilizar la seguridad nacional como excusa para reprimir el desarrollo tecnológico de China."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Prorrogan el estado de sitio en Izabal, Zacapa, Escuintla y dos municipios de San Marcos",
+      "link": "https://www.prensalibre.com/guatemala/politica/prorroga-al-estado-de-sitio-en-izabal-zacapa-escuintla-y-dos-municipios-de-san-marcos-es-publicado-en-el-diario-oficial/",
+      "fecha": "Tue, 22 Dec 2026 13:01:56 +0000",
+      "categoria": "Guatemala",
+      "resumen": "El decreto legislativo 33-2026 aprobado por el pleno del Congreso que amplía por 30 días la medida de excepción quedó oficializada este 22 de diciembre con la publicación en el Diario de Centro América."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Cómo es la Navidad en Japón, donde la Nochebuena se parece a San Valentín",
+      "link": "https://www.prensalibre.com/internacional/bbc-news-mundo-internacional/como-es-la-navidad-en-japon-donde-la-nochebuena-se-parece-a-san-valentin/",
+      "fecha": "Tue, 22 Dec 2026 10:40:45 +0000",
+      "categoria": "BBC News Mundo",
+      "resumen": "En Japón solo alrededor del 1% de la población es cristiana y, aunque se pueden ver arbolitos iluminados rodeados de regalos con envoltorios rojos y verdes, las tradiciones navideñas en este país son muy distintas."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Exportaciones de Guatemala crecieron en el 2026, pero perderían dinamismo en el 2027, según análisis de Agexport que detalla los factores",
+      "link": "https://www.prensalibre.com/economia/exportaciones-de-guatemala-crecieron-en-el-2026-pero-perderian-dinamismo-en-el-2027-segun-analisis-de-agexport-que-detalla-los-factores/",
+      "fecha": "Tue, 22 Dec 2026 10:11:00 +0000",
+      "categoria": "Economía",
+      "resumen": "La persistencia del fenómeno de El Niño, los aranceles de Estados Unidos y los elevados costos logísticos figuran entre las principales preocupaciones del sector exportador con efectos en el 2026 y en el 2027."
+    },
     {
       "fuente": "Prensa Libre",
       "titulo": "Caudillismo y poca trayectoria marcan a los primeros binomios presidenciales afirman analistas",
@@ -729,70 +793,6 @@
       "fecha": "Sun, 20 Dec 2026 20:55:00 +0000",
       "categoria": "Fútbol Nacional",
       "resumen": "Municipal y Xelajú MC definirán este domingo 20 de diciembre al campeón del Torneo Apertura 2026. La final de vuelta se disputará a las 18 horas en el estadio Manuel Felipe Carrera, de El Trébol."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Ataque armado en la cárcel de Cantel deja un fallecido y varios heridos",
-      "link": "https://www.prensalibre.com/guatemala/sucesos/ataque-armado-en-la-granja-penal-cantel-deja-un-fallecido-y-varios-heridos-breaking/",
-      "fecha": "Sun, 20 Dec 2026 20:20:20 +0000",
-      "categoria": "Sucesos",
-      "resumen": "Socorristas reportan un ataque armado en el interior de la Granja Penal Cantel."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Apple incluye Apple TV, Apple Arcade y Apple Music Select sin costo adicional en iCloud+: estos son los 13 países beneficiados",
-      "link": "https://www.prensalibre.com/vida/escenario/apple-incluye-apple-tv-apple-arcade-y-musica-sin-costo-adicional-en-icloud-estos-son-los-13-paises-beneficiados/",
-      "fecha": "Sun, 20 Dec 2026 20:16:08 +0000",
-      "categoria": "Escenario",
-      "resumen": "Con una nueva modalidad de suscripción, Apple sorprendió a Latinoamérica con su paquete de iCloud+, que ofrecerá a sus usuarios acceso a otros servicios sin costo adicional. Estos son los 13 países en los que está disponible."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Video muestra cómo un portero socorrió a un rival que quedó inconsciente tras un choque",
-      "link": "https://www.prensalibre.com/deportes/deporte-internacional/video-muestra-como-un-portero-socorrio-a-un-rival-que-quedo-inconsciente-tras-un-choque/",
-      "fecha": "Sun, 20 Dec 2026 19:50:42 +0000",
-      "categoria": "Deporte Internacional",
-      "resumen": "Farid Chaal y otro jugador pidieron asistencia para Exaucia Moanda. Según Afrik-Foot, el personal médico tardó más de 45 segundos en llegar junto al defensor."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "EN VIVO &#124; Deportivo vs. Real Madrid: siga el minuto a minuto de la jornada 17 de LaLiga",
-      "link": "https://www.prensalibre.com/deportes/futbol-internacional/en-vivo-deportivo-vs-real-madrid-siga-el-minuto-a-minuto-de-la-jornada-17-de-laliga-breaking/",
-      "fecha": "Sun, 20 Dec 2026 19:00:00 +0000",
-      "categoria": "Fútbol Internacional",
-      "resumen": "Los merengues cierran el 2026 en Riazor, estadio al que regresan tras nueve años, con la meta de acercarse al líder Barcelona ante un rival que no pierde hace cuatro partidos."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Última superluna del 2026: ¿cuándo y a qué hora se verá, qué tan grande y brillante lucirá y cómo fotografiarla?",
-      "link": "https://www.prensalibre.com/vida/escenario/ultima-superluna-del-2026-cuando-y-a-que-hora-se-vera-que-tan-grande-y-brillante-lucira-y-como-fotografiarla/",
-      "fecha": "Sun, 20 Dec 2026 18:50:28 +0000",
-      "categoria": "Escenario",
-      "resumen": "La Luna regalará a los amantes de la astronomía la última superluna del 2026, un fenómeno que permitirá observarla más brillante y grande desde la Tierra. Estas son las fechas y los horarios clave."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Melania Trump niega que haya información “vergonzosa” sobre ella en los archivos de Jeffrey Epstein",
-      "link": "https://www.prensalibre.com/internacional/estados-unidos/melania-trump-niega-que-haya-informacion-vergonzosa-sobre-ella-en-los-archivos-de-jeffrey-epstein/",
-      "fecha": "Sun, 20 Dec 2026 18:43:25 +0000",
-      "categoria": "Estados Unidos",
-      "resumen": "El congresista Thomas Massie sugirió que Donald Trump vetó el proyecto para divulgar más archivos Epstein con el fin de proteger a su esposa Melania. Ella le pidió pruebas y una disculpa."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Tom Homan advierte de más deportaciones en EE. UU. en 2027 y afirma que las agresiones contra agentes del ICE subieron 1,500%",
-      "link": "https://www.prensalibre.com/internacional/estados-unidos/tom-homan-advierte-de-mas-deportaciones-en-ee-uu-en-2027-y-afirma-que-las-agresiones-contra-agentes-del-ice-subieron-un-1500/",
-      "fecha": "Sun, 20 Dec 2026 18:02:11 +0000",
-      "categoria": "Estados Unidos",
-      "resumen": "El ICE reportó más de 491 mil detenciones y más de 483 mil deportaciones en el año fiscal 2026. Homan defendió los operativos migratorios y dijo que el gobierno de Trump va a “pisar el acelerador”."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Museos que puede visitar durante el descanso de fin de año",
-      "link": "https://www.prensalibre.com/vida/escenario/museos-que-puede-visitar-durante-el-descanso-de-fin-de-ano/",
-      "fecha": "Sun, 20 Dec 2026 18:01:00 +0000",
-      "categoria": "Escenario",
-      "resumen": "Con el tiempo libre llega la oportunidad de adentrarse en estos espacios que ofrecen diversión, conocimientos y actividades."
     }
   ]
 }
