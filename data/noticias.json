@@ -1,7 +1,127 @@
 {
-  "actualizado": "2026-12-22T16:34:07.214Z",
+  "actualizado": "2026-12-22T21:50:51.217Z",
   "total": 99,
   "noticias": [
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Guatemala pagará a Gloria Porras los sueldos que dejó de recibir tras no asumir como magistrada de la CC",
+      "link": "https://www.prensalibre.com/guatemala/justicia/guatemala-pagara-a-gloria-porras-los-sueldos-que-dejo-de-recibir-tras-no-asumir-como-magistrada-de-la-cc-breaking/",
+      "fecha": "Tue, 22 Dec 2026 20:47:15 +0000",
+      "categoria": "Justicia",
+      "resumen": "El Estado de Guatemala se compromete a compensar económicamente a la exmagistrada Gloria Porras mediante un acuerdo de solución amistosa ante la CIDH."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Prepare esta receta de pollo horneado, paso a paso",
+      "link": "https://www.prensalibre.com/vida/salud-y-familia/prepare-esta-receta-de-pollo-horneado-paso-a-paso/",
+      "fecha": "Tue, 22 Dec 2026 20:00:00 +0000",
+      "categoria": "Salud y Familia",
+      "resumen": "El horneado es un método de cocción por calor seco, sin contacto de líquidos añadidos, que conserva los jugos internos de los alimentos para preservar su valor nutricional y sabor."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Navidad bajo amenaza en EE. UU: Tormenta invernal podría provocar nevadas e inundaciones",
+      "link": "https://www.prensalibre.com/internacional/navidad-bajo-amenaza-en-ee-uu-tormenta-invernal-podria-provocar-nevadas-e-inundaciones/",
+      "fecha": "Tue, 22 Dec 2026 19:42:18 +0000",
+      "categoria": "Internacional",
+      "resumen": "La tormenta invernal que amenaza con complicar los viajes de millones de personas durante las fiestas ya causa dificultades en Estados Unidos."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Caso Maradona: condenan a seis profesionales y su médico recibe 10 años de prisión",
+      "link": "https://www.prensalibre.com/deportes/futbol-internacional/caso-maradona-condenan-a-seis-profesionales-y-su-medico-recibe-10-anos-de-prision-breaking/",
+      "fecha": "Tue, 22 Dec 2026 19:22:00 +0000",
+      "categoria": "Fútbol Internacional",
+      "resumen": "Un tribunal argentino dictó penas de entre tres y diez años por la muerte de Diego Armando Maradona. El neurocirujano Leopoldo Luque recibió la mayor condena. El fallo es de primera instancia y las defensas pueden apelar."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Feria Navideña de la zona 11 es declarada Patrimonio Cultural Intangible de Guatemala",
+      "link": "https://www.prensalibre.com/guatemala/comunitario/feria-navidena-de-la-zona-11-es-declarada-patrimonio-cultural-intangible-de-guatemala/",
+      "fecha": "Tue, 22 Dec 2026 18:59:03 +0000",
+      "categoria": "Comunitario",
+      "resumen": "El reconocimiento contempla medidas para preservar los conocimientos artesanales, las prácticas sociales y las tradiciones que las familias organizadoras han transmitido durante generaciones."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "MP investiga si la Municipalidad de Antigua Guatemala ha incumplido fallos de la CC por cobro de parqueo mediante MarbEx",
+      "link": "https://www.prensalibre.com/guatemala/justicia/mp-investiga-si-la-municipalidad-de-antigua-guatemala-ha-incumplido-fallos-de-la-cc-por-cobro-de-parqueo-mediante-marbex/",
+      "fecha": "Tue, 22 Dec 2026 18:27:09 +0000",
+      "categoria": "Guatemala",
+      "resumen": "La mañana de este 22 de diciembre el MP desarrolló un allanamiento en la sede de la comuna para recabar información por posible desobediencia."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Cámaras empresariales advierten que el aumento al salario mínimo podría frenar las contrataciones y la inversión en el 2027",
+      "link": "https://www.prensalibre.com/economia/camaras-empresariales-advierten-que-el-aumento-al-salario-minimo-podria-frenar-las-contrataciones-y-la-inversion-en-el-2027/",
+      "fecha": "Tue, 22 Dec 2026 18:18:41 +0000",
+      "categoria": "Economía",
+      "resumen": "La Cámara de Industria advierte que los mayores costos laborales derivado del aumento del salario mínimo de 8% para la actividad no agrícola, podrían frenar las contrataciones y la inversión. Cámara del Agro y Asociación de Vestuario y Textiles (Vestex) exponen su desacuerdo por el incremento del 6% y hablan de posibles impactos."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "¿Quién será el nuevo técnico de Municipal? Mauricio Tapia suena tras la salida de Mario Acevedo",
+      "link": "https://www.prensalibre.com/deportes/futbol-nacional/quien-sera-el-nuevo-tecnico-de-municipal-mauricio-tapia-suena-tras-la-salida-de-mario-acevedo-breaking/",
+      "fecha": "Tue, 22 Dec 2026 18:11:00 +0000",
+      "categoria": "Fútbol Nacional",
+      "resumen": "Municipal anunció este martes la salida de Mario Acevedo y su asistente, Dwight Pezzarossi. El extécnico de Antigua GFC figura entre los nombres que suenan para dirigir al equipo en el Clausura 2027."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Salario mínimo 2027: Cacif cuestiona incrementos del 6% y el 8% y advierte sobre efectos en el empleo y los negocios",
+      "link": "https://www.prensalibre.com/economia/salario-minimo-2027-cacif-cuestiona-incrementos-del-6-y-el-8-y-advierte-sobre-efectos-en-el-empleo-y-los-negocios/",
+      "fecha": "Tue, 22 Dec 2026 17:58:11 +0000",
+      "categoria": "Economía",
+      "resumen": "Carlos Arias, presidente del Cacif, cuestiona la magnitud de los incrementos decretados por el Ejecutivo en un escenario marcado por los elevados costos logísticos, los aranceles y los riesgos asociados al fenómeno de El Niño."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "¡Oficial! Municipal anuncia la salida de Mario Acevedo y Dwight Pezzarossi de cara al 2027",
+      "link": "https://www.prensalibre.com/deportes/futbol-nacional/oficial-municipal-anuncia-la-salida-de-mario-acevedo-y-dwight-pezzarossi-de-cara-al-2027/",
+      "fecha": "Tue, 22 Dec 2026 17:56:05 +0000",
+      "categoria": "Fútbol Nacional",
+      "resumen": "Bajo la dirección de ambos, Municipal disputó tres finales consecutivas y conquistó su título de Liga número 33 en el Torneo Clausura 2026."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Abogados de Roberto Arzú presentan amparo y justifican operaciones bancarias bajo investigación",
+      "link": "https://www.prensalibre.com/guatemala/politica/abogados-de-roberto-arzu-presentan-amparo-y-justifican-operaciones-bancarias-bajo-investigacion/",
+      "fecha": "Tue, 22 Dec 2026 17:26:23 +0000",
+      "categoria": "Guatemala",
+      "resumen": "Los abogados de Roberto Arzú García-Granados señalan que su representado nunca fue citado en más de tres años de pesquisa y exigen garantizar su derecho a ser citado y declarar."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Anglo American: qué hace y dónde opera en América Latina la minera que contaminó el principal río de Santiago de Chile",
+      "link": "https://www.prensalibre.com/economia/bbc-news-mundo-economia/anglo-american-que-hace-y-donde-opera-en-america-latina-la-minera-que-contamino-el-principal-rio-de-santiago-de-chile/",
+      "fecha": "Tue, 22 Dec 2026 17:17:05 +0000",
+      "categoria": "BBC News Mundo",
+      "resumen": "De los 20 yacimientos que explota en todo el mundo, en los que trabajan unas 35.500 personas, nueve están ubicados en América Latina."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Renap cobrará la reposición de DPI a menores y cancela modalidad de entrega de documentos en el extranjero",
+      "link": "https://www.prensalibre.com/guatemala/comunitario/renap-cobrara-la-reposicion-de-dpi-a-menores-y-cancela-modalidad-de-entrega-de-documentos-en-el-extranjero/",
+      "fecha": "Tue, 22 Dec 2026 17:16:04 +0000",
+      "categoria": "Comunitario",
+      "resumen": "Las nuevas disposiciones entran en vigencia desde este miércoles 23 de diciembre según el acuerdo 54-2026 emitido por el Directorio del Renap."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "&#8220;Váyanse a su país&#8221;: Turista estadounidense insulta a mexicanos en Cancún y desata polémica",
+      "link": "https://www.prensalibre.com/internacional/vayanse-a-su-pais-turista-estadounidense-insulta-a-mexicanos-en-cancun-y-desata-polemica/",
+      "fecha": "Tue, 22 Dec 2026 16:49:04 +0000",
+      "categoria": "Internacional",
+      "resumen": "La estadounidense, aparentemente bajo los efectos del alcohol, comenzó a insultar a un grupo de mexicanos y a emitir comentarios relacionados con Trump."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Capturan en la zona 12 a sospechoso de secuestrar a una mujer en Sumpango y exigir Q400 mil de rescate",
+      "link": "https://www.prensalibre.com/guatemala/justicia/capturan-en-la-zona-12-a-sospechoso-de-secuestrar-a-una-mujer-en-sumpango-y-exigir-q400-mil-de-rescate/",
+      "fecha": "Tue, 22 Dec 2026 16:16:38 +0000",
+      "categoria": "Guatemala",
+      "resumen": "Las labores de investigación y seguimiento de la PNC llevaron a la capturar de un hombre señalado de participar en el secuestro de una mujer en Sumpango."
+    },
     {
       "fuente": "Prensa Libre",
       "titulo": "Sheinbaum rechaza una intervención de EE. UU. en Cuba: &#8220;No pueden decidir el futuro de un país&#8221;",
@@ -673,126 +793,6 @@
       "fecha": "Mon, 21 Dec 2026 03:25:54 +0000",
       "categoria": "Fútbol Nacional",
       "resumen": "El técnico mexicano conquistó su primer título con Xelajú MC, a casi un año de su llegada al conjunto quetzalteco, y dedicó el campeonato a sus padres."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Así fue el error de Braulio Linares en la final del Apertura 2026 ante Xelajú",
-      "link": "https://www.prensalibre.com/deportes/futbol-nacional/asi-fue-el-error-de-braulio-linares-en-la-final-del-apertura-2026-ante-xelaju-breaking/",
-      "fecha": "Mon, 21 Dec 2026 02:24:07 +0000",
-      "categoria": "Fútbol Nacional",
-      "resumen": "Yair Jaén se anticipó al intento de despeje de Braulio Linares, portero de Municipal, y marcó el 1-1 que le dio a Xelajú MC su octavo título de Liga Nacional, con un 3-2 en el global."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "¡Xelajú es campeón! Los superchivos conquistan su octava luna ante Municipal en el Apertura 2026",
-      "link": "https://www.prensalibre.com/deportes/futbol-internacional-clasico-espanol/xelaju-es-campeon-los-superchivos-conquistan-su-octava-luna-ante-municipal-en-el-apertura-2026-breaking/",
-      "fecha": "Mon, 21 Dec 2026 02:03:00 +0000",
-      "categoria": "Fútbol Internacional Clasico espanol",
-      "resumen": "Yair Jaén marcó el gol del empate y Estuardo Sicán sostuvo el 1-1 en la vuelta. Xelajú MC se impuso 3-2 en el global ante Municipal y conquistó su octavo título de Liga Nacional en el Apertura 2026."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Ricardo Arjona sorprende en el Estadio Banorte con invitados especiales: Los Ángeles Azules y Gaby Moreno",
-      "link": "https://www.prensalibre.com/vida/escenario/ricardo-arjona-sorprende-en-el-estadio-banorte-con-invitados-especiales-los-angeles-azules-y-gaby-moreno/",
-      "fecha": "Mon, 21 Dec 2026 01:36:42 +0000",
-      "categoria": "Escenario",
-      "resumen": "En su primera noche en la Ciudad de México, el cantautor Ricardo Arjona sorprendió al público con invitados especiales como Los Ángeles Azules y Gaby Moreno. Esto fue lo que sucedió."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Video: Aficionados lanzan botellas al interior del estadio luego de que les prohibieran el ingreso",
-      "link": "https://www.prensalibre.com/guatemala/video-aficionados-lanzan-botellas-al-interior-del-estadio-luego-de-que-les-prohibieran-el-ingreso/",
-      "fecha": "Mon, 21 Dec 2026 01:14:58 +0000",
-      "categoria": "Guatemala",
-      "resumen": "Aficionados lanzaron botellas hacia el interior del estadio Manuel Felipe Carrera, del Trébol, durante la final entre Municipal y Xelajú MC, luego de que se les prohibiera el ingreso por la General Norte."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Senado de EE. UU. deja pendiente la nominación de embajador para Guatemala, confirma las de El Salvador y Paraguay y rechaza la de Colombia",
-      "link": "https://www.prensalibre.com/internacional/senado-de-ee-uu-deja-pendiente-la-nominacion-de-embajador-para-guatemala-confirma-las-de-el-salvador-y-paraguay-y-rechaza-la-de-colombia/",
-      "fecha": "Mon, 21 Dec 2026 01:13:16 +0000",
-      "categoria": "Internacional",
-      "resumen": "Mark Abreu y Paul Kalmbach fueron confirmados como embajadores para El Salvador y Paraguay. La nominación de Pedro Cabrera para Guatemala sigue pendiente en el Senado de Estados Unidos."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Picop vuelca en Retalhuleu y deja al menos 10 personas heridas",
-      "link": "https://www.prensalibre.com/guatemala/sucesos/picop-vuelca-en-caballo-blanco-y-deja-al-menos-10-personas-heridas-breaking/",
-      "fecha": "Mon, 21 Dec 2026 00:59:56 +0000",
-      "categoria": "Sucesos",
-      "resumen": "Las personas que viajaban en el vehículo que volcó regresaban de asistir a un servicio religioso."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Ataques contra aspirantes a un cargo de elección o autoridades municipales marca el 2026 y enciende alertas ante las elecciones del 2027",
-      "link": "https://www.prensalibre.com/guatemala/politica/violencia-contra-figuras-politicas-marca-el-2026-y-enciende-las-alertas-ante-las-elecciones-del-2027-en-guatemala/",
-      "fecha": "Mon, 21 Dec 2026 00:00:00 +0000",
-      "categoria": "Política",
-      "resumen": "Los asesinatos de autoridades municipales y del diputado Julio César Portillo Paz, así como los ataques contra excandidatos y aspirantes a cargos de elección popular, plantean desafíos en materia de seguridad a pocas semanas de la convocatoria a elecciones generales."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Un cartucho de impresora y otros objetos: así ocultaban metanfetamina en paquetes enviados desde México",
-      "link": "https://www.prensalibre.com/internacional/un-cartucho-de-impresora-y-otros-objetos-asi-ocultaban-metanfetamina-en-paquetes-enviados-desde-mexico/",
-      "fecha": "Sun, 20 Dec 2026 23:21:31 +0000",
-      "categoria": "Internacional",
-      "resumen": "Autoridades mexicanas interceptaron tres paquetes con más de 17 kilos de metanfetamina oculta en objetos que tenían como destino España, Italia y Catar."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Ofrecen más de US$14 mil por información sobre masacre con ocho muertos y siete heridos en Colombia",
-      "link": "https://www.prensalibre.com/internacional/ofrecen-mas-de-us14-mil-por-informacion-sobre-masacre-con-ocho-muertos-y-siete-heridos-en-colombia/",
-      "fecha": "Sun, 20 Dec 2026 23:07:39 +0000",
-      "categoria": "Internacional",
-      "resumen": "El gobernador de Risaralda, Juan Diego Patiño, confirmó que dos menores figuran entre las víctimas mortales. Las circunstancias del ataque siguen bajo investigación."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Solsticio de invierno 2026: ¿por qué el 21 de diciembre será el día con menos luz del año y cómo se percibe en Guatemala?",
-      "link": "https://www.prensalibre.com/vida/ciencia/solsticio-de-invierno-2026-por-que-el-21-de-diciembre-sera-el-dia-con-menos-luz-del-ano-y-como-se-percibe-en-guatemala/",
-      "fecha": "Sun, 20 Dec 2026 22:42:08 +0000",
-      "categoria": "Ciencia",
-      "resumen": "En diciembre ocurrirá el solsticio de invierno, un fenómeno astronómico que dará lugar al día con menos horas de luz solar del 2026 en el hemisferio norte."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "El Manuel Felipe Carrera se pinta de rojo: la afición de Municipal vive la fiesta de la gran final",
-      "link": "https://www.prensalibre.com/deportes/futbol-nacional/el-manuel-felipe-carrera-se-pinta-de-rojo-la-aficion-de-municipal-vive-la-fiesta-de-la-gran-final-breaking/",
-      "fecha": "Sun, 20 Dec 2026 22:34:22 +0000",
-      "categoria": "Fútbol Nacional",
-      "resumen": "Entre cánticos, bengalas y camisetas escarlatas, los aficionados de Municipal comienzan a vivir la final del Torneo Apertura 2026."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "El Santa Claus guatemalteco bajó a rapel desde el puente Las Vacas para entregar regalos a los niños",
-      "link": "https://www.prensalibre.com/guatemala/comunitario/el-santa-claus-guatemalteco-bajo-a-rapel-desde-el-puente-las-vacas-para-entregar-regalos-a-los-ninos-breaking/",
-      "fecha": "Sun, 20 Dec 2026 22:13:03 +0000",
-      "categoria": "Comunitario",
-      "resumen": "El mayor Héctor Chacón, de los Bomberos Municipales, disfrazado de Santa Claus, descendió del puente Las Vacas para entregar regalos a los niños que viven en las colonias ubicadas debajo de esa estructura."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Ron DeSantis, gobernador de Florida, duda de que enviar tropas de EE. UU. a Cuba logre un cambio de régimen",
-      "link": "https://www.prensalibre.com/internacional/estados-unidos/ron-desantis-gobernador-de-florida-duda-de-que-enviar-tropas-de-ee-uu-a-cuba-logre-un-cambio-de-regimen/",
-      "fecha": "Sun, 20 Dec 2026 21:25:15 +0000",
-      "categoria": "Estados Unidos",
-      "resumen": "En una entrevista con PBS, DeSantis dijo que quiere ver caer al régimen cubano y sostuvo que una movilización popular podría impulsar un cambio duradero."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Avengers: Doomsday rompe récords en los cines: cuánto recaudó y qué lugar ocupa entre los mejores estrenos",
-      "link": "https://www.prensalibre.com/vida/escenario/avengers-doomsday-rompe-records-en-los-cines-cuanto-recaudo-y-que-lugar-ocupa-entre-los-mejores-estrenos/",
-      "fecha": "Sun, 20 Dec 2026 21:21:06 +0000",
-      "categoria": "Escenario",
-      "resumen": "Avengers: Doomsday logró una recaudación millonaria en su estreno mundial y alcanzó un récord histórico, aunque no superó a Endgame en taquilla."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "EN VIVO &#124; Municipal vs. Xelajú: siga el minuto a minuto de la final del Apertura 2026",
-      "link": "https://www.prensalibre.com/deportes/futbol-nacional/en-vivo-municipal-vs-xelaju-siga-el-minuto-a-minuto-de-la-final-del-apertura-2026-breaking/",
-      "fecha": "Sun, 20 Dec 2026 20:55:00 +0000",
-      "categoria": "Fútbol Nacional",
-      "resumen": "Municipal y Xelajú MC definirán este domingo 20 de diciembre al campeón del Torneo Apertura 2026. La final de vuelta se disputará a las 18 horas en el estadio Manuel Felipe Carrera, de El Trébol."
     }
   ]
 }
