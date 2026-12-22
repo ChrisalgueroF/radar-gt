@@ -1,7 +1,135 @@
 {
-  "actualizado": "2026-12-22T01:15:35.931Z",
+  "actualizado": "2026-12-22T08:39:25.660Z",
   "total": 99,
   "noticias": [
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Caudillismo y poca trayectoria marcan a los primeros binomios presidenciales afirman analistas",
+      "link": "https://www.prensalibre.com/guatemala/politica/caudillismo-y-poca-trayectoria-marcan-a-los-primeros-binomios-presidenciales-afirman-analistas/",
+      "fecha": "Tue, 22 Dec 2026 06:12:00 +0000",
+      "categoria": "Guatemala",
+      "resumen": "A un mes de la convocatoria a elecciones, ocho partidos ya definieron sus binomios. Analistas ven poca renovación en las primeras postulaciones."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Dentro de un mes se convoca a elecciones",
+      "link": "https://www.prensalibre.com/opinion/editorial/dentro-de-un-mes-se-convoca-a-elecciones/",
+      "fecha": "Tue, 22 Dec 2026 06:05:00 +0000",
+      "categoria": "Editorial",
+      "resumen": "La elección que se convocará de hoy en un mes será crucial para los próximos 20 años."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Las potenciales candidaturas demócratas para las elecciones presidenciales del 2028",
+      "link": "https://www.prensalibre.com/internacional/las-potenciales-candidaturas-democratas-para-las-elecciones-presidenciales-del-2028/",
+      "fecha": "Tue, 22 Dec 2026 06:05:00 +0000",
+      "categoria": "Internacional",
+      "resumen": "Existen varias opciones, pero ninguna destaca como favorita entre las filas del Partido Demócrata en Estados Unidos."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "La Navidad en los tiempos modernos",
+      "link": "https://www.prensalibre.com/opinion/columnasdiarias/la-navidad-en-los-tiempos-modernos/",
+      "fecha": "Tue, 22 Dec 2026 06:04:00 +0000",
+      "categoria": "Columnas Diarias",
+      "resumen": "Ojalá que, después de tanto invento para ahorrar tiempo, nos quede un poco para dedicárselo a quienes queremos."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Navidad: una oportunidad para renacer como personas",
+      "link": "https://www.prensalibre.com/opinion/columnasdiarias/navidad-una-oportunidad-para-renacer-como-personas/",
+      "fecha": "Tue, 22 Dec 2026 06:03:00 +0000",
+      "categoria": "Columnas Diarias",
+      "resumen": "Jesús nos recuerda que el amor, la humildad, la solidaridad y el perdón pueden transformar nuestra vida y nuestra sociedad."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "¿Quién paga los vuelos de Ernest Steve?",
+      "link": "https://www.prensalibre.com/opinion/columnasdiarias/quien-paga-los-vuelos-de-ernest-steve/",
+      "fecha": "Tue, 22 Dec 2026 06:02:00 +0000",
+      "categoria": "Columnas Diarias",
+      "resumen": "Aspirar a ser elegido es un derecho que nadie discute. Lo que sí merece discusión pública, y una respuesta, es de dónde sale el dinero que sostiene esa aspiración."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "¡Libertad para Stuardo Campo, ya!",
+      "link": "https://www.prensalibre.com/opinion/columnasdiarias/libertad-para-stuardo-campo-ya/",
+      "fecha": "Tue, 22 Dec 2026 06:01:00 +0000",
+      "categoria": "Columnas Diarias",
+      "resumen": "Está siendo perseguido y encarcelado por cumplir con su trabajo como fiscal."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Horóscopo de hoy martes 22 de diciembre de 2026",
+      "link": "https://www.prensalibre.com/vida/horoscopo-de-hoy-martes-22-de-diciembre-de-2026/",
+      "fecha": "Tue, 22 Dec 2026 06:01:00 +0000",
+      "categoria": "Vida",
+      "resumen": "Conozca su horóscopo del día según su signo zodiacal: Aries, Tauro, Géminis, Cáncer, Leo, Virgo, Libra, Escorpio, Sagitario, Capricornio, Acuario, Piscis."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "La alegría navideña",
+      "link": "https://www.prensalibre.com/opinion/columnasdiarias/la-alegria-navidena/",
+      "fecha": "Tue, 22 Dec 2026 06:00:00 +0000",
+      "categoria": "Columnas Diarias",
+      "resumen": "Dios se hizo Niño para salvarnos"
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Lo que la reciente (e inusual) renovación de las residencias oficiales de Kim Jong-un nos dice sobre el régimen de Corea del Norte",
+      "link": "https://www.prensalibre.com/internacional/bbc-news-mundo-internacional/lo-que-la-reciente-e-inusual-renovacion-de-las-residencias-oficiales-de-kim-jong-un-nos-dice-sobre-el-regimen-de-corea-del-norte/",
+      "fecha": "Tue, 22 Dec 2026 04:50:42 +0000",
+      "categoria": "BBC News Mundo",
+      "resumen": "Según expertos consultados por la BBC, el momento y la forma en que se están llevando a cabo las reformas son \"inusuales\"."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Impulsa el comercio inteligente y la transformación digital",
+      "link": "https://www.prensalibre.com/economia/vida-empresarial/impulsa-el-comercio-inteligente-y-la-transformacion-digital/",
+      "fecha": "Tue, 22 Dec 2026 04:07:00 +0000",
+      "categoria": "Vida Empresarial",
+      "resumen": "Claro Empresas participó activamente en los congresos tecnológicos organizados por la Cámara de Comercio de Guatemala, bajo el lema “Comercio Inteligente”, desarrollados en diferentes departamentos del país."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "“No estamos hablando de un par de zapatos”: MP solicita exhumar a bebé para esclarecer posible intercambio de cuerpos en Hospital de Amatitlán",
+      "link": "https://www.prensalibre.com/guatemala/justicia/no-estamos-hablando-de-un-par-de-zapatos-mp-solicita-exhumar-a-bebe-para-esclarecer-posible-intercambio-de-cuerpos-en-hospital-de-amatitlan/",
+      "fecha": "Tue, 22 Dec 2026 03:20:44 +0000",
+      "categoria": "Guatemala",
+      "resumen": "Una familia sepultó a una recién nacida creyendo que era su hija, pero una confusión en la morgue habría provocado la entrega equivocada de los cuerpos de dos bebés. El MP busca confirmar sus identidades mediante pruebas forenses."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Rompa las reglas del ahorro para que su aguinaldo crezca todos los días",
+      "link": "https://www.prensalibre.com/economia/vida-empresarial/rompa-las-reglas-del-ahorro-para-que-su-aguinaldo-crezca-todos-los-dias/",
+      "fecha": "Tue, 22 Dec 2026 02:37:00 +0000",
+      "categoria": "Vida Empresarial",
+      "resumen": "Diciembre es sinónimo de convivios, compras navideñas, tamales y el esperado aguinaldo (el fruto de todo un año de trabajo); y por eso en Nequi proponen una forma de hacer crecer ese aguinaldo, solo con tenerlo en una cuenta y con derecho a usarlo, sacarlo, hacer compras o transferirlo en cualquier momento y aun así seguir recibiendo ganancias de lo que dejes en tu saldo final."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Arévalo aumenta el salario mínimo entre 6% y 8% para el 2027 y desata preocupación en el sector empresarial",
+      "link": "https://www.prensalibre.com/guatemala/politica/arevalo-aumenta-el-salario-minimo-entre-6-y-8-para-el-2027-y-desata-preocupacion-en-el-sector-empresarial-breaking/",
+      "fecha": "Tue, 22 Dec 2026 02:10:58 +0000",
+      "categoria": "Política",
+      "resumen": "Bernardo Arévalo fijó un aumento del salario mínimo de entre 6% y 8% para el 2027, en medio de cuestionamientos empresariales por sus posibles efectos en la producción y las exportaciones."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Cartaginés gana la apelación y jugará la final de segunda fase ante Alajuelense",
+      "link": "https://www.prensalibre.com/deportes/futbol-internacional/cartagines-gana-la-apelacion-y-jugara-la-final-de-segunda-fase-ante-alajuelense-breaking/",
+      "fecha": "Tue, 22 Dec 2026 01:35:28 +0000",
+      "categoria": "Fútbol Internacional",
+      "resumen": "El equipo del guatemalteco Amarini Villatoro recuperó su lugar en la serie del Apertura 2026 de Costa Rica. La ida se jugará el miércoles 23 de diciembre y la vuelta será el sábado 26 en el estadio \"Fello\" Meza."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "&#8220;Les fallé&#8221;: revelan detalles del correo que Jensen Huang envió para disculparse con el personal de Nvidia tras el escándalo",
+      "link": "https://www.prensalibre.com/internacional/les-falle-revelan-detalles-del-correo-que-jensen-huang-envio-para-disculparse-con-el-personal-de-nvidia-tras-el-escandalo/",
+      "fecha": "Tue, 22 Dec 2026 01:26:43 +0000",
+      "categoria": "Internacional",
+      "resumen": "El mensaje de disculpas de Jensen Huang fue enviado a través de un correo electrónico que recibió el personal de Nvidia."
+    },
     {
       "fuente": "Prensa Libre",
       "titulo": "Quiénes eran los seis reos que murieron durante el ataque armado en la cárcel de Cantel",
@@ -12,11 +140,27 @@
     },
     {
       "fuente": "Prensa Libre",
+      "titulo": "Sorteo Concachampions 2027: Cartaginés de Amarini Villatoro se medirá con el Inter Miami de Messi",
+      "link": "https://www.prensalibre.com/deportes/futbol-internacional/sorteo-concachampions-2027-el-cartagines-de-amarini-villatoro-se-medira-con-el-inter-miami-de-messi-breaking/",
+      "fecha": "Tue, 22 Dec 2026 01:00:00 +0000",
+      "categoria": "Fútbol Internacional",
+      "resumen": "Este lunes 21 de diciembre se definieron los cruces de la primera ronda de la Concacaf Champions Cup 2027."
+    },
+    {
+      "fuente": "Prensa Libre",
       "titulo": "Qué son las Cuentas Trump y cómo los niños en EE. UU. recibirán acciones de Anthropic y SpaceX",
       "link": "https://www.prensalibre.com/internacional/estados-unidos/que-son-las-cuentas-trump-y-como-los-ninos-en-ee-uu-recibiran-acciones-de-anthropic-y-spacex-breaking/",
       "fecha": "Tue, 22 Dec 2026 00:55:44 +0000",
       "categoria": "Estados Unidos",
       "resumen": "Las Cuentas Trump suman donaciones de acciones de Anthropic y SpaceX para fomentar la inversión de menores de edad en Estados Unidos."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "A ocho meses del asesinato de la exreina de belleza Carolina Flores, extraditan a México a su suegra, señalada del crimen",
+      "link": "https://www.prensalibre.com/internacional/a-ocho-meses-del-asesinato-de-la-exreina-de-belleza-carolina-flores-extraditan-a-mexico-a-su-suegra-senalada-del-crimen/",
+      "fecha": "Tue, 22 Dec 2026 00:33:14 +0000",
+      "categoria": "Internacional",
+      "resumen": "Erika María Herrera fue extraditada desde Venezuela, donde permanecía detenida desde abril, por el asesinato a tiros de su nuera, la exreina de belleza Carolina Flores, en Ciudad de México."
     },
     {
       "fuente": "Prensa Libre",
@@ -649,150 +793,6 @@
       "fecha": "Sun, 20 Dec 2026 18:01:00 +0000",
       "categoria": "Escenario",
       "resumen": "Con el tiempo libre llega la oportunidad de adentrarse en estos espacios que ofrecen diversión, conocimientos y actividades."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "“No queremos morir todos”: Timothée Chalamet pide regular la inteligencia artificial durante su participación en SNL",
-      "link": "https://www.prensalibre.com/vida/escenario/no-queremos-morir-todos-timothee-chalamet-pide-regular-la-inteligencia-artificial-durante-su-participacion-en-snl/",
-      "fecha": "Sun, 20 Dec 2026 17:39:54 +0000",
-      "categoria": "Escenario",
-      "resumen": "En su nueva participación en el programa estadounidense Saturday Night Live (SNL), el actor Timothée Chalamet hizo un llamado para establecer medidas de seguridad en el desarrollo de la inteligencia artificial."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Video: así fue la destrucción controlada de una granada hallada en un predio de buses en Zacapa",
-      "link": "https://www.prensalibre.com/guatemala/sucesos/video-asi-fue-la-explosion-controlada-de-una-granada-localizada-en-un-inmueble-en-rio-hondo-zacapa-breaking/",
-      "fecha": "Sun, 20 Dec 2026 17:32:29 +0000",
-      "categoria": "Sucesos",
-      "resumen": "La Policía Nacional Civil informó sobre el hallazgo y la destrucción de una granada de fragmentación en Río Hondo, Zacapa."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Municipal vs. Xelajú: La racha de finales perdidas en El Trébol que inquieta a los rojos",
-      "link": "https://www.prensalibre.com/deportes/futbol-nacional/municipal-vs-xelaju-la-racha-de-finales-perdidas-en-el-trebol-que-inquieta-a-los-rojos-breaking/",
-      "fecha": "Sun, 20 Dec 2026 17:06:00 +0000",
-      "categoria": "Fútbol Nacional",
-      "resumen": "Municipal solo conquistó el título en una de las últimas cuatro finales de Liga Nacional que cerró en casa. Este domingo recibe a Xelajú MC con la obligación de remontar el 2-1 de la ida para defender su corona."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Díaz-Canel advierte a Estados Unidos que invadir Cuba sería “el infierno en la tierra”",
-      "link": "https://www.prensalibre.com/internacional/estados-unidos/diaz-canel-advierte-a-estados-unidos-que-invadir-cuba-seria-el-infierno-en-la-tierra/",
-      "fecha": "Sun, 20 Dec 2026 17:00:59 +0000",
-      "categoria": "Estados Unidos",
-      "resumen": "Miguel Díaz-Canel afirma que Cuba se ha preparado para defenderse de una eventual invasión y sostiene que aún es posible dialogar con Estados Unidos."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "&#8220;En Guatemala no se podía trabajar, acá sí&#8221;: Marco Antonio Figueroa se corona campeón con el Real Estelí",
-      "link": "https://www.prensalibre.com/deportes/futbol-nacional/en-guatemala-no-se-podia-trabajar-aca-si-marco-antonio-figueroa-se-corona-campeon-con-el-real-esteli-breaking/",
-      "fecha": "Sun, 20 Dec 2026 16:48:00 +0000",
-      "categoria": "Fútbol Nacional",
-      "resumen": "Marco \"Fantasma\" Figueroa conquistó el Apertura 2026 de Nicaragua con el Real Estelí tras vencer 2-1 a Managua en la vuelta e imponerse 4-3 en penaltis luego del empate 3-3 en el global."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "OpenAI afirma haber resuelto otro de los siete grandes problemas matemáticos del milenio: ¿cuál es y qué significa?",
-      "link": "https://www.prensalibre.com/vida/ciencia/openai-afirma-haber-resuelto-otro-de-los-siete-grandes-problemas-matematicos-del-milenio-cual-es-y-que-significa/",
-      "fecha": "Sun, 20 Dec 2026 16:21:38 +0000",
-      "categoria": "Ciencia",
-      "resumen": "OpenAI asegura haber resuelto la conjetura de Birch y Swinnerton-Dyer, pero su propuesta aún debe superar una revisión independiente."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Capturan a hombre vinculado con falso allanamiento en Mixco donde robaron dinero y otros bienes",
-      "link": "https://www.prensalibre.com/guatemala/justicia/capturan-a-hombre-vinculado-con-falso-allanamiento-en-mixco-donde-robaron-dinero-y-otros-bienes-breaking/",
-      "fecha": "Sun, 20 Dec 2026 16:15:52 +0000",
-      "categoria": "Justicia",
-      "resumen": "Las autoridades investigan un caso en el que personas con uniformes similares a los del MP y la PNC ingresaron a un inmueble con el pretexto de efectuar un allanamiento."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Trump anuncia que desclasificará un informe sobre supuesto fraude electoral en EE. UU.: qué se sabe",
-      "link": "https://www.prensalibre.com/internacional/trump-anuncia-que-desclasificara-un-informe-sobre-supuesto-fraude-electoral-en-ee-uu-que-se-sabe/",
-      "fecha": "Sun, 20 Dec 2026 15:19:16 +0000",
-      "categoria": "Internacional",
-      "resumen": "Trump anunció que desclasificará un informe sobre supuesto fraude electoral e injerencia extranjera en las elecciones de medio mandato de noviembre."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Accidentes de tránsito dejan heridos este domingo en Guatemala y estas son las rutas afectadas",
-      "link": "https://www.prensalibre.com/guatemala/sucesos/accidentes-de-transito-dejan-heridos-este-domingo-en-guatemala-y-estas-son-las-rutas-afectadas-breaking/",
-      "fecha": "Sun, 20 Dec 2026 14:50:17 +0000",
-      "categoria": "Sucesos",
-      "resumen": "Accidentes de tránsito dejan personas heridas y complican la circulación en distintas rutas de Guatemala este domingo 20 de diciembre."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "“El mundo en el siglo XXI”: la perspectiva histórica de Luis Fernando Andrade Falla",
-      "link": "https://www.prensalibre.com/vida/el-mundo-en-el-siglo-xxi-la-perspectiva-historica-de-luis-fernando-andrade-falla/",
-      "fecha": "Sun, 20 Dec 2026 13:30:00 +0000",
-      "categoria": "Vida",
-      "resumen": "El libro que presenta el diplomático y escritor plantea una visión de las dinámicas mundiales entre el 2001 y el 2006."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Cómo la desaparición de Agatha Christie se volvió el mayor misterio de la escritora británica",
-      "link": "https://www.prensalibre.com/internacional/bbc-news-mundo-internacional/como-la-desaparicion-de-agatha-christie-se-volvio-el-mayor-misterio-de-la-escritora-britanica/",
-      "fecha": "Sun, 20 Dec 2026 12:10:48 +0000",
-      "categoria": "BBC News Mundo",
-      "resumen": "Hace un siglo, la autora de novelas de misterio desapareció durante 11 días, y hasta el día de hoy, nadie sabe muy bien qué pasó."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "&#8220;Nunca había visto nada igual en mis 25 años informando sobre ciberseguridad&#8221;: qué es Artex, la herramienta de IA que está potenciando hackeos masivos",
-      "link": "https://www.prensalibre.com/tecnologia-mig/bbc-news-mundo-tecnologia/nunca-habia-visto-nada-igual-en-mis-25-anos-informando-sobre-ciberseguridad-que-es-artex-la-herramienta-de-ia-que-esta-potenciando-hackeos-masivos/",
-      "fecha": "Sun, 20 Dec 2026 11:00:19 +0000",
-      "categoria": "BBC News Mundo",
-      "resumen": "En los últimos dos meses se ha producido una explosión de ciberataques que ha afectado tanto a servicios como a grandes marcas."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "¿Qué es el aprendizaje artificial y cuál es el desafío al que se enfrentan las universidades en la era de la IA?",
-      "link": "https://www.prensalibre.com/guatemala/comunitario/que-es-el-aprendizaje-artificial-y-cual-es-el-desafio-de-las-universidades-en-la-era-de-la-ia/",
-      "fecha": "Sun, 20 Dec 2026 11:00:00 +0000",
-      "categoria": "Comunitario",
-      "resumen": "La inteligencia artificial (IA) puede arrojar respuestas en segundos, pero aprender implica procesos que van más allá de obtener resultados."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Guatemala relanza “Súmate a la seguridad vial” diez años después y aún no cruza los registros de muertes de tránsito",
-      "link": "https://www.prensalibre.com/guatemala/comunitario/sumate-seguridad-vial-guatemala-registros-muertes-transito/",
-      "fecha": "Sun, 20 Dec 2026 11:00:00 +0000",
-      "categoria": "Comunitario",
-      "resumen": "En Guatemala, la PNC registró 373 muertes de tránsito más en el 2025 que en el 2016. Cuatro registros oficiales de mortalidad vial siguen separados."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Regalos navideños",
-      "link": "https://www.prensalibre.com/opinion/caricatura/regalos-navidenos/",
-      "fecha": "Sun, 20 Dec 2026 06:06:00 +0000",
-      "categoria": "Caricatura",
-      "resumen": "Caricaturas de Fo"
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Tesoro de saber y sabor",
-      "link": "https://www.prensalibre.com/opinion/editorial/tesoro-de-saber-y-sabor/",
-      "fecha": "Sun, 20 Dec 2026 06:05:00 +0000",
-      "categoria": "Editorial",
-      "resumen": "Estamos hablando de todo un conjunto de técnicas y saberes que abarca varios platillos emblemáticos de Guatemala, cuya sola mención trae memorias y activa el paladar."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Nadie se arrepiente de ser valiente",
-      "link": "https://www.prensalibre.com/opinion/columnasdiarias/nadie-se-arrepiente-de-ser-valiente/",
-      "fecha": "Sun, 20 Dec 2026 06:04:00 +0000",
-      "categoria": "Columnas Diarias",
-      "resumen": "A lo mejor, lo más valiente que podemos hacer por Guatemala es atrevernos a dejar de ser espectadores."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "El Mineduc administra, ¿pero el sistema educa?",
-      "link": "https://www.prensalibre.com/opinion/columnasdiarias/el-mineduc-administra-pero-el-sistema-educa/",
-      "fecha": "Sun, 20 Dec 2026 06:03:00 +0000",
-      "categoria": "Columnas Diarias",
-      "resumen": "Un sistema puede demostrar actividad sin demostrar que cumple su misión."
     }
   ]
 }
