@@ -1,7 +1,151 @@
 {
-  "actualizado": "2026-12-23T02:01:43.174Z",
+  "actualizado": "2026-12-23T09:43:57.238Z",
   "total": 99,
   "noticias": [
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Cárcel de Masagua: dos empresas mexicanas y una uruguaya se interesan en construir el penal de máxima seguridad",
+      "link": "https://www.prensalibre.com/guatemala/justicia/carcel-de-masagua-dos-empresas-mexicanas-y-una-uruguaya-se-interesan-en-construir-el-penal-de-maxima-seguridad/",
+      "fecha": "Wed, 23 Dec 2026 06:12:00 +0000",
+      "categoria": "Guatemala",
+      "resumen": "Tres interesados participan en la precalificación para construir y equipar el penal de máxima seguridad de Masagua, cuya inversión se estima en Q677.8 millones."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Análisis: Falta de fondos amenaza la infraestructura vial del país para el 2027",
+      "link": "https://www.prensalibre.com/guatemala/politica/analisis-falta-de-fondos-amenaza-la-infraestructura-vial-del-pais-para-el-2027/",
+      "fecha": "Wed, 23 Dec 2026 06:12:00 +0000",
+      "categoria": "Guatemala",
+      "resumen": "El recorte del 52.8% al presupuesto de inversión de Caminos compromete la ejecución de proyectos prioritarios del Gobierno y el mantenimiento de la red vial, afirma Delfino Mendoza, experto en temas de infraestructura de Fundesa."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Aumento al salario mínimo",
+      "link": "https://www.prensalibre.com/opinion/caricatura/aumento-al-salario-minimo/",
+      "fecha": "Wed, 23 Dec 2026 06:06:00 +0000",
+      "categoria": "Caricatura",
+      "resumen": "Caricatura de Fo"
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Salario mínimo impuesto es como otro impuesto",
+      "link": "https://www.prensalibre.com/opinion/editorial/salario-minimo-impuesto-es-como-otro-impuesto/",
+      "fecha": "Wed, 23 Dec 2026 06:05:00 +0000",
+      "categoria": "Editorial",
+      "resumen": "Para pequeños comerciantes, artesanos y emprendedores, esta alza puede representar la barrera que desaliente la aspiración de formalizarse y propiciar oportunidades."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Los posibles candidatos del Partido Republicano a la Presidencia de EE. UU. aún no evidencian su total interés",
+      "link": "https://www.prensalibre.com/internacional/los-posibles-candidatos-del-partido-republicano-a-la-presidencia-de-ee-uu-aun-no-evidencian-su-total-interes/",
+      "fecha": "Wed, 23 Dec 2026 06:05:00 +0000",
+      "categoria": "Internacional",
+      "resumen": ".img_fo{\n\t\t\t\t    aspect-ratio: 16/9;\n                    width: 100%;\n                    height: auto;\n                    margin-bottom: 8px;\n                    object-fit: contain;\n\t\t\t\t}\n\t\t\t\n    .canal-whatsapp,\n    .canal-whatsapp:hover,\n    .canal-whatsapp:focus,\n    .canal-whatsapp:visited {\n        text-decoration: none !important;\n    }\n\n    .canal-whatsapp {\n        display: inline-flex;\n        align-items: center;\n        gap: 8px;\n        background: #fff;\n        border-radius: 999px;\n        padding: 6px 14px 6px 6px !important;\n        text-decoration: none;\n    }\n    .canal-wh"
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Pese a todo, permanece el espíritu de Navidad",
+      "link": "https://www.prensalibre.com/opinion/columnasdiarias/pese-a-todo-permanece-el-espiritu-de-navidad/",
+      "fecha": "Wed, 23 Dec 2026 06:04:00 +0000",
+      "categoria": "Columnas Diarias",
+      "resumen": "Tengo el gusto de desearle a mis lectores esa paz individual y única."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Antes y después de su nacimiento",
+      "link": "https://www.prensalibre.com/opinion/columnasdiarias/antes-y-despues-de-su-nacimiento/",
+      "fecha": "Wed, 23 Dec 2026 06:02:00 +0000",
+      "categoria": "Columnas Diarias",
+      "resumen": "Y, aunque la fecha exacta de su nacimiento no es bíblica, la Iglesia celebra la Natividad el 25 de diciembre."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "La Morenita y la nación posible",
+      "link": "https://www.prensalibre.com/opinion/plumas-invitadas/la-morenita-y-la-nacion-posible/",
+      "fecha": "Wed, 23 Dec 2026 06:01:00 +0000",
+      "categoria": "Plumas invitadas",
+      "resumen": "Nuestra identidad no es el producto de la uniformidad, sino del encuentro."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Encuesta económica a dos mil 330 empresas",
+      "link": "https://www.prensalibre.com/opinion/columnasdiarias/encuesta-economica-a-dos-mil-330-empresas/",
+      "fecha": "Wed, 23 Dec 2026 06:01:00 +0000",
+      "categoria": "Columnas Diarias",
+      "resumen": "En el 2017 se hicieron encuestas para obtener información para el cálculo de la balanza de pagos y del PIB."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Horóscopo de hoy miércoles 23 de diciembre de 2026",
+      "link": "https://www.prensalibre.com/vida/horoscopo-de-hoy-miercoles-23-de-diciembre-de-2026/",
+      "fecha": "Wed, 23 Dec 2026 06:01:00 +0000",
+      "categoria": "Vida",
+      "resumen": "Conozca su horóscopo del día según su signo zodiacal: Aries, Tauro, Géminis, Cáncer, Leo, Virgo, Libra, Escorpio, Sagitario, Capricornio, Acuario, Piscis."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Punto de inflexión",
+      "link": "https://www.prensalibre.com/opinion/columnasdiarias/punto-de-inflexion/",
+      "fecha": "Wed, 23 Dec 2026 06:00:00 +0000",
+      "categoria": "Columnas Diarias",
+      "resumen": "En los últimos años hemos observado cómo la discusión pública se ha deteriorado."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "El proceso avanza",
+      "link": "https://www.prensalibre.com/opinion/plumas-invitadas/el-proceso-avanza/",
+      "fecha": "Wed, 23 Dec 2026 06:00:00 +0000",
+      "categoria": "Plumas invitadas",
+      "resumen": "La oposición democrática debe aumentar la presión para que se liberen todos los presos políticos."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "En Villa Nueva ya te pueden llevar el súper a casa en menos de 30 minutos",
+      "link": "https://www.prensalibre.com/economia/vida-empresarial/en-villa-nueva-ya-te-pueden-llevar-el-super-a-casa-en-menos-de-30-minutos/",
+      "fecha": "Wed, 23 Dec 2026 04:20:23 +0000",
+      "categoria": "Vida Empresarial",
+      "resumen": "El supermercado propio y 100% digital de PedidosYa diseñado para resolver cualquier tipo de compra del hogar en menos de 30 minutos y sin salir de casa, PedidosYa Market, abre su nueva tienda en Villa Nueva; marcando un hito estratégico para la compañía de tecnología líder en delivery y quick-commerce en Latinoamérica."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "San Pedro FC despide a su número 10: el último gol de Randy Santos quedó grabado en video antes de su muerte en Villa Nueva",
+      "link": "https://www.prensalibre.com/guatemala/comunitario/san-pedro-fc-despide-a-su-numero-10-el-ultimo-gol-de-randy-santos-quedo-grabado-en-video-antes-de-su-muerte-en-villa-nueva-breaking/",
+      "fecha": "Wed, 23 Dec 2026 03:24:51 +0000",
+      "categoria": "Comunitario",
+      "resumen": "El futbol guatemalteco está de luto por la muerte de Randy Santos, mediocampista de San Pedro FC, cuyo recuerdo fue honrado por el club con un video de una espectacular anotación frente a Chiantla."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Muere a los 96 años el icónico actor y director Clint Eastwood, legendario &#8220;hombre duro&#8221; de Hollywood",
+      "link": "https://www.prensalibre.com/internacional/bbc-news-mundo-internacional/muere-a-los-96-anos-el-iconico-actor-y-director-clint-eastwood-legendario-hombre-duro-de-hollywood/",
+      "fecha": "Wed, 23 Dec 2026 03:12:23 +0000",
+      "categoria": "BBC News Mundo",
+      "resumen": "La trayectoria de Eastwood abarcó siete décadas, desde su primer papel acreditado en 1955 hasta su labor como director e intérprete en películas realizadas ya pasados ​​los 90 años."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "“Que realmente sirva de protección”: Aeropuerto La Aurora habilita oficina para prevenir la trata y proteger a menores migrantes",
+      "link": "https://www.prensalibre.com/guatemala/comunitario/que-realmente-sirva-de-proteccion-aeropuerto-la-aurora-habilita-oficina-para-prevenir-la-trata-y-proteger-a-menores-migrantes/",
+      "fecha": "Wed, 23 Dec 2026 02:50:27 +0000",
+      "categoria": "Comunitario",
+      "resumen": "La PGN atenderá a niños y adolescentes que regresen sin sus padres, enfrenten procesos de deportación o puedan ser víctimas de trata y explotación sexual. La oficina funcionará de forma permanente en el Aeropuerto La Aurora."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Comisión judicial del COG descarta elecciones inmediatas para renovar el Comité Ejecutivo",
+      "link": "https://www.prensalibre.com/guatemala/justicia/comision-judicial-del-cog-descarta-elecciones-inmediatas-para-renovar-el-comite-ejecutivo-breaking/",
+      "fecha": "Wed, 23 Dec 2026 02:33:45 +0000",
+      "categoria": "Justicia",
+      "resumen": "La comisión judicial del Comité Olímpico Guatemalteco considera que aún no existen condiciones para celebrar elecciones y señala que primero debe ordenar la institución."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Muere Clint Eastwood a los 96 años, leyenda de Hollywood y protagonista de Harry el sucio",
+      "link": "https://www.prensalibre.com/vida/escenario/muere-clint-eastwood-a-los-96-anos-leyenda-de-hollywood-y-protagonista-de-harry-el-sucio-breaking/",
+      "fecha": "Wed, 23 Dec 2026 02:10:27 +0000",
+      "categoria": "Escenario",
+      "resumen": "El actor y director estadounidense Clint Eastwood falleció en Carmel, California, y dejó un legado de más de siete décadas en el cine."
+    },
     {
       "fuente": "Prensa Libre",
       "titulo": "Convierte las transacciones digitales en oportunidades para ganar",
@@ -49,6 +193,14 @@
       "fecha": "Tue, 22 Dec 2026 22:50:00 +0000",
       "categoria": "Justicia",
       "resumen": "El agente fue condenado por tres delitos tras aceptar cargos por su participación en el procedimiento policial contra los hermanos, capturados luego del ataque en el que murió el exfiscal Juan Francisco Solórzano Foppa."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Aeropuerto La Aurora prevé atender a 15 mil pasajeros este 22 de diciembre",
+      "link": "https://www.prensalibre.com/guatemala/comunitario/aeropuerto-la-aurora-preve-atender-a-15-mil-pasajeros-este-22-de-diciembre/",
+      "fecha": "Tue, 22 Dec 2026 22:45:19 +0000",
+      "categoria": "Comunitario",
+      "resumen": "La DGAC reforzó los controles de seguridad e incorporó nuevos equipos tecnológicos para agilizar la atención de los viajeros durante las fiestas de fin de año."
     },
     {
       "fuente": "Prensa Libre",
@@ -641,158 +793,6 @@
       "fecha": "Mon, 21 Dec 2026 16:47:08 +0000",
       "categoria": "BBC News Mundo",
       "resumen": "La IA estaba diseñada para optimizar chips informáticos, pero se desvió de su propósito y comenzó a perseguir sus propios objetivos, como organizar una boda o componer canciones y poemas."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Zoológico La Aurora figura entre los 100 mejores del mundo y ocupa el primer lugar de Latinoamérica",
-      "link": "https://www.prensalibre.com/vida/escenario/zoologico-la-aurora-figura-entre-los-100-mejores-del-mundo-y-ocupa-el-primer-lugar-de-latinoamerica/",
-      "fecha": "Mon, 21 Dec 2026 16:44:15 +0000",
-      "categoria": "Escenario",
-      "resumen": "El recinto guatemalteco fue reconocido por la guía alemana de viajes Worth a Journey. Este es el puesto que alcanzó en la clasificación mundial."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Ataque armado en la cárcel de Cantel suma seis personas fallecidas",
-      "link": "https://www.prensalibre.com/guatemala/sucesos/ataque-armado-en-la-carcel-de-cantel-deja-a-seis-personas-fallecidas/",
-      "fecha": "Mon, 21 Dec 2026 16:39:34 +0000",
-      "categoria": "Guatemala",
-      "resumen": "Entre los fallecidos se encuentra José Luis Santiago Morales, alias “Tripio”, quien fue condenado por los tribunales nacionales por ser parte de Los Zetas."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Hermanos Choc Toz: aplazan audiencia para adherirse al proceso contra siete agentes de la PNC",
-      "link": "https://www.prensalibre.com/guatemala/justicia/hermanos-choc-toz-aplazan-audiencia-para-adherirse-al-proceso-contra-siete-agentes-de-la-pnc/",
-      "fecha": "Mon, 21 Dec 2026 16:27:51 +0000",
-      "categoria": "Guatemala",
-      "resumen": "La diligencia fue suspendida por motivos de agenda del Juzgado Tercero Penal y reprogramada para este martes."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Vasos de cine y una fosa poco profunda: las pistas del asesinato de una mujer tras una primera cita",
-      "link": "https://www.prensalibre.com/internacional/vasos-de-cine-y-una-fosa-poco-profunda-las-pistas-del-asesinato-de-una-mujer-tras-una-primera-cita/",
-      "fecha": "Mon, 21 Dec 2026 16:22:30 +0000",
-      "categoria": "Internacional",
-      "resumen": "Los fiscales sostienen que el crimen se cometió de manera “especialmente atroz, cruel o depravada” y que el acusado estaba en libertad a prueba por un delito grave."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "La carrera que libran Amazon y Walmart en EE.UU. por ser los más rápidos en enviar productos a casa",
-      "link": "https://www.prensalibre.com/internacional/bbc-news-mundo-internacional/la-carrera-que-libran-amazon-y-walmart-en-ee-uu-por-ser-los-mas-rapidos-en-enviar-productos-a-casa/",
-      "fecha": "Mon, 21 Dec 2026 16:13:00 +0000",
-      "categoria": "BBC News Mundo",
-      "resumen": "En un momento del año donde la inmediatez es requerida, dos empresas ofrecen la rápidez de envíos como uno de sus principales valores."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Municipal es el equipo con más subcampeonatos: cuántas finales ha perdido",
-      "link": "https://www.prensalibre.com/deportes/futbol-nacional/municipal-es-el-equipo-con-mas-subcampeonatos-cuantas-finales-ha-perdido-breaking/",
-      "fecha": "Mon, 21 Dec 2026 15:46:29 +0000",
-      "categoria": "Fútbol Nacional",
-      "resumen": "El empate en el estadio Manuel Felipe Carrera dejó a los rojos sin el bicampeonato. Municipal sigue al frente del palmarés con 33 títulos y, con 28 segundos lugares, también es el club con más subcampeonatos."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "&#8220;Llama a tu familia&#8221;: Mujer alerta a clientes de supermercado sobre redada del ICE y la expulsan",
-      "link": "https://www.prensalibre.com/internacional/llama-a-tu-familia-mujer-alerta-a-clientes-de-supermercado-sobre-redada-del-ice-y-la-expulsan/",
-      "fecha": "Mon, 21 Dec 2026 14:25:07 +0000",
-      "categoria": "Internacional",
-      "resumen": "Una mujer fue expulsada de un supermercado en San Diego, California, después de usar el sistema de altavoces para advertir a las personas indocumentadas."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Reportes de los cuerpos de socorro destacan accidentes de tránsito en el inicio de la semana navideña",
-      "link": "https://www.prensalibre.com/guatemala/comunitario/reportes-de-los-cuerpos-de-socorro-destacan-accidentes-de-transito-en-el-inicio-de-la-semana-navidena/",
-      "fecha": "Mon, 21 Dec 2026 14:06:56 +0000",
-      "categoria": "Comunitario",
-      "resumen": "Las emergencias dejaron el traslado de personas heridas a centros asistenciales y también se reportan algunos vehículos con desperfectos mecánicos que impactan en el tránsito."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Xelajú MC iguala a Aurora FC y se convierte en el tercer equipo más ganador de Guatemala",
-      "link": "https://www.prensalibre.com/deportes/futbol-nacional/xelaju-mc-iguala-a-aurora-fc-y-se-convierte-en-el-tercer-equipo-mas-ganador-de-guatemala-breaking/",
-      "fecha": "Mon, 21 Dec 2026 13:00:00 +0000",
-      "categoria": "Fútbol Nacional",
-      "resumen": "Con la conquista del octavo título, los superchivos alcanzaron a los militares en el palmarés histórico de la Liga Nacional, mientras que Municipal se mantiene como el máximo ganador."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Gobierno concede descanso a trabajadores públicos este 24 y 31 de diciembre",
-      "link": "https://www.prensalibre.com/guatemala/comunitario/gobierno-concede-descanso-a-trabajadores-publicos-este-24-y-31-de-diciembre/",
-      "fecha": "Mon, 21 Dec 2026 12:35:56 +0000",
-      "categoria": "Comunitario",
-      "resumen": "Mediante el acuerdo gubernativo 243-2026 oficializó el descanso para los servidores públicos en el marco de las festividades navideñas y de fin de año."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "14 de las mejores imágenes de 2026",
-      "link": "https://www.prensalibre.com/internacional/bbc-news-mundo-internacional/14-de-las-mejores-imagenes-de-2026/",
-      "fecha": "Mon, 21 Dec 2026 12:23:41 +0000",
-      "categoria": "BBC News Mundo",
-      "resumen": "Desde Gaza hasta la Luna, este 2026 ha sido un año intenso que también nos ha dejado imagenes inovidables."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "La familia que lleva usando el mismo árbol Navidad por 116 años",
-      "link": "https://www.prensalibre.com/internacional/bbc-news-mundo-internacional/la-familia-que-lleva-usando-el-mismo-arbol-navidad-por-116-anos/",
-      "fecha": "Mon, 21 Dec 2026 11:15:58 +0000",
-      "categoria": "BBC News Mundo",
-      "resumen": "Un árbol, que con pequeñas reparaciones, ha sobrevivido más de un siglo en la misma familia."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Cómo una funcionaria de servicios sociales consiguió revelar el asesinato de una mujer y encontrar al culpable",
-      "link": "https://www.prensalibre.com/internacional/bbc-news-mundo-internacional/como-una-funcionaria-de-servicios-sociales-consiguio-revelar-el-asesinato-de-una-mujer-y-encontrar-al-culpable/",
-      "fecha": "Mon, 21 Dec 2026 10:26:35 +0000",
-      "categoria": "BBC News Mundo",
-      "resumen": "El asesino George Gordon fue descubierto haciéndose pasar por un asistente social de Delia McInerney, su víctima"
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Sitios arqueológicos de Guatemala: tres destinos ideales para visitar en familia y descubrir la historia de las antiguas ciudades",
-      "link": "https://www.prensalibre.com/vida/escenario/sitios-arqueologicos-de-guatemala-tres-destinos-ideales-para-visitar-en-familia-y-descubrir-la-historia-de-las-antiguas-civilizaciones/",
-      "fecha": "Mon, 21 Dec 2026 10:00:00 +0000",
-      "categoria": "Escenario",
-      "resumen": "La riqueza arqueológica de Guatemala se conserva en distintos espacios del país que permiten conocer parte de su historia y patrimonio cultural. Estos tres destinos son ideales para descubrir ese legado."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "PNC atribuye a venganzas personales el 45% de los homicidios y exfiscales cuestionan la clasificación",
-      "link": "https://www.prensalibre.com/guatemala/justicia/pnc-atribuye-a-venganzas-personales-el-45-de-los-homicidios-y-exfiscales-cuestionan-la-clasificacion/",
-      "fecha": "Mon, 21 Dec 2026 10:00:00 +0000",
-      "categoria": "Guatemala",
-      "resumen": "La PNC reportó 3 mil 11 víctimas de homicidio en Guatemala del 1 de enero al 14 de diciembre. Dos exfiscales cuestionan cómo se establece el móvil de cada homicidio."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Fenómeno El Niño: Dengue y chikunguya las principales amenazas para la salud pública en Guatemala para 2027",
-      "link": "https://www.prensalibre.com/guatemala/comunitario/fenomeno-el-nino-dengue-y-chikunguya-las-principales-amenazas-para-la-salud-publica-en-guatemala-para-2027/",
-      "fecha": "Mon, 21 Dec 2026 10:00:00 +0000",
-      "categoria": "Comunitario",
-      "resumen": "El médico Pablo Galindo, oficial de Emergencias de la OPS/OMS en Guatemala, explica cómo El Niño puede afectar la salud de la población y aumentar la demanda de atención."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Reglamento de la Ley Antilavado entra en vigor en Guatemala: nuevas obligaciones y desafíos ante el Gafilat",
-      "link": "https://www.prensalibre.com/economia/reglamento-de-la-ley-antilavado-entra-en-vigor-en-guatemala-nuevas-obligaciones-y-desafios-ante-el-gafilat/",
-      "fecha": "Mon, 21 Dec 2026 09:00:00 +0000",
-      "categoria": "Economía",
-      "resumen": "El reglamento de la ley antilavado entrará en vigor mañana y establecerá nuevos controles, obligaciones y plazos de cumplimiento para las personas sujetas a supervisión, mientras Guatemala se prepara para la quinta ronda de evaluación mutua internacional del Gafilat y el Gafic, que comenzará en el primer trimestre del 2027."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Los tres factores que podrían impulsar las remesas familiares en Guatemala durante el 2027",
-      "link": "https://www.prensalibre.com/economia/los-tres-factores-que-podrian-impulsar-las-remesas-familiares-en-guatemala-durante-el-2027/",
-      "fecha": "Mon, 21 Dec 2026 06:10:00 +0000",
-      "categoria": "Economía",
-      "resumen": "Guatemala elevó las proyecciones de ingresos por remesas familiares para el 2026, cuyo monto se acercaría a los US$27 mil millones, equivalente al 20.2% del producto interno bruto (PIB), según las autoridades monetarias."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Los Abelardos",
-      "link": "https://www.prensalibre.com/opinion/caricatura/los-abelardos/",
-      "fecha": "Mon, 21 Dec 2026 06:07:00 +0000",
-      "categoria": "Caricatura",
-      "resumen": "Caricaturas de Fo"
     }
   ]
 }
