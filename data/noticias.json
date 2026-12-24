@@ -1,7 +1,71 @@
 {
-  "actualizado": "2026-12-23T22:44:02.815Z",
+  "actualizado": "2026-12-24T03:04:38.294Z",
   "total": 99,
   "noticias": [
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Premio a la resistencia y determinación con el Desafío Hornet",
+      "link": "https://www.prensalibre.com/economia/vida-empresarial/premio-a-la-resistencia-y-determinacion-con-el-desafio-hornet/",
+      "fecha": "Thu, 24 Dec 2026 02:40:21 +0000",
+      "categoria": "Vida Empresarial",
+      "resumen": "Centenares de asistentes fueron testigos de un reto poco convencional que mantuvo la expectativa durante varias horas, el Desafío Hornet, una dinámica que puso a prueba la resistencia, concentración y determinación de los participantes, quienes compitieron por llevarse a casa una motocicleta Honda CB125 Hornet."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Sanciones de EE. UU. agitan el escenario electoral y provocan reacciones entre los aspirantes a la Presidencia",
+      "link": "https://www.prensalibre.com/guatemala/politica/sanciones-de-ee-uu-agitan-el-escenario-electoral-y-provocan-reacciones-entre-los-aspirantes-a-la-presidencia-breaking/",
+      "fecha": "Thu, 24 Dec 2026 02:21:36 +0000",
+      "categoria": "Política",
+      "resumen": "Aspirantes a la Presidencia de Guatemala reaccionan a las sanciones de Estados Unidos y defienden sus trayectorias y patrimonios, mientras otros aún no fijan una postura personal."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "“No damos la bienvenida a quienes amenazan la seguridad de nuestro país”: subsecretario de Estado envía mensaje tras sanción a 20 políticos guatemaltecos",
+      "link": "https://www.prensalibre.com/guatemala/politica/no-damos-la-bienvenida-a-quienes-amenazan-la-seguridad-de-nuestro-pais-subsecretario-de-estado-envia-mensje-tras-sancion-a-20-politicos-guatemaltecos/",
+      "fecha": "Thu, 24 Dec 2026 01:35:18 +0000",
+      "categoria": "Política",
+      "resumen": "Christopher Landau, subsecretario de Estado de EE. UU., defendió las restricciones de visas contra 20 guatemaltecos y afirmó que no darán la bienvenida a quienes representen amenazas para su seguridad."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Superluna del 24 de diciembre 2026: a qué hora se podrá ver y cómo observarla desde Guatemala",
+      "link": "https://www.prensalibre.com/vida/ciencia/superluna-del-24-de-diciembre-2026-a-que-hora-se-podra-ver-y-como-observarla-desde-guatemala/",
+      "fecha": "Thu, 24 Dec 2026 00:20:42 +0000",
+      "categoria": "Ciencia",
+      "resumen": "La superluna iluminará el cielo de Guatemala durante Nochebuena y podrá observarse a simple vista; conozca a qué hora alcanzará su máxima iluminación y cómo fotografiarla."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Análisis: sanciones de EE. UU. a 20 políticos pondrá a prueba los criterios de inscripción de candidatos a las elecciones 2027",
+      "link": "https://www.prensalibre.com/guatemala/politica/analisis-sanciones-de-ee-uu-a-20-politicos-representa-un-veto-para-no-ser-inscritos-como-candidatos-en-las-elecciones-2027/",
+      "fecha": "Thu, 24 Dec 2026 00:00:00 +0000",
+      "categoria": "Guatemala",
+      "resumen": "El TSE planea convocar a las elecciones generales el próximo 22 de enero, para comenzar con la fase de inscripción de candidatos un día después."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "EE. UU. advierte que lista de 20 guatemaltecos sancionados no es definitiva y que más visas podrían ser revocadas",
+      "link": "https://www.prensalibre.com/guatemala/politica/ee-uu-advierte-que-lista-de-20-guatemaltecos-sancionados-no-es-definitiva-y-que-mas-visas-podrian-ser-revocadas-breaking/",
+      "fecha": "Wed, 23 Dec 2026 23:03:31 +0000",
+      "categoria": "Política",
+      "resumen": "El Departamento de Estado advierte que las restricciones de visas impuestas a 20 guatemaltecos podrían extenderse a más personas."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "La estrecha relación que Clint Eastwood mantuvo a través del cine con México y España",
+      "link": "https://www.prensalibre.com/guatemala/la-estrecha-relacion-que-clint-eastwood-mantuvo-a-traves-del-cine-con-mexico-y-espana/",
+      "fecha": "Wed, 23 Dec 2026 22:59:22 +0000",
+      "categoria": "Guatemala",
+      "resumen": "El aclamado actor y director, quien murió a los 96 años, tuvo una estrecha relación con España y México, países a los que debe parte de su éxito."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Inde y Energuate señalan aumento de demanda y limitaciones en subestación por cortes de energía en Chimaltenango",
+      "link": "https://www.prensalibre.com/guatemala/inde-y-energuate-senalan-aumento-de-demanda-y-limitaciones-en-subestacion-por-cortes-de-energia-en-chimaltenango/",
+      "fecha": "Wed, 23 Dec 2026 22:36:47 +0000",
+      "categoria": "Guatemala",
+      "resumen": "Energuate advierte que la capacidad de transporte eléctrico es insuficiente y que las interrupciones podrían continuar, mientras el Inde asegura que aplica medidas de contingencia y prevé incorporar un transformador adicional en julio del 2027."
+    },
     {
       "fuente": "Prensa Libre",
       "titulo": "Guatemala evita pagar más de US$422 millones tras fallo en arbitraje internacional con Trecsa por inversiones para transporte de energía",
@@ -729,70 +793,6 @@
       "fecha": "Tue, 22 Dec 2026 02:37:00 +0000",
       "categoria": "Vida Empresarial",
       "resumen": "Diciembre es sinónimo de convivios, compras navideñas, tamales y el esperado aguinaldo (el fruto de todo un año de trabajo); y por eso en Nequi proponen una forma de hacer crecer ese aguinaldo, solo con tenerlo en una cuenta y con derecho a usarlo, sacarlo, hacer compras o transferirlo en cualquier momento y aun así seguir recibiendo ganancias de lo que dejes en tu saldo final."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Arévalo aumenta el salario mínimo entre 6% y 8% para el 2027 y desata preocupación en el sector empresarial",
-      "link": "https://www.prensalibre.com/guatemala/politica/arevalo-aumenta-el-salario-minimo-entre-6-y-8-para-el-2027-y-desata-preocupacion-en-el-sector-empresarial-breaking/",
-      "fecha": "Tue, 22 Dec 2026 02:10:58 +0000",
-      "categoria": "Política",
-      "resumen": "Bernardo Arévalo fijó un aumento del salario mínimo de entre 6% y 8% para el 2027, en medio de cuestionamientos empresariales por sus posibles efectos en la producción y las exportaciones."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Cartaginés gana la apelación y jugará la final de segunda fase ante Alajuelense",
-      "link": "https://www.prensalibre.com/deportes/futbol-internacional/cartagines-gana-la-apelacion-y-jugara-la-final-de-segunda-fase-ante-alajuelense-breaking/",
-      "fecha": "Tue, 22 Dec 2026 01:35:28 +0000",
-      "categoria": "Fútbol Internacional",
-      "resumen": "El equipo del guatemalteco Amarini Villatoro recuperó su lugar en la serie del Apertura 2026 de Costa Rica. La ida se jugará el miércoles 23 de diciembre y la vuelta será el sábado 26 en el estadio \"Fello\" Meza."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "&#8220;Les fallé&#8221;: revelan detalles del correo que Jensen Huang envió para disculparse con el personal de Nvidia tras el escándalo",
-      "link": "https://www.prensalibre.com/internacional/les-falle-revelan-detalles-del-correo-que-jensen-huang-envio-para-disculparse-con-el-personal-de-nvidia-tras-el-escandalo/",
-      "fecha": "Tue, 22 Dec 2026 01:26:43 +0000",
-      "categoria": "Internacional",
-      "resumen": "El mensaje de disculpas de Jensen Huang fue enviado a través de un correo electrónico que recibió el personal de Nvidia."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Quiénes eran los seis reos que murieron durante el ataque armado en la cárcel de Cantel",
-      "link": "https://www.prensalibre.com/guatemala/justicia/quienes-eran-los-seis-reos-que-murieron-durante-el-ataque-armado-en-la-carcel-de-cantel/",
-      "fecha": "Tue, 22 Dec 2026 01:00:00 +0000",
-      "categoria": "Guatemala",
-      "resumen": "La PNC revela detalles del motín en la cárcel de Cantel que dejó seis reos muertos, entre ellos, un integrante de los Zetas condenado por la masacre de 27 campesinos."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Sorteo Concachampions 2027: Cartaginés de Amarini Villatoro se medirá con el Inter Miami de Messi",
-      "link": "https://www.prensalibre.com/deportes/futbol-internacional/sorteo-concachampions-2027-el-cartagines-de-amarini-villatoro-se-medira-con-el-inter-miami-de-messi-breaking/",
-      "fecha": "Tue, 22 Dec 2026 01:00:00 +0000",
-      "categoria": "Fútbol Internacional",
-      "resumen": "Este lunes 21 de diciembre se definieron los cruces de la primera ronda de la Concacaf Champions Cup 2027."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Qué son las Cuentas Trump y cómo los niños en EE. UU. recibirán acciones de Anthropic y SpaceX",
-      "link": "https://www.prensalibre.com/internacional/estados-unidos/que-son-las-cuentas-trump-y-como-los-ninos-en-ee-uu-recibiran-acciones-de-anthropic-y-spacex-breaking/",
-      "fecha": "Tue, 22 Dec 2026 00:55:44 +0000",
-      "categoria": "Estados Unidos",
-      "resumen": "Las Cuentas Trump suman donaciones de acciones de Anthropic y SpaceX para fomentar la inversión de menores de edad en Estados Unidos."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "A ocho meses del asesinato de la exreina de belleza Carolina Flores, extraditan a México a su suegra, señalada del crimen",
-      "link": "https://www.prensalibre.com/internacional/a-ocho-meses-del-asesinato-de-la-exreina-de-belleza-carolina-flores-extraditan-a-mexico-a-su-suegra-senalada-del-crimen/",
-      "fecha": "Tue, 22 Dec 2026 00:33:14 +0000",
-      "categoria": "Internacional",
-      "resumen": "Erika María Herrera fue extraditada desde Venezuela, donde permanecía detenida desde abril, por el asesinato a tiros de su nuera, la exreina de belleza Carolina Flores, en Ciudad de México."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "“Hoy, más rojos que nunca”: Municipal agradece a su afición tras la final ante Xelajú",
-      "link": "https://www.prensalibre.com/deportes/futbol-nacional/hoy-mas-rojos-que-nunca-municipal-agradece-a-su-aficion-tras-la-final-ante-xelaju-breaking/",
-      "fecha": "Tue, 22 Dec 2026 00:03:00 +0000",
-      "categoria": "Fútbol Nacional",
-      "resumen": "El club escarlata compartió un video y agradeció el respaldo de sus seguidores un día después de quedarse sin el bicampeonato del Apertura 2026."
     }
   ]
 }
