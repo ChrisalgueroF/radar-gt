@@ -1,7 +1,119 @@
 {
-  "actualizado": "2026-12-24T03:04:38.294Z",
+  "actualizado": "2026-12-24T11:16:31.583Z",
   "total": 99,
   "noticias": [
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "El nacimiento ganador del concurso de Prensa Libre es una promesa de amor en Navidad que ilumina toda una cuadra en La Reformita",
+      "link": "https://www.prensalibre.com/vida/escenario/el-nacimiento-ganador-del-concurso-de-prensa-libre-es-una-promesa-de-amor-en-navidad-que-ilumina-toda-una-cuadra-en-la-reformita/",
+      "fecha": "Thu, 24 Dec 2026 10:00:00 +0000",
+      "categoria": "Escenario",
+      "resumen": "La escena de la Natividad  publicada en la portada impresa de Prensa Libre de este 24 de diciembre es de la  familia Castillo de Paz.  Conozca a los tres ganadores del 2026."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Siete datos sobre fracturas en perros y gatos que hay que saber",
+      "link": "https://www.prensalibre.com/vida/salud-y-familia/siete-datos-sobre-fracturas-en-perros-y-gatos-que-hay-que-saber/",
+      "fecha": "Thu, 24 Dec 2026 10:00:00 +0000",
+      "categoria": "Salud y Familia",
+      "resumen": "Accidentes que causen fracturas en perros y gatos siempre pueden suscitarse, pero hay medidas que pueden tomarse para evitarlos."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Estadio Doroteo Guamuch Flores: CGC desconoce avances de tres denuncias presentadas ante el MP",
+      "link": "https://www.prensalibre.com/guatemala/justicia/estadio-doroteo-guamuch-flores-cgc-desconoce-avances-de-tres-denuncias-presentadas-ante-el-mp/",
+      "fecha": "Thu, 24 Dec 2026 06:12:00 +0000",
+      "categoria": "Guatemala",
+      "resumen": "La Contraloría General de Cuentas ha presentado tres denuncias por anomalías detectadas en el remozamiento del recinto deportivo, pero asegura que el Ministerio Público no le ha notificado avances en las investigaciones."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Sam&#8230;ta llega a Guatemala",
+      "link": "https://www.prensalibre.com/opinion/caricatura/sam-ta-llega-a-guatemala/",
+      "fecha": "Thu, 24 Dec 2026 06:06:00 +0000",
+      "categoria": "Caricatura",
+      "resumen": "Caricatura de Fo"
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Un frío viento del norte en víspera de Nochebuena",
+      "link": "https://www.prensalibre.com/opinion/editorial/un-frio-viento-del-norte-en-vispera-de-nochebuena/",
+      "fecha": "Thu, 24 Dec 2026 06:05:00 +0000",
+      "categoria": "Editorial",
+      "resumen": "El momento de lograr unas elecciones libres de la influencia del narcotráfico es ahora y no debe desaprovecharse el respaldo de Washington."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Los gobiernos europeos afirman que el peligro que representa Rusia se intensificará en 2027",
+      "link": "https://www.prensalibre.com/internacional/los-gobiernos-europeos-afirman-que-el-peligro-que-representa-rusia-se-intensificara-en-2027/",
+      "fecha": "Thu, 24 Dec 2026 06:05:00 +0000",
+      "categoria": "Internacional",
+      "resumen": "La agencia de inteligencia militar rusa ha recibido el encargo de reclutar agentes más capacitados para su guerra híbrida contra Europa."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Jesús y los fariseos",
+      "link": "https://www.prensalibre.com/opinion/columnasdiarias/jesus-y-los-fariseos/",
+      "fecha": "Thu, 24 Dec 2026 06:04:00 +0000",
+      "categoria": "Columnas Diarias",
+      "resumen": "Deseo que este año haya paz en sus corazones."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Eastwood y la libertad",
+      "link": "https://www.prensalibre.com/opinion/columnasdiarias/eastwood-y-la-libertad/",
+      "fecha": "Thu, 24 Dec 2026 06:03:00 +0000",
+      "categoria": "Columnas Diarias",
+      "resumen": "El proyecto de vida de cada uno debe ser respetado y valorado como corresponde, con dignidad."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Paz a los hombres de buena voluntad: un compromiso con el bien común",
+      "link": "https://www.prensalibre.com/opinion/columnasdiarias/paz-a-los-hombres-de-buena-voluntad-un-compromiso-con-el-bien-comun/",
+      "fecha": "Thu, 24 Dec 2026 06:02:00 +0000",
+      "categoria": "Columnas Diarias",
+      "resumen": "La buena voluntad exige querer el bien común en todos los planos, familiar, profesional, de los negocios y el político."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Dos problemas distintos con rasgo común",
+      "link": "https://www.prensalibre.com/opinion/columnasdiarias/dos-problemas-distintos-con-rasgo-comun/",
+      "fecha": "Thu, 24 Dec 2026 06:01:00 +0000",
+      "categoria": "Columnas Diarias",
+      "resumen": "Se transmite que violar las reglas carece de consecuencias."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Salario mínimo: efectos financieros y fiscales",
+      "link": "https://www.prensalibre.com/opinion/columnasdiarias/salario-minimo-efectos-financieros-y-fiscales/",
+      "fecha": "Thu, 24 Dec 2026 06:00:00 +0000",
+      "categoria": "Columnas Diarias",
+      "resumen": "El salario mínimo del 2027 aumenta el techo de ingresos de pequeños contribuyentes."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Navidad: regalo que nos invita a volver a lo esencial",
+      "link": "https://www.prensalibre.com/opinion/plumas-invitadas/navidad-regalo-que-nos-invita-a-volver-a-lo-esencial/",
+      "fecha": "Thu, 24 Dec 2026 06:00:00 +0000",
+      "categoria": "Plumas invitadas",
+      "resumen": "Entre recuerdos y abrazos, la Navidad nos invita a reencontrarnos con lo esencial."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Qué es la Cámara de los Lores y por qué el gobierno de Reino Unido quiere abolirla tras casi 7 siglos de historia",
+      "link": "https://www.prensalibre.com/guatemala/que-es-la-camara-de-los-lores-y-por-que-el-gobierno-de-reino-unido-quiere-abolirla-tras-casi-7-siglos-de-historia/",
+      "fecha": "Thu, 24 Dec 2026 04:43:29 +0000",
+      "categoria": "Guatemala",
+      "resumen": "Sobrevivió a una revolución y vio salir a sus aristócratas hereditarios. Ahora, la pregunta de quién debe hacer las leyes en una democracia la pone otra vez contra las cuerdas"
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Alajuelense vence 1-0 a Cartaginés con un penal de Ronaldo Cisneros en la final de ida",
+      "link": "https://www.prensalibre.com/deportes/futbol-internacional/alajuelense-vence-1-0-a-cartagines-con-un-penal-de-ronaldo-cisneros-en-la-final-de-ida-breaking/",
+      "fecha": "Thu, 24 Dec 2026 04:03:00 +0000",
+      "categoria": "Fútbol Internacional",
+      "resumen": "El mexicano Ronaldo Cisneros marcó el único gol en el Morera Soto. El equipo de Amarini Villatoro buscará remontar el sábado en el Fello Meza para seguir en la lucha por el título."
+    },
     {
       "fuente": "Prensa Libre",
       "titulo": "Premio a la resistencia y determinación con el Desafío Hornet",
@@ -9,6 +121,14 @@
       "fecha": "Thu, 24 Dec 2026 02:40:21 +0000",
       "categoria": "Vida Empresarial",
       "resumen": "Centenares de asistentes fueron testigos de un reto poco convencional que mantuvo la expectativa durante varias horas, el Desafío Hornet, una dinámica que puso a prueba la resistencia, concentración y determinación de los participantes, quienes compitieron por llevarse a casa una motocicleta Honda CB125 Hornet."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "“Ni pasta dental ni remedios caseros”: Cruz Roja explica cómo actuar ante quemaduras por pólvora en Navidad",
+      "link": "https://www.prensalibre.com/guatemala/comunitario/ni-pasta-dental-ni-remedios-caseros-cruz-roja-explica-como-actuar-ante-quemaduras-por-polvora-en-navidad/",
+      "fecha": "Thu, 24 Dec 2026 02:34:05 +0000",
+      "categoria": "Comunitario",
+      "resumen": "Los niños son los más afectados por accidentes con juegos pirotécnicos durante las fiestas de fin de año. La Cruz Roja Guatemalteca explica cómo atender una quemadura, qué prácticas evitar y cuándo acudir de inmediato a un hospital."
     },
     {
       "fuente": "Prensa Libre",
@@ -673,126 +793,6 @@
       "fecha": "Tue, 22 Dec 2026 13:01:56 +0000",
       "categoria": "Guatemala",
       "resumen": "El decreto legislativo 33-2026 aprobado por el pleno del Congreso que amplía por 30 días la medida de excepción quedó oficializada este 22 de diciembre con la publicación en el Diario de Centro América."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Cómo es la Navidad en Japón, donde la Nochebuena se parece a San Valentín",
-      "link": "https://www.prensalibre.com/internacional/bbc-news-mundo-internacional/como-es-la-navidad-en-japon-donde-la-nochebuena-se-parece-a-san-valentin/",
-      "fecha": "Tue, 22 Dec 2026 10:40:45 +0000",
-      "categoria": "BBC News Mundo",
-      "resumen": "En Japón solo alrededor del 1% de la población es cristiana y, aunque se pueden ver arbolitos iluminados rodeados de regalos con envoltorios rojos y verdes, las tradiciones navideñas en este país son muy distintas."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Exportaciones de Guatemala crecieron en el 2026, pero perderían dinamismo en el 2027, según análisis de Agexport que detalla los factores",
-      "link": "https://www.prensalibre.com/economia/exportaciones-de-guatemala-crecieron-en-el-2026-pero-perderian-dinamismo-en-el-2027-segun-analisis-de-agexport-que-detalla-los-factores/",
-      "fecha": "Tue, 22 Dec 2026 10:11:00 +0000",
-      "categoria": "Economía",
-      "resumen": "La persistencia del fenómeno de El Niño, los aranceles de Estados Unidos y los elevados costos logísticos figuran entre las principales preocupaciones del sector exportador con efectos en el 2026 y en el 2027."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Caudillismo y poca trayectoria marcan a los primeros binomios presidenciales afirman analistas",
-      "link": "https://www.prensalibre.com/guatemala/politica/caudillismo-y-poca-trayectoria-marcan-a-los-primeros-binomios-presidenciales-afirman-analistas/",
-      "fecha": "Tue, 22 Dec 2026 06:12:00 +0000",
-      "categoria": "Guatemala",
-      "resumen": "A un mes de la convocatoria a elecciones, ocho partidos ya definieron sus binomios. Analistas ven poca renovación en las primeras postulaciones."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Dentro de un mes se convoca a elecciones",
-      "link": "https://www.prensalibre.com/opinion/editorial/dentro-de-un-mes-se-convoca-a-elecciones/",
-      "fecha": "Tue, 22 Dec 2026 06:05:00 +0000",
-      "categoria": "Editorial",
-      "resumen": "La elección que se convocará de hoy en un mes será crucial para los próximos 20 años."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Las potenciales candidaturas demócratas para las elecciones presidenciales del 2028",
-      "link": "https://www.prensalibre.com/internacional/las-potenciales-candidaturas-democratas-para-las-elecciones-presidenciales-del-2028/",
-      "fecha": "Tue, 22 Dec 2026 06:05:00 +0000",
-      "categoria": "Internacional",
-      "resumen": "Existen varias opciones, pero ninguna destaca como favorita entre las filas del Partido Demócrata en Estados Unidos."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "La Navidad en los tiempos modernos",
-      "link": "https://www.prensalibre.com/opinion/columnasdiarias/la-navidad-en-los-tiempos-modernos/",
-      "fecha": "Tue, 22 Dec 2026 06:04:00 +0000",
-      "categoria": "Columnas Diarias",
-      "resumen": "Ojalá que, después de tanto invento para ahorrar tiempo, nos quede un poco para dedicárselo a quienes queremos."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Navidad: una oportunidad para renacer como personas",
-      "link": "https://www.prensalibre.com/opinion/columnasdiarias/navidad-una-oportunidad-para-renacer-como-personas/",
-      "fecha": "Tue, 22 Dec 2026 06:03:00 +0000",
-      "categoria": "Columnas Diarias",
-      "resumen": "Jesús nos recuerda que el amor, la humildad, la solidaridad y el perdón pueden transformar nuestra vida y nuestra sociedad."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "¿Quién paga los vuelos de Ernest Steve?",
-      "link": "https://www.prensalibre.com/opinion/columnasdiarias/quien-paga-los-vuelos-de-ernest-steve/",
-      "fecha": "Tue, 22 Dec 2026 06:02:00 +0000",
-      "categoria": "Columnas Diarias",
-      "resumen": "Aspirar a ser elegido es un derecho que nadie discute. Lo que sí merece discusión pública, y una respuesta, es de dónde sale el dinero que sostiene esa aspiración."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "¡Libertad para Stuardo Campo, ya!",
-      "link": "https://www.prensalibre.com/opinion/columnasdiarias/libertad-para-stuardo-campo-ya/",
-      "fecha": "Tue, 22 Dec 2026 06:01:00 +0000",
-      "categoria": "Columnas Diarias",
-      "resumen": "Está siendo perseguido y encarcelado por cumplir con su trabajo como fiscal."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Horóscopo de hoy martes 22 de diciembre de 2026",
-      "link": "https://www.prensalibre.com/vida/horoscopo-de-hoy-martes-22-de-diciembre-de-2026/",
-      "fecha": "Tue, 22 Dec 2026 06:01:00 +0000",
-      "categoria": "Vida",
-      "resumen": "Conozca su horóscopo del día según su signo zodiacal: Aries, Tauro, Géminis, Cáncer, Leo, Virgo, Libra, Escorpio, Sagitario, Capricornio, Acuario, Piscis."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "La alegría navideña",
-      "link": "https://www.prensalibre.com/opinion/columnasdiarias/la-alegria-navidena/",
-      "fecha": "Tue, 22 Dec 2026 06:00:00 +0000",
-      "categoria": "Columnas Diarias",
-      "resumen": "Dios se hizo Niño para salvarnos"
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Lo que la reciente (e inusual) renovación de las residencias oficiales de Kim Jong-un nos dice sobre el régimen de Corea del Norte",
-      "link": "https://www.prensalibre.com/internacional/bbc-news-mundo-internacional/lo-que-la-reciente-e-inusual-renovacion-de-las-residencias-oficiales-de-kim-jong-un-nos-dice-sobre-el-regimen-de-corea-del-norte/",
-      "fecha": "Tue, 22 Dec 2026 04:50:42 +0000",
-      "categoria": "BBC News Mundo",
-      "resumen": "Según expertos consultados por la BBC, el momento y la forma en que se están llevando a cabo las reformas son \"inusuales\"."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Impulsa el comercio inteligente y la transformación digital",
-      "link": "https://www.prensalibre.com/economia/vida-empresarial/impulsa-el-comercio-inteligente-y-la-transformacion-digital/",
-      "fecha": "Tue, 22 Dec 2026 04:07:00 +0000",
-      "categoria": "Vida Empresarial",
-      "resumen": "Claro Empresas participó activamente en los congresos tecnológicos organizados por la Cámara de Comercio de Guatemala, bajo el lema “Comercio Inteligente”, desarrollados en diferentes departamentos del país."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "“No estamos hablando de un par de zapatos”: MP solicita exhumar a bebé para esclarecer posible intercambio de cuerpos en Hospital de Amatitlán",
-      "link": "https://www.prensalibre.com/guatemala/justicia/no-estamos-hablando-de-un-par-de-zapatos-mp-solicita-exhumar-a-bebe-para-esclarecer-posible-intercambio-de-cuerpos-en-hospital-de-amatitlan/",
-      "fecha": "Tue, 22 Dec 2026 03:20:44 +0000",
-      "categoria": "Guatemala",
-      "resumen": "Una familia sepultó a una recién nacida creyendo que era su hija, pero una confusión en la morgue habría provocado la entrega equivocada de los cuerpos de dos bebés. El MP busca confirmar sus identidades mediante pruebas forenses."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Rompa las reglas del ahorro para que su aguinaldo crezca todos los días",
-      "link": "https://www.prensalibre.com/economia/vida-empresarial/rompa-las-reglas-del-ahorro-para-que-su-aguinaldo-crezca-todos-los-dias/",
-      "fecha": "Tue, 22 Dec 2026 02:37:00 +0000",
-      "categoria": "Vida Empresarial",
-      "resumen": "Diciembre es sinónimo de convivios, compras navideñas, tamales y el esperado aguinaldo (el fruto de todo un año de trabajo); y por eso en Nequi proponen una forma de hacer crecer ese aguinaldo, solo con tenerlo en una cuenta y con derecho a usarlo, sacarlo, hacer compras o transferirlo en cualquier momento y aun así seguir recibiendo ganancias de lo que dejes en tu saldo final."
     }
   ]
 }
