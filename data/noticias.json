@@ -1,7 +1,39 @@
 {
-  "actualizado": "2026-12-24T23:23:08.386Z",
+  "actualizado": "2026-12-25T05:25:16.772Z",
   "total": 99,
   "noticias": [
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Temblor con epicentro en el departamento de Guatemala se siente en cinco municipios durante la Nochebuena",
+      "link": "https://www.prensalibre.com/guatemala/temblor-de-hoy-24-de-diciembre-en-guatemala-breaking/",
+      "fecha": "Fri, 25 Dec 2026 02:30:15 +0000",
+      "categoria": "Guatemala",
+      "resumen": "Un sismo de magnitud 3.3 se registró la noche de este 24 de diciembre, con epicentro en el departamento de Guatemala."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "La superluna de Navidad ilumina el cielo y deja imágenes espectaculares alrededor del mundo",
+      "link": "https://www.prensalibre.com/guatemala/comunitario/la-superluna-de-navidad-ilumina-el-cielo-y-deja-imagenes-espectaculares-alrededor-del-mundo/",
+      "fecha": "Fri, 25 Dec 2026 01:13:08 +0000",
+      "categoria": "Comunitario",
+      "resumen": "La superluna de Navidad deja impresionantes imágenes en distintos países al lucir más grande y brillante de lo habitual."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Avión de Delta se sale del pavimento en Minneapolis durante tormenta de Nochebuena",
+      "link": "https://www.prensalibre.com/internacional/avion-de-delta-se-sale-del-pavimento-en-minneapolis-durante-tormenta-de-nochebuena/",
+      "fecha": "Fri, 25 Dec 2026 00:23:14 +0000",
+      "categoria": "Internacional",
+      "resumen": "Un Airbus A321 de Delta con destino a Seattle se salió del área pavimentada antes de despegar de Minneapolis. Llevaba 196 personas a bordo y no se reportaron heridos."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Los bancos canadienses intentan aliviar la preocupación por la escasez de efectivo tras advertencia de un ciberataque",
+      "link": "https://www.prensalibre.com/economia/bbc-news-mundo-economia/los-bancos-canadienses-intentan-aliviar-la-preocupacion-por-la-escasez-de-efectivo-tras-advertencia-de-un-ciberataque/",
+      "fecha": "Thu, 24 Dec 2026 23:59:13 +0000",
+      "categoria": "BBC News Mundo",
+      "resumen": "Algunos canadienses han reportado problemas para retirar efectivo después de que Ottawa aconsejara a los residentes que tuvieran efectivo a mano en caso de que un ciberataque afectara la banca en línea"
+    },
     {
       "fuente": "Prensa Libre",
       "titulo": "Alcalde de San Pedro Necta estalla contra asistentes, los insulta y cancela evento deportivo",
@@ -9,6 +41,14 @@
       "fecha": "Thu, 24 Dec 2026 23:12:55 +0000",
       "categoria": "Política",
       "resumen": "El alcalde de San Pedro Necta, Huehuetenango, Rony Vitalino Galicia Herrera, insultó y lanzó amenazas a micrófono abierto antes de cancelar una actividad deportiva."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Videos: Bus extraurbano vuelca y se incendia en el km 19 de la ruta al Pacífico y deja 20 pasajeros afectados",
+      "link": "https://www.prensalibre.com/guatemala/comunitario/videos-bus-extraurbano-vuelca-y-se-incendia-en-el-km-19-de-la-ruta-al-pacifico-y-deja-20-pasajeros-afectados-breaking/",
+      "fecha": "Thu, 24 Dec 2026 23:10:13 +0000",
+      "categoria": "Comunitario",
+      "resumen": "Un bus extraurbano se incendió tras volcar en el kilómetro 19 de la ruta al Pacífico, en Villa Nueva. El accidente provocó el cierre total de la vía hacia la capital."
     },
     {
       "fuente": "Prensa Libre",
@@ -753,46 +793,6 @@
       "fecha": "Tue, 22 Dec 2026 22:50:00 +0000",
       "categoria": "Justicia",
       "resumen": "El agente fue condenado por tres delitos tras aceptar cargos por su participación en el procedimiento policial contra los hermanos, capturados luego del ataque en el que murió el exfiscal Juan Francisco Solórzano Foppa."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Aeropuerto La Aurora prevé atender a 15 mil pasajeros este 22 de diciembre",
-      "link": "https://www.prensalibre.com/guatemala/comunitario/aeropuerto-la-aurora-preve-atender-a-15-mil-pasajeros-este-22-de-diciembre/",
-      "fecha": "Tue, 22 Dec 2026 22:45:19 +0000",
-      "categoria": "Comunitario",
-      "resumen": "La DGAC reforzó los controles de seguridad e incorporó nuevos equipos tecnológicos para agilizar la atención de los viajeros durante las fiestas de fin de año."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "¿Quién es Sergio Jesús Rodríguez? El escritor detenido en Jalisco por una novela de vampiros",
-      "link": "https://www.prensalibre.com/internacional/quien-es-sergio-jesus-rodriguez-el-escritor-detenido-en-jalisco-por-una-novela-de-vampiros/",
-      "fecha": "Tue, 22 Dec 2026 22:26:23 +0000",
-      "categoria": "Internacional",
-      "resumen": "Según la Fiscalía de Jalisco, la obra de Sergio Jesús Rodríguez “provocó que otro hombre intentara reproducir descripciones” del texto al asesinar a una nutrióloga en Zapopan."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Adria Arjona y Jason Momoa acompañan a Ricardo Arjona en su segundo concierto en Ciudad de México",
-      "link": "https://www.prensalibre.com/vida/escenario/adria-arjona-y-jason-momoa-acompanan-a-ricardo-arjona-en-su-segundo-concierto-en-ciudad-de-mexico/",
-      "fecha": "Tue, 22 Dec 2026 22:20:41 +0000",
-      "categoria": "Escenario",
-      "resumen": "La actriz ya había acompañado al cantautor guatemalteco durante su residencia en Guatemala en 2025, cuando apareció en el escenario mientras él interpretaba una canción que le dedicó."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Extorsiones, narcotráfico y más de Q2 millones incautados: la estructura de la Mara Salvatrucha que dirigen dos hermanos",
-      "link": "https://www.prensalibre.com/guatemala/justicia/extorsiones-narcotrafico-y-mas-de-q2-millones-incautados-la-estructura-de-la-mara-salvatrucha-que-dirigen-dos-hermanos/",
-      "fecha": "Tue, 22 Dec 2026 22:00:00 +0000",
-      "categoria": "Guatemala",
-      "resumen": "Una denuncia por extorsión de Q4 mil quincenales a una empresa de buses llevó a la PNC tras la pista de dos hermanos que dirigen desde prisión una clica de la MS."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Sala ordena al Cang tramitar la renuncia de Patricia Gámez tras su proclamación como candidata vicepresidencial",
-      "link": "https://www.prensalibre.com/guatemala/sala-ordena-al-cang-tramitar-la-renuncia-de-patricia-gamez-tras-su-proclamacion-como-candidata-vicepresidencial-breaking/",
-      "fecha": "Tue, 22 Dec 2026 21:19:41 +0000",
-      "categoria": "Guatemala",
-      "resumen": "Una Sala ordenó al Cang continuar con el trámite de renuncia de Patricia Gámez, proclamada candidata vicepresidencial por el partido Firmes."
     }
   ]
 }
