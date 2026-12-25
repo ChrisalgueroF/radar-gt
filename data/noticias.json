@@ -1,7 +1,63 @@
 {
-  "actualizado": "2026-12-25T19:39:30.014Z",
+  "actualizado": "2026-12-25T23:48:13.455Z",
   "total": 99,
   "noticias": [
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Boxing Day 2026: el City visita al Newcastle y el United llega último a la jornada navideña",
+      "link": "https://www.prensalibre.com/deportes/futbol-internacional/boxing-day-2026-el-city-visita-al-newcastle-y-el-united-llega-ultimo-a-la-jornada-navidena-breaking/",
+      "fecha": "Fri, 25 Dec 2026 22:09:00 +0000",
+      "categoria": "Fútbol Internacional",
+      "resumen": "La Premier League tendrá siete partidos este sábado 26 de diciembre. El Manchester City intentará recortar la distancia con el líder Arsenal, mientras que el United recibirá al Nottingham Forest."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Familia guatemalteca figura entre los 13 fallecidos en accidente de tránsito en Chiapas, México",
+      "link": "https://www.prensalibre.com/guatemala/comunitario/accidente-de-transito-en-chiapas-deja-13-fallecidos-entre-ellos-una-familia-guatemalteca/",
+      "fecha": "Fri, 25 Dec 2026 22:08:26 +0000",
+      "categoria": "Comunitario",
+      "resumen": "Las autoridades mexicanas investigan las causas del accidente de tránsito en el que murieron cinco guatemaltecos en un municipio fronterizo con Guatemala."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Latinos mueren tras el derrumbe de una bodega en Texas: Consulado brinda apoyo a sus familias",
+      "link": "https://www.prensalibre.com/internacional/latinos-mueren-tras-el-derrumbe-de-una-bodega-en-texas-consulado-brinda-apoyo-a-sus-familias/",
+      "fecha": "Fri, 25 Dec 2026 22:02:34 +0000",
+      "categoria": "Internacional",
+      "resumen": "Las autoridades locales señalaron que se requiere maquinaria especializada para recuperar los cuerpos de las tres víctimas de entre los escombros."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Al menos nueve personas muertas entre ataques armados, accidentes y hallazgos de cuerpos",
+      "link": "https://www.prensalibre.com/guatemala/al-menos-nueve-personas-muertas-entre-ataques-armados-accidentes-y-hallazgos-de-cuerpos/",
+      "fecha": "Fri, 25 Dec 2026 21:08:57 +0000",
+      "categoria": "Guatemala",
+      "resumen": "Ataques armados, accidentes mortales, un ahogamiento en el lago de Atitlán y el hallazgo de varios cuerpos marcan las celebraciones de Nochebuena y Navidad en distintos puntos de Guatemala."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "China cuestiona acuerdos comerciales entre EE. UU. y otros países, entre estos Guatemala",
+      "link": "https://www.prensalibre.com/economia/china-cuestiona-acuerdos-comerciales-entre-ee-uu-y-otros-paises-entre-estos-guatemala/",
+      "fecha": "Fri, 25 Dec 2026 20:28:31 +0000",
+      "categoria": "Economía",
+      "resumen": "China señala riesgos de los acuerdos comerciales bilaterales impulsados por Washington con diferentes países o regiones. Guatemala y Estados Unidos han defendido durante el 2025 y el 2026 el acuerdo de comercio recíproco firmado entre ambos países como una oportunidad para consolidar su relación económica y comercial."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Comunicaciones ficha a Jafet Soriano para el Clausura 2027",
+      "link": "https://www.prensalibre.com/deportes/futbol-nacional/comunicaciones-ficha-a-jafet-soriano-para-el-clausura-2027-breaking/",
+      "fecha": "Fri, 25 Dec 2026 20:15:00 +0000",
+      "categoria": "Fútbol Nacional",
+      "resumen": "El defensor guatemalteco regresa a la Liga Nacional tras su paso por Alianza FC de El Salvador para reforzar al conjunto crema para el próximo torneo."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "California pone fin al matrimonio infantil: Ley impedirá que menores de 18 años puedan casarse",
+      "link": "https://www.prensalibre.com/internacional/california-pone-fin-al-matrimonio-infantil-ley-impedira-que-menores-de-18-anos-puedan-casarse/",
+      "fecha": "Fri, 25 Dec 2026 19:52:33 +0000",
+      "categoria": "Internacional",
+      "resumen": "California no establecía una edad mínima para contraer matrimonio, por lo que los menores podían casarse con el consentimiento de sus padres."
+    },
     {
       "fuente": "Prensa Libre",
       "titulo": "Así felicitó el papa León XIV la Navidad en diez idiomas: Su mensaje sobre los desafíos de la IA",
@@ -9,6 +65,14 @@
       "fecha": "Fri, 25 Dec 2026 18:37:56 +0000",
       "categoria": "Internacional",
       "resumen": "El papa León XIV expresó sus felicitaciones navideñas en diez idiomas, manifestó su preocupación por los conflictos e hizo un llamado de atención sobre la IA."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Calidad del aire en Ciudad de Guatemala llegó a niveles &#8220;peligrosos&#8221; tras la Nochebuena",
+      "link": "https://www.prensalibre.com/guatemala/comunitario/calidad-del-aire-en-ciudad-de-guatemala-llego-a-niveles-peligrosos-tras-la-nochebuena/",
+      "fecha": "Fri, 25 Dec 2026 18:07:44 +0000",
+      "categoria": "Comunitario",
+      "resumen": "La contaminación del aire se disparó después de la medianoche del 25 de diciembre y alcanzó concentraciones de partículas que pueden afectar la salud, según los registros de monitoreo del Insivumeh."
     },
     {
       "fuente": "Prensa Libre",
@@ -729,70 +793,6 @@
       "fecha": "Wed, 23 Dec 2026 06:02:00 +0000",
       "categoria": "Columnas Diarias",
       "resumen": "Y, aunque la fecha exacta de su nacimiento no es bíblica, la Iglesia celebra la Natividad el 25 de diciembre."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "La Morenita y la nación posible",
-      "link": "https://www.prensalibre.com/opinion/plumas-invitadas/la-morenita-y-la-nacion-posible/",
-      "fecha": "Wed, 23 Dec 2026 06:01:00 +0000",
-      "categoria": "Plumas invitadas",
-      "resumen": "Nuestra identidad no es el producto de la uniformidad, sino del encuentro."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Encuesta económica a dos mil 330 empresas",
-      "link": "https://www.prensalibre.com/opinion/columnasdiarias/encuesta-economica-a-dos-mil-330-empresas/",
-      "fecha": "Wed, 23 Dec 2026 06:01:00 +0000",
-      "categoria": "Columnas Diarias",
-      "resumen": "En el 2017 se hicieron encuestas para obtener información para el cálculo de la balanza de pagos y del PIB."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Horóscopo de hoy miércoles 23 de diciembre de 2026",
-      "link": "https://www.prensalibre.com/vida/horoscopo-de-hoy-miercoles-23-de-diciembre-de-2026/",
-      "fecha": "Wed, 23 Dec 2026 06:01:00 +0000",
-      "categoria": "Vida",
-      "resumen": "Conozca su horóscopo del día según su signo zodiacal: Aries, Tauro, Géminis, Cáncer, Leo, Virgo, Libra, Escorpio, Sagitario, Capricornio, Acuario, Piscis."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Punto de inflexión",
-      "link": "https://www.prensalibre.com/opinion/columnasdiarias/punto-de-inflexion/",
-      "fecha": "Wed, 23 Dec 2026 06:00:00 +0000",
-      "categoria": "Columnas Diarias",
-      "resumen": "En los últimos años hemos observado cómo la discusión pública se ha deteriorado."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "El proceso avanza",
-      "link": "https://www.prensalibre.com/opinion/plumas-invitadas/el-proceso-avanza/",
-      "fecha": "Wed, 23 Dec 2026 06:00:00 +0000",
-      "categoria": "Plumas invitadas",
-      "resumen": "La oposición democrática debe aumentar la presión para que se liberen todos los presos políticos."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "En Villa Nueva ya te pueden llevar el súper a casa en menos de 30 minutos",
-      "link": "https://www.prensalibre.com/economia/vida-empresarial/en-villa-nueva-ya-te-pueden-llevar-el-super-a-casa-en-menos-de-30-minutos/",
-      "fecha": "Wed, 23 Dec 2026 04:20:23 +0000",
-      "categoria": "Vida Empresarial",
-      "resumen": "El supermercado propio y 100% digital de PedidosYa diseñado para resolver cualquier tipo de compra del hogar en menos de 30 minutos y sin salir de casa, PedidosYa Market, abre su nueva tienda en Villa Nueva; marcando un hito estratégico para la compañía de tecnología líder en delivery y quick-commerce en Latinoamérica."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "San Pedro FC despide a su número 10: el último gol de Randy Santos quedó grabado en video antes de su muerte en Villa Nueva",
-      "link": "https://www.prensalibre.com/guatemala/comunitario/san-pedro-fc-despide-a-su-numero-10-el-ultimo-gol-de-randy-santos-quedo-grabado-en-video-antes-de-su-muerte-en-villa-nueva-breaking/",
-      "fecha": "Wed, 23 Dec 2026 03:24:51 +0000",
-      "categoria": "Comunitario",
-      "resumen": "El futbol guatemalteco está de luto por la muerte de Randy Santos, mediocampista de San Pedro FC, cuyo recuerdo fue honrado por el club con un video de una espectacular anotación frente a Chiantla."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Muere a los 96 años el icónico actor y director Clint Eastwood, legendario &#8220;hombre duro&#8221; de Hollywood",
-      "link": "https://www.prensalibre.com/internacional/bbc-news-mundo-internacional/muere-a-los-96-anos-el-iconico-actor-y-director-clint-eastwood-legendario-hombre-duro-de-hollywood/",
-      "fecha": "Wed, 23 Dec 2026 03:12:23 +0000",
-      "categoria": "BBC News Mundo",
-      "resumen": "La trayectoria de Eastwood abarcó siete décadas, desde su primer papel acreditado en 1955 hasta su labor como director e intérprete en películas realizadas ya pasados ​​los 90 años."
     }
   ]
 }
