@@ -1,7 +1,23 @@
 {
-  "actualizado": "2026-12-25T23:48:13.455Z",
+  "actualizado": "2026-12-26T05:21:05.605Z",
   "total": 99,
   "noticias": [
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "China advierte de un caos económico mundial por la ley estadounidense sobre chips",
+      "link": "https://www.prensalibre.com/economia/bbc-news-mundo-economia/china-advierte-de-un-caos-economico-mundial-por-la-ley-estadounidense-sobre-chips/",
+      "fecha": "Sat, 26 Dec 2026 02:31:05 +0000",
+      "categoria": "BBC News Mundo",
+      "resumen": "Trump ha reconocido que la legislación \"probablemente provocaría una guerra comercial a gran escala, y algo peor\"."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Guatemalteco muerto en metro de Nueva York: autopsia determina que fue homicidio",
+      "link": "https://www.prensalibre.com/guatemala/migrantes/guatemalteco-muerto-en-metro-de-nueva-york-autopsia-determina-que-fue-homicidio/",
+      "fecha": "Sat, 26 Dec 2026 01:00:00 +0000",
+      "categoria": "Guatemala",
+      "resumen": "El migrante de Los Amates, Izabal, alcanzó a subir a un tren tras ser golpeado y luego se desplomó en Manhattan. Murió al día siguiente en el hospital Bellevue."
+    },
     {
       "fuente": "Prensa Libre",
       "titulo": "Boxing Day 2026: el City visita al Newcastle y el United llega último a la jornada navideña",
@@ -777,22 +793,6 @@
       "fecha": "Wed, 23 Dec 2026 06:05:00 +0000",
       "categoria": "Internacional",
       "resumen": ".img_fo{\n\t\t\t\t    aspect-ratio: 16/9;\n                    width: 100%;\n                    height: auto;\n                    margin-bottom: 8px;\n                    object-fit: contain;\n\t\t\t\t}\n\t\t\t\n    .canal-whatsapp,\n    .canal-whatsapp:hover,\n    .canal-whatsapp:focus,\n    .canal-whatsapp:visited {\n        text-decoration: none !important;\n    }\n\n    .canal-whatsapp {\n        display: inline-flex;\n        align-items: center;\n        gap: 8px;\n        background: #fff;\n        border-radius: 999px;\n        padding: 6px 14px 6px 6px !important;\n        text-decoration: none;\n    }\n    .canal-wh"
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Pese a todo, permanece el espíritu de Navidad",
-      "link": "https://www.prensalibre.com/opinion/columnasdiarias/pese-a-todo-permanece-el-espiritu-de-navidad/",
-      "fecha": "Wed, 23 Dec 2026 06:04:00 +0000",
-      "categoria": "Columnas Diarias",
-      "resumen": "Tengo el gusto de desearle a mis lectores esa paz individual y única."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Antes y después de su nacimiento",
-      "link": "https://www.prensalibre.com/opinion/columnasdiarias/antes-y-despues-de-su-nacimiento/",
-      "fecha": "Wed, 23 Dec 2026 06:02:00 +0000",
-      "categoria": "Columnas Diarias",
-      "resumen": "Y, aunque la fecha exacta de su nacimiento no es bíblica, la Iglesia celebra la Natividad el 25 de diciembre."
     }
   ]
 }
