@@ -1,7 +1,143 @@
 {
-  "actualizado": "2026-12-26T05:21:05.605Z",
+  "actualizado": "2026-12-26T12:43:25.127Z",
   "total": 99,
   "noticias": [
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "&#8220;El hijo del oligarca&#8221;: la misteriosa muerte de un joven de 19 años que relata uno de los mejores libros de 2026",
+      "link": "https://www.prensalibre.com/internacional/bbc-news-mundo-internacional/el-hijo-del-oligarca-la-misteriosa-muerte-de-un-joven-de-19-anos-que-relata-uno-de-los-mejores-libros-de-2026/",
+      "fecha": "Sat, 26 Dec 2026 10:25:43 +0000",
+      "categoria": "BBC News Mundo",
+      "resumen": "El fascinante libro del periodista y autor estadounidense Patrick Radden Keefe sobre la muerte verídica de Zac Brettler a los 19 años fue el éxito literario más aclamado del año."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Ley Antilavado: Superintendencia de Bancos detalla las fechas y los plazos de inscripción ante la IVE según el caso de cada persona obligada",
+      "link": "https://www.prensalibre.com/economia/ley-antilavado-superintendencia-de-bancos-detalla-las-fechas-y-los-plazos-de-inscripcion-ante-la-ive-segun-el-caso-de-cada-persona-obligada/",
+      "fecha": "Sat, 26 Dec 2026 10:00:00 +0000",
+      "categoria": "Economía",
+      "resumen": "Quienes adquirieron la calidad de persona obligada antes de la entrada en vigor del reglamento de la nueva Ley Antilavado y no estaban inscritos ni tenían su inscripción en trámite ante la IVE tienen hasta el lunes 22 de marzo del 2027 para cumplir con esa obligación, según la Superintendencia de Bancos (SIB)."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Contrataciones sin concursos de oposición generan diferencias en el directorio de la Superintenencia de Competencia",
+      "link": "https://www.prensalibre.com/economia/contrataciones-sin-concursos-de-oposicion-generan-diferencias-en-el-directorio-de-la-superintenencia-de-competencia/",
+      "fecha": "Sat, 26 Dec 2026 10:00:00 +0000",
+      "categoria": "Economía",
+      "resumen": "La eliminación de concursos de oposición para determinadas contrataciones en la Sicom genera desacuerdos entre integrantes del directorio, quienes argumentan sus posturas a favor o en contra de estas decisiones."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Sicom recibe cinco denuncias por posibles prácticas anticompetitivas. Estos son los pasos y plazos para investigar denuncias y autorizar fusiones empresariales",
+      "link": "https://www.prensalibre.com/economia/sicom-recibe-cinco-denuncias-por-posibles-practicas-anticompetitivas-estos-son-los-pasos-y-plazos-para-investigar-denuncias-y-autorizar-fusiones-empresariales/",
+      "fecha": "Sat, 26 Dec 2026 10:00:00 +0000",
+      "categoria": "Economía",
+      "resumen": "Al determinarse que la denuncia procede, se ordena efectuar la investigación preliminar la cual que podría extenderse hasta nueve meses. Mientras que las solicitudes de autorización de fusiones y adquisiciones empresariales tienen otro procedimiento."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Codedes apenas superan el 51% de ejecución a pocos días de finalizar el 2026",
+      "link": "https://www.prensalibre.com/guatemala/politica/codedes-apenas-superan-el-51-de-ejecucion-a-pocos-dias-de-finalizar-el-2026/",
+      "fecha": "Sat, 26 Dec 2026 06:25:00 +0000",
+      "categoria": "Guatemala",
+      "resumen": "Más de Q7 mil 410 millones tienen pendientes de ejecutar los Codedes, mientras analistas cuestionan el incremento de las asignaciones y la calidad del gasto público."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Tras dos intentos fallidos, Gobernación busca comprar 10 escáneres para cárceles por más de Q24 millones",
+      "link": "https://www.prensalibre.com/guatemala/justicia/tras-dos-intentos-fallidos-gobernacion-busca-comprar-10-escaneres-para-carceles-por-mas-de-q24-millones/",
+      "fecha": "Sat, 26 Dec 2026 06:16:00 +0000",
+      "categoria": "Guatemala",
+      "resumen": "En el 2024 y el 2025, Gobernación buscó comprar 20 escáneres para cárceles. En el 2025, la oferta más baja fue de Q35.7 millones y ahora es de Q24.7 millones por 10."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Estadio Doroteo Guamuch Flores: CGC desconoce avances de tres denuncias presentadas ante el MP",
+      "link": "https://www.prensalibre.com/guatemala/estadio-doroteo-guamuch-flores-cgc-desconoce-avances-de-tres-denuncias-presentadas-ante-el-mp-2/",
+      "fecha": "Sat, 26 Dec 2026 06:12:00 +0000",
+      "categoria": "Guatemala",
+      "resumen": "La Contraloría General de Cuentas ha presentado tres denuncias por anomalías detectadas en el remozamiento del recinto deportivo, pero asegura que el Ministerio Público no le ha notificado avances en las investigaciones."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Elecciones del 2027 pueden marcar el rumbo de la relación entre Guatemala y EE. UU.",
+      "link": "https://www.prensalibre.com/guatemala/politica/elecciones-del-2027-pueden-marcar-el-rumbo-de-la-relacion-entre-guatemala-y-ee-uu/",
+      "fecha": "Sat, 26 Dec 2026 06:12:00 +0000",
+      "categoria": "Guatemala",
+      "resumen": "La cooperación militar con Estados Unidos continúe en el 2027, pero el resultado del proceso electoral que se realizará el próximo definirá si se abre espacio para el diálogo político con el país vecino asegura el exvicecanciller Luis Fernando Andrade Falla."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "La mano de Dios",
+      "link": "https://www.prensalibre.com/opinion/caricatura/la-mano-de-dios-2/",
+      "fecha": "Sat, 26 Dec 2026 06:07:00 +0000",
+      "categoria": "Caricatura",
+      "resumen": "Caricaturas de Fo"
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "A 30 años de la firma de los acuerdos de paz",
+      "link": "https://www.prensalibre.com/opinion/editorial/a-30-anos-de-la-firma-de-los-acuerdos-de-paz/",
+      "fecha": "Sat, 26 Dec 2026 06:06:00 +0000",
+      "categoria": "Editorial",
+      "resumen": "El reciente anuncio de sanciones de Estados Unidos contra 20 políticos vuelve a poner en evidencia este conflicto de intereses armados en las sombras."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Si evalúo mis acciones, fácilmente mejorarán",
+      "link": "https://www.prensalibre.com/opinion/columnasdiarias/si-evaluo-mis-acciones-facilmente-mejoraran/",
+      "fecha": "Sat, 26 Dec 2026 06:05:00 +0000",
+      "categoria": "Columnas Diarias",
+      "resumen": "La evidencia de poder avanzar se manifiesta en la habilidad de una sana evaluación."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "La Casa Blanca abre un canal de comunicación secreto con los demócratas mientras Trump se enfrenta a una nueva realidad",
+      "link": "https://www.prensalibre.com/internacional/la-casa-blanca-abre-un-canal-de-comunicacion-secreto-con-los-democratas-mientras-trump-se-enfrenta-a-una-nueva-realidad/",
+      "fecha": "Sat, 26 Dec 2026 06:05:00 +0000",
+      "categoria": "Internacional",
+      "resumen": "Por ahora, el canal de comunicación es secreto y se propone discutir temas vitales, como los precios de las medicinas."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Hogares que acogen la promesa",
+      "link": "https://www.prensalibre.com/opinion/columnasdiarias/hogares-que-acogen-la-promesa/",
+      "fecha": "Sat, 26 Dec 2026 06:04:00 +0000",
+      "categoria": "Columnas Diarias",
+      "resumen": "En la familia de Nazaret, la ternura se vuelve profecía y la fe sostiene la esperanza."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Navidad: mucho más que un nacimiento",
+      "link": "https://www.prensalibre.com/opinion/columnasdiarias/navidad-mucho-mas-que-un-nacimiento/",
+      "fecha": "Sat, 26 Dec 2026 06:03:00 +0000",
+      "categoria": "Columnas Diarias",
+      "resumen": "Jesús demostró, mediante su vida y sus obras, el poder del amor."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "El Nacimiento en la plaza Belén",
+      "link": "https://www.prensalibre.com/opinion/columnasdiarias/el-nacimiento-en-la-plaza-belen/",
+      "fecha": "Sat, 26 Dec 2026 06:02:00 +0000",
+      "categoria": "Columnas Diarias",
+      "resumen": "Escena de un inusual Nacimiento, en donde el artesano plasmó merecido homenaje al Hermano Pedro."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "El deporte y la formación de carácter",
+      "link": "https://www.prensalibre.com/opinion/plumas-invitadas/el-deporte-y-la-formacion-de-caracter/",
+      "fecha": "Sat, 26 Dec 2026 06:01:00 +0000",
+      "categoria": "Plumas invitadas",
+      "resumen": "En una cancha, un niño aprende que el talento sin disciplina es insuficiente."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "6 factores que explican el sorpresivo y espectacular colapso de la Unión Soviética hace 35 años (y su impacto hasta nuestros días)",
+      "link": "https://www.prensalibre.com/internacional/bbc-news-mundo-internacional/6-factores-que-explican-el-sorpresivo-y-espectacular-colapso-de-la-union-sovietica-hace-35-anos-y-su-impacto-hasta-nuestros-dias/",
+      "fecha": "Sat, 26 Dec 2026 04:59:32 +0000",
+      "categoria": "BBC News Mundo",
+      "resumen": "La Unión de Repúblicas Socialistas Soviéticas (URSS) era un enorme y poderoso Estado integrado por 15 repúblicas, que llegó a tener una enorme influencia política, económica y tecnológica. ¿Cómo se explica su disolución tan rápida e inesperada, que se oficializó en la Navidad de 1991?"
+    },
     {
       "fuente": "Prensa Libre",
       "titulo": "China advierte de un caos económico mundial por la ley estadounidense sobre chips",
@@ -657,142 +793,6 @@
       "fecha": "Wed, 23 Dec 2026 17:02:41 +0000",
       "categoria": "Guatemala",
       "resumen": "Los últimos datos del Instituto Nacional de Ciencias Forenses (Inacif) elevan a siete los fallecidos tras el ataque armado en la prisión de Quetzaltenango."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "&#8220;Million Dollar Baby&#8221; y otras 5 películas emblemáticas de Clint Eastwood",
-      "link": "https://www.prensalibre.com/internacional/bbc-news-mundo-internacional/million-dollar-baby-y-otras-5-peliculas-emblematicas-de-clint-eastwood/",
-      "fecha": "Wed, 23 Dec 2026 16:49:29 +0000",
-      "categoria": "BBC News Mundo",
-      "resumen": "La desaparecida estrella no solo demostró ser un actor polifacético y versátil, sino también un director singular."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "&#8220;No lo dejaban dormir&#8221;: Detienen a extranjero en México tras viralizarse por agresiones a los gallos",
-      "link": "https://www.prensalibre.com/internacional/no-lo-dejaban-dormir-detienen-a-extranjero-en-mexico-tras-viralizarse-por-agresiones-a-los-gallos/",
-      "fecha": "Wed, 23 Dec 2026 16:38:41 +0000",
-      "categoria": "Internacional",
-      "resumen": "En una de las grabaciones se observa al estadounidense utilizar una resortera y piedras para agredir a las aves, mientras que en un segundo video se le ve pasar sobre ellas con un vehículo."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "&#8220;No permitiremos que quede impune&#8221;: denuncian incendio en la nueva gramilla del estadio de Fraijanes",
-      "link": "https://www.prensalibre.com/deportes/futbol-internacional/no-permitiremos-que-quede-impune-denuncian-incendio-en-la-nueva-gramilla-del-estadio-de-fraijanes-breaking/",
-      "fecha": "Wed, 23 Dec 2026 16:33:32 +0000",
-      "categoria": "Fútbol Internacional",
-      "resumen": "El fuego dañó parte de la superficie sintética del estadio Julio Martínez. El alcalde Daniel Rustrián anunció acciones legales para esclarecer lo ocurrido."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Luis Rubiales es condenado por el beso no consentido a la futbolista Jenni Hermoso",
-      "link": "https://www.prensalibre.com/deportes/futbol-internacional/luis-rubiales-es-condenado-por-el-beso-no-consentido-a-la-futbolista-jenni-hermoso-breaking/",
-      "fecha": "Wed, 23 Dec 2026 15:10:00 +0000",
-      "categoria": "Fútbol Internacional",
-      "resumen": "El tribunal rechazó el recurso del expresidente de la Federación Española de Futbol y mantuvo la multa de 10 mil 800 euros por agresión sexual."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Cang convoca a asambleas por la renuncia de Patricia Gámez y la elección de nuevas autoridades para el 2027-2029",
-      "link": "https://www.prensalibre.com/guatemala/politica/cang-convoca-a-asambleas-por-la-renuncia-de-patricia-gamez-y-la-eleccion-de-nuevas-autoridades-para-el-2027-2029/",
-      "fecha": "Wed, 23 Dec 2026 14:56:01 +0000",
-      "categoria": "Guatemala",
-      "resumen": "También se presentó un amparo por la futura elección del colegio de abogados que busca evitar que los agremiados emitan más de un voto por persona."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Tornado mortal golpea Texas antes de Navidad: Deja un fallecido y hasta 150 viviendas dañadas",
-      "link": "https://www.prensalibre.com/internacional/tornado-mortal-golpea-texas-antes-de-navidad-deja-un-fallecido-y-hasta-150-viviendas-danadas/",
-      "fecha": "Wed, 23 Dec 2026 14:41:04 +0000",
-      "categoria": "Internacional",
-      "resumen": "Las autoridades trabajan en las zonas afectadas para brindar asistencia a los residentes, atender llamadas de emergencia y evaluar la magnitud de los daños."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "&#8220;La guerra de todo el pueblo&#8221;: cómo Cuba se ha preparado durante décadas para una operación militar de EE.UU.",
-      "link": "https://www.prensalibre.com/internacional/bbc-news-mundo-internacional/la-guerra-de-todo-el-pueblo-como-cuba-se-ha-preparado-durante-decadas-para-una-operacion-militar-de-ee-uu/",
-      "fecha": "Wed, 23 Dec 2026 14:05:30 +0000",
-      "categoria": "BBC News Mundo",
-      "resumen": "Los reportes sobre una posible operación militar de EE.UU. en Cuba se suceden en las últimas semanas. Es un escenario para el que los cubanos llevan mentalizándose por generaciones."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "¿Cuándo comienzan las clases en 2027? Mineduc publica fechas para el sector público y privado",
-      "link": "https://www.prensalibre.com/guatemala/comunitario/cuando-comienzan-las-clases-en-2027-mineduc-publica-fechas-para-el-sector-publico-y-privado/",
-      "fecha": "Wed, 23 Dec 2026 13:10:30 +0000",
-      "categoria": "Comunitario",
-      "resumen": "Mediante dos acuerdos la cartera educativa informó cuales son las principales fechas que van a regir el ciclo escolar en establecimientos públicos y privados."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "&#8220;Enfrentar a los mejores siempre te va a hacer mejorar&#8221;: Amarini Villatoro vuelve a medirse con Óscar Ramírez",
-      "link": "https://www.prensalibre.com/deportes/futbol-internacional/enfrentar-a-los-mejores-siempre-te-va-a-hacer-mejorar-amarini-villatoro-vuelve-a-medirse-con-oscar-ramirez-breaking/",
-      "fecha": "Wed, 23 Dec 2026 13:00:00 +0000",
-      "categoria": "Fútbol Internacional",
-      "resumen": "El técnico guatemalteco elogió la capacidad del \"Machillo\" para sacar lo mejor de sus jugadores. Este miércoles Cartaginés visitará a Alajuelense en la ida de la final de segunda ronda del Apertura 2026."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "&#8220;Lo primero que le dije cuando la llamé es que estaba vivo&#8221;: El guatemalteco que busca volver de la guerra en Ucrania",
-      "link": "https://www.prensalibre.com/guatemala/comunitario/carlos-gonzalez-guatemalteco-guerra-rusia-ucrania/",
-      "fecha": "Wed, 23 Dec 2026 13:00:00 +0000",
-      "categoria": "Comunitario",
-      "resumen": "Carlos Alfredo González relata a Prensa Libre cómo terminó en el Ejército ruso tras viajar por una oferta laboral y pide ayuda a la Cancillería para regresar a Guatemala."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Fusiones y adquisiciones transforman la industria azucarera de Guatemala en medio de los efectos de El Niño",
-      "link": "https://www.prensalibre.com/economia/fusiones-y-adquisiciones-transforman-la-industria-azucarera-de-guatemala-en-medio-de-los-efectos-de-el-nino/",
-      "fecha": "Wed, 23 Dec 2026 10:00:00 +0000",
-      "categoria": "Economía",
-      "resumen": "Los ingenios buscan fortalecer su competitividad internacional, mientras se prevé una reducción del 7% en la cosecha de caña y del 5% en la producción de azúcar durante la zafra 2026-2027."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "¿Cómo afecta la acumulación de perros y gatos?",
-      "link": "https://www.prensalibre.com/vida/salud-y-familia/como-afecta-la-acumulacion-de-perros-y-gatos/",
-      "fecha": "Wed, 23 Dec 2026 10:00:00 +0000",
-      "categoria": "Salud y Familia",
-      "resumen": "Amar de manera obsesiva a perros y gatos puede desencadenar maltrato hacia ellos, cuando la persona con este trastorno psiquiátrico no limita la cantidad de los que puede hacerse cargo de manera responsable ."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Cárcel de Masagua: dos empresas mexicanas y una uruguaya se interesan en construir el penal de máxima seguridad",
-      "link": "https://www.prensalibre.com/guatemala/justicia/carcel-de-masagua-dos-empresas-mexicanas-y-una-uruguaya-se-interesan-en-construir-el-penal-de-maxima-seguridad/",
-      "fecha": "Wed, 23 Dec 2026 06:12:00 +0000",
-      "categoria": "Guatemala",
-      "resumen": "Tres interesados participan en la precalificación para construir y equipar el penal de máxima seguridad de Masagua, cuya inversión se estima en Q677.8 millones."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Análisis: Falta de fondos amenaza la infraestructura vial del país para el 2027",
-      "link": "https://www.prensalibre.com/guatemala/politica/analisis-falta-de-fondos-amenaza-la-infraestructura-vial-del-pais-para-el-2027/",
-      "fecha": "Wed, 23 Dec 2026 06:12:00 +0000",
-      "categoria": "Guatemala",
-      "resumen": "El recorte del 52.8% al presupuesto de inversión de Caminos compromete la ejecución de proyectos prioritarios del Gobierno y el mantenimiento de la red vial, afirma Delfino Mendoza, experto en temas de infraestructura de Fundesa."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Aumento al salario mínimo",
-      "link": "https://www.prensalibre.com/opinion/caricatura/aumento-al-salario-minimo/",
-      "fecha": "Wed, 23 Dec 2026 06:06:00 +0000",
-      "categoria": "Caricatura",
-      "resumen": "Caricatura de Fo"
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Salario mínimo impuesto es como otro impuesto",
-      "link": "https://www.prensalibre.com/opinion/editorial/salario-minimo-impuesto-es-como-otro-impuesto/",
-      "fecha": "Wed, 23 Dec 2026 06:05:00 +0000",
-      "categoria": "Editorial",
-      "resumen": "Para pequeños comerciantes, artesanos y emprendedores, esta alza puede representar la barrera que desaliente la aspiración de formalizarse y propiciar oportunidades."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Los posibles candidatos del Partido Republicano a la Presidencia de EE. UU. aún no evidencian su total interés",
-      "link": "https://www.prensalibre.com/internacional/los-posibles-candidatos-del-partido-republicano-a-la-presidencia-de-ee-uu-aun-no-evidencian-su-total-interes/",
-      "fecha": "Wed, 23 Dec 2026 06:05:00 +0000",
-      "categoria": "Internacional",
-      "resumen": ".img_fo{\n\t\t\t\t    aspect-ratio: 16/9;\n                    width: 100%;\n                    height: auto;\n                    margin-bottom: 8px;\n                    object-fit: contain;\n\t\t\t\t}\n\t\t\t\n    .canal-whatsapp,\n    .canal-whatsapp:hover,\n    .canal-whatsapp:focus,\n    .canal-whatsapp:visited {\n        text-decoration: none !important;\n    }\n\n    .canal-whatsapp {\n        display: inline-flex;\n        align-items: center;\n        gap: 8px;\n        background: #fff;\n        border-radius: 999px;\n        padding: 6px 14px 6px 6px !important;\n        text-decoration: none;\n    }\n    .canal-wh"
     }
   ]
 }
