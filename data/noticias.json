@@ -1,7 +1,71 @@
 {
-  "actualizado": "2026-12-26T21:39:42.345Z",
+  "actualizado": "2026-12-27T01:17:58.467Z",
   "total": 99,
   "noticias": [
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Cuba denuncia amenazas contra su soberanía ante una eventual intervención militar estadounidense",
+      "link": "https://www.prensalibre.com/internacional/cuba-denuncia-amenazas-contra-su-soberania-ante-una-eventual-intervencion-militar-estadounidense/",
+      "fecha": "Sun, 27 Dec 2026 00:56:23 +0000",
+      "categoria": "Internacional",
+      "resumen": "Cuba defiende su soberanía y advierte de una posible agresión militar ante las crecientes presiones de Estados Unidos."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "“Estoy solo en la cabina”: copiloto queda incapacitado en pleno vuelo y una sobrecargo asiste al capitán en el aterrizaje en Denver",
+      "link": "https://www.prensalibre.com/internacional/estoy-solo-en-la-cabina-copiloto-queda-incapacitado-en-pleno-vuelo-y-una-sobrecargo-asiste-al-capitan-en-el-aterrizaje-en-denver/",
+      "fecha": "Sun, 27 Dec 2026 00:23:32 +0000",
+      "categoria": "Internacional",
+      "resumen": "Una sobrecargo acompañó en la cabina al capitán durante la llegada a Denver, luego de que el primer oficial sufriera una emergencia médica. El avión procedía de Boston y aterrizó sin daños."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Liga Nacional: así se han reforzado los equipos de cara al Clausura 2027",
+      "link": "https://www.prensalibre.com/deportes/futbol-nacional/liga-nacional-asi-se-han-reforzado-los-equipos-de-cara-al-clausura-2027-breaking/",
+      "fecha": "Sat, 26 Dec 2026 23:02:00 +0000",
+      "categoria": "Fútbol Nacional",
+      "resumen": "Comunicaciones y Malacateco ya anunciaron cuatro incorporaciones cada uno. Municipal, Antigua GFC, Cobán Imperial y Marquense cambiaron de entrenador."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Tragedia en Florida: Cuatro personas mueren en un ataque y otros dos menores son hospitalizados",
+      "link": "https://www.prensalibre.com/internacional/tragedia-en-florida-cuatro-personas-mueren-en-un-ataque-y-otros-dos-menores-son-hospitalizados/",
+      "fecha": "Sat, 26 Dec 2026 23:01:21 +0000",
+      "categoria": "Internacional",
+      "resumen": "El estadounidense, de 40 años, afirmó ser responsable de la muerte de varios miembros de su familia y manifestó su intención de suicidarse."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Microbús cae en una hondonada en San Juan Sacatepéquez y otros accidentes dejan dos muertos en Guatemala",
+      "link": "https://www.prensalibre.com/guatemala/sucesos/microbus-cae-en-una-hondonada-en-san-juan-sacatepequez-y-otros-accidentes-dejan-dos-muertos-en-guatemala-breaking/",
+      "fecha": "Sat, 26 Dec 2026 22:35:47 +0000",
+      "categoria": "Sucesos",
+      "resumen": "Al menos 15 personas resultaron heridas cuando un microbús cayó a una hondonada en San Juan Sacatepéquez, Guatemala."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Navidad en Guatemala: más de 2 mil 200 emergencias, ocho muertos y 96 heridos en accidentes de tránsito y hechos de violencia",
+      "link": "https://www.prensalibre.com/guatemala/justicia/navidad-en-guatemala-mas-de-2-mil-200-emergencias-ocho-muertos-y-96-heridos-en-accidentes-de-transito-y-hechos-de-violencia/",
+      "fecha": "Sat, 26 Dec 2026 21:48:46 +0000",
+      "categoria": "Guatemala",
+      "resumen": "Los tres cuerpos de bomberos compartieron el balance de las emergencias que atendieron durante las celebraciones de Nochebuena y Navidad en Guatemala."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "CC da trámite a nuevo amparo contra el Presupuesto 2027 y concede 48 horas al Congreso para responder",
+      "link": "https://www.prensalibre.com/guatemala/justicia/cc-da-tramite-a-nuevo-amparo-contra-el-presupuesto-2027-y-concede-48-horas-al-congreso-para-responder-breaking/",
+      "fecha": "Sat, 26 Dec 2026 21:44:33 +0000",
+      "categoria": "Justicia",
+      "resumen": "La CC dio trámite a un nuevo amparo contra el Presupuesto 2027 y otorgó al Congreso 48 horas para remitir los antecedentes del caso."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Excursionista cae unos 9 metros en California tras seguir una ruta sugerida por ChatGPT",
+      "link": "https://www.prensalibre.com/internacional/excursionista-cae-unos-9-metros-en-california-tras-seguir-una-ruta-sugerida-por-chatgpt/",
+      "fecha": "Sat, 26 Dec 2026 21:39:42 +0000",
+      "categoria": "Internacional",
+      "resumen": "Scott DeCordova pasó 12 días hospitalizado tras caer en Carson Peak, California. Asegura que ChatGPT le sugirió la ruta alternativa que tomó, aunque también asume su responsabilidad."
+    },
     {
       "fuente": "Prensa Libre",
       "titulo": "De “el Mayo” Zambada a “Tony Montana”, los narcos mexicanos condenados en EE. UU. en el 2026",
@@ -729,70 +793,6 @@
       "fecha": "Thu, 24 Dec 2026 06:03:00 +0000",
       "categoria": "Columnas Diarias",
       "resumen": "El proyecto de vida de cada uno debe ser respetado y valorado como corresponde, con dignidad."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Paz a los hombres de buena voluntad: un compromiso con el bien común",
-      "link": "https://www.prensalibre.com/opinion/columnasdiarias/paz-a-los-hombres-de-buena-voluntad-un-compromiso-con-el-bien-comun/",
-      "fecha": "Thu, 24 Dec 2026 06:02:00 +0000",
-      "categoria": "Columnas Diarias",
-      "resumen": "La buena voluntad exige querer el bien común en todos los planos, familiar, profesional, de los negocios y el político."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Dos problemas distintos con rasgo común",
-      "link": "https://www.prensalibre.com/opinion/columnasdiarias/dos-problemas-distintos-con-rasgo-comun/",
-      "fecha": "Thu, 24 Dec 2026 06:01:00 +0000",
-      "categoria": "Columnas Diarias",
-      "resumen": "Se transmite que violar las reglas carece de consecuencias."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Salario mínimo: efectos financieros y fiscales",
-      "link": "https://www.prensalibre.com/opinion/columnasdiarias/salario-minimo-efectos-financieros-y-fiscales/",
-      "fecha": "Thu, 24 Dec 2026 06:00:00 +0000",
-      "categoria": "Columnas Diarias",
-      "resumen": "El salario mínimo del 2027 aumenta el techo de ingresos de pequeños contribuyentes."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Navidad: regalo que nos invita a volver a lo esencial",
-      "link": "https://www.prensalibre.com/opinion/plumas-invitadas/navidad-regalo-que-nos-invita-a-volver-a-lo-esencial/",
-      "fecha": "Thu, 24 Dec 2026 06:00:00 +0000",
-      "categoria": "Plumas invitadas",
-      "resumen": "Entre recuerdos y abrazos, la Navidad nos invita a reencontrarnos con lo esencial."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Qué es la Cámara de los Lores y por qué el gobierno de Reino Unido quiere abolirla tras casi 7 siglos de historia",
-      "link": "https://www.prensalibre.com/guatemala/que-es-la-camara-de-los-lores-y-por-que-el-gobierno-de-reino-unido-quiere-abolirla-tras-casi-7-siglos-de-historia/",
-      "fecha": "Thu, 24 Dec 2026 04:43:29 +0000",
-      "categoria": "Guatemala",
-      "resumen": "Sobrevivió a una revolución y vio salir a sus aristócratas hereditarios. Ahora, la pregunta de quién debe hacer las leyes en una democracia la pone otra vez contra las cuerdas"
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Alajuelense vence 1-0 a Cartaginés con un penal de Ronaldo Cisneros en la final de ida",
-      "link": "https://www.prensalibre.com/deportes/futbol-internacional/alajuelense-vence-1-0-a-cartagines-con-un-penal-de-ronaldo-cisneros-en-la-final-de-ida-breaking/",
-      "fecha": "Thu, 24 Dec 2026 04:03:00 +0000",
-      "categoria": "Fútbol Internacional",
-      "resumen": "El mexicano Ronaldo Cisneros marcó el único gol en el Morera Soto. El equipo de Amarini Villatoro buscará remontar el sábado en el Fello Meza para seguir en la lucha por el título."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Premio a la resistencia y determinación con el Desafío Hornet",
-      "link": "https://www.prensalibre.com/economia/vida-empresarial/premio-a-la-resistencia-y-determinacion-con-el-desafio-hornet/",
-      "fecha": "Thu, 24 Dec 2026 02:40:21 +0000",
-      "categoria": "Vida Empresarial",
-      "resumen": "Centenares de asistentes fueron testigos de un reto poco convencional que mantuvo la expectativa durante varias horas, el Desafío Hornet, una dinámica que puso a prueba la resistencia, concentración y determinación de los participantes, quienes compitieron por llevarse a casa una motocicleta Honda CB125 Hornet."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "“Ni pasta dental ni remedios caseros”: Cruz Roja explica cómo actuar ante quemaduras por pólvora en Navidad",
-      "link": "https://www.prensalibre.com/guatemala/comunitario/ni-pasta-dental-ni-remedios-caseros-cruz-roja-explica-como-actuar-ante-quemaduras-por-polvora-en-navidad/",
-      "fecha": "Thu, 24 Dec 2026 02:34:05 +0000",
-      "categoria": "Comunitario",
-      "resumen": "Los niños son los más afectados por accidentes con juegos pirotécnicos durante las fiestas de fin de año. La Cruz Roja Guatemalteca explica cómo atender una quemadura, qué prácticas evitar y cuándo acudir de inmediato a un hospital."
     }
   ]
 }
