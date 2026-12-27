@@ -1,7 +1,87 @@
 {
-  "actualizado": "2026-12-27T01:17:58.467Z",
+  "actualizado": "2026-12-27T08:31:02.645Z",
   "total": 99,
   "noticias": [
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Bodas de perla",
+      "link": "https://www.prensalibre.com/opinion/caricatura/bodas-de-perla/",
+      "fecha": "Sun, 27 Dec 2026 06:06:00 +0000",
+      "categoria": "Caricatura",
+      "resumen": "Caricatura de Fo"
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Bien en acción",
+      "link": "https://www.prensalibre.com/opinion/editorial/bien-en-accion/",
+      "fecha": "Sun, 27 Dec 2026 06:05:00 +0000",
+      "categoria": "Editorial",
+      "resumen": "Se necesita solidaridad, no excusas ni juicios."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Una Cuba libre, democrática y justa",
+      "link": "https://www.prensalibre.com/opinion/columnasdiarias/una-cuba-libre-democratica-y-justa/",
+      "fecha": "Sun, 27 Dec 2026 06:04:00 +0000",
+      "categoria": "Columnas Diarias",
+      "resumen": "A la luz de lo que pueda pasar en estas semanas, el Manifiesto de la Sierra Maestra adquiere nuevamente vigencia."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "TSE: el narco fuera de la papeleta",
+      "link": "https://www.prensalibre.com/opinion/columnasdiarias/tse-el-narco-fuera-de-la-papeleta/",
+      "fecha": "Sun, 27 Dec 2026 06:03:00 +0000",
+      "categoria": "Columnas Diarias",
+      "resumen": "De cara a las elecciones de 2027, los magistrados del TSE tienen una responsabilidad histórica."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "El 2026 de los migrantes en 3,600 caracteres",
+      "link": "https://www.prensalibre.com/opinion/columnasdiarias/el-2026-de-los-migrantes-en-3600-caracteres/",
+      "fecha": "Sun, 27 Dec 2026 06:02:00 +0000",
+      "categoria": "Columnas Diarias",
+      "resumen": "En 2026, por fin Trump logró superar (por un pelo) la última cifra anual de Biden."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Hasta la visa, baby",
+      "link": "https://www.prensalibre.com/opinion/columnasdiarias/hasta-la-visa-baby/",
+      "fecha": "Sun, 27 Dec 2026 06:01:00 +0000",
+      "categoria": "Columnas Diarias",
+      "resumen": "La revocatoria o negación de visa para 20 políticos guatemaltecos es un capítulo más del prólogo a las elecciones del 2027."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "“Después de ese marcador hay poco que decir”: Amarini Villatoro tras golear 3-0 a Alajuelense",
+      "link": "https://www.prensalibre.com/deportes/futbol-internacional/despues-de-ese-marcador-hay-poco-que-decir-amarini-villatoro-tras-golear-a-alajuelense-breaking/",
+      "fecha": "Sun, 27 Dec 2026 04:38:19 +0000",
+      "categoria": "Fútbol Internacional",
+      "resumen": "El técnico guatemalteco reivindicó el trabajo del Cartaginés, destacó la fortaleza de sus dirigidos ante las adversidades y expresó su ilusión de conquistar el título en Costa Rica ante Saprissa."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "¡Revancha! Cartaginés de Amarini Villatoro golea y elimina a Alajuelense y va por el título",
+      "link": "https://www.prensalibre.com/deportes/futbol-internacional/revancha-el-cartagines-de-amarini-villatoro-golea-y-elimina-a-alajuelense-y-va-por-el-titulo-breaking/",
+      "fecha": "Sun, 27 Dec 2026 03:57:58 +0000",
+      "categoria": "Fútbol Internacional",
+      "resumen": "Cartaginés venció 3-0 a Alajuelense y, con un global de 3-1, se clasificó a la gran final del Apertura 2026, donde enfrentará a Saprissa."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "DGAC advierte de posibles retrasos en vuelos hacia EE. UU. y emite recomendaciones a los viajeros",
+      "link": "https://www.prensalibre.com/guatemala/comunitario/dgac-advierte-de-posibles-retrasos-en-vuelos-hacia-ee-uu-y-emite-recomendaciones-a-los-viajeros-breaking/",
+      "fecha": "Sun, 27 Dec 2026 03:39:38 +0000",
+      "categoria": "Comunitario",
+      "resumen": "La DGAC alerta sobre posibles retrasos en vuelos hacia Estados Unidos y recomienda a los viajeros verificar sus itinerarios."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Revive la polémica detrás del cameo de Trump en Mi probre angelito 2",
+      "link": "https://www.prensalibre.com/vida/escenario/revive-la-polemica-detras-del-cameo-de-trump-en-mi-probre-angelito-2/",
+      "fecha": "Sun, 27 Dec 2026 01:18:02 +0000",
+      "categoria": "Escenario",
+      "resumen": "Trump la eligió como su película navideña favorita y se revive el  recuerdo sobre cómo se rodó la escena y la intervención de Marla Maples, entonces novia del presidente de EE. UU."
+    },
     {
       "fuente": "Prensa Libre",
       "titulo": "Cuba denuncia amenazas contra su soberanía ante una eventual intervención militar estadounidense",
@@ -713,86 +793,6 @@
       "fecha": "Thu, 24 Dec 2026 14:21:00 +0000",
       "categoria": "Política",
       "resumen": "Aspirantes a la Presidencia de Guatemala reaccionan a las sanciones de Estados Unidos y defienden sus trayectorias y patrimonios, mientras otros aún no fijan una postura personal."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Conozca la vida y obra de Juan Diéguez Olaverri, &#8220;el cantor de los Cuchumatanes&#8221;",
-      "link": "https://www.prensalibre.com/revista-d/conozca-la-vida-y-obra-de-juan-dieguez-olaverri-el-cantor-de-los-cuchumatanes/",
-      "fecha": "Thu, 24 Dec 2026 14:00:00 +0000",
-      "categoria": "Revista D",
-      "resumen": "En el 2026 se cumplen 160 años del fallecimiento del insigne poeta y abogado Juan Diéguez Olaverri, cuyo exilio despertó en él una creciente inspiración, plasmada en prolífica poesía."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "El &#8220;divorcio del siglo&#8221; en Corea del Sur llega a su fin tras la confirmación judicial de un acuerdo de US$700 millones",
-      "link": "https://www.prensalibre.com/internacional/bbc-news-mundo-internacional/el-divorcio-del-siglo-en-corea-del-sur-llega-a-su-fin-tras-la-confirmacion-judicial-de-un-acuerdo-de-us700-millones/",
-      "fecha": "Thu, 24 Dec 2026 12:29:02 +0000",
-      "categoria": "BBC News Mundo",
-      "resumen": "El fallo pone fin a la batalla legal de nueve años que el presidente del Grupo SK mantenía con su exesposa."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Francisco de Asís, el santo que quiso recrear la primera Navidad y terminó inventando el pesebre",
-      "link": "https://www.prensalibre.com/internacional/bbc-news-mundo-internacional/francisco-de-asis-el-santo-que-quiso-recrear-la-primera-navidad-y-termino-inventando-el-pesebre/",
-      "fecha": "Thu, 24 Dec 2026 11:08:39 +0000",
-      "categoria": "BBC News Mundo",
-      "resumen": "Según los expertos, la intención del santo no era crear un adorno, sino celebrar la misa de Nochebuena de una forma distinta."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "El nacimiento ganador del concurso de Prensa Libre es una promesa de amor en Navidad que ilumina toda una cuadra en La Reformita",
-      "link": "https://www.prensalibre.com/vida/escenario/el-nacimiento-ganador-del-concurso-de-prensa-libre-es-una-promesa-de-amor-en-navidad-que-ilumina-toda-una-cuadra-en-la-reformita/",
-      "fecha": "Thu, 24 Dec 2026 10:00:00 +0000",
-      "categoria": "Escenario",
-      "resumen": "La escena de la Natividad  publicada en la portada impresa de Prensa Libre de este 24 de diciembre es de la  familia Castillo de Paz.  Conozca a los tres ganadores del 2026."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Siete datos sobre fracturas en perros y gatos que hay que saber",
-      "link": "https://www.prensalibre.com/vida/salud-y-familia/siete-datos-sobre-fracturas-en-perros-y-gatos-que-hay-que-saber/",
-      "fecha": "Thu, 24 Dec 2026 10:00:00 +0000",
-      "categoria": "Salud y Familia",
-      "resumen": "Accidentes que causen fracturas en perros y gatos siempre pueden suscitarse, pero hay medidas que pueden tomarse para evitarlos."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Sam&#8230;ta llega a Guatemala",
-      "link": "https://www.prensalibre.com/opinion/caricatura/sam-ta-llega-a-guatemala/",
-      "fecha": "Thu, 24 Dec 2026 06:06:00 +0000",
-      "categoria": "Caricatura",
-      "resumen": "Caricatura de Fo"
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Un frío viento del norte en víspera de Nochebuena",
-      "link": "https://www.prensalibre.com/opinion/editorial/un-frio-viento-del-norte-en-vispera-de-nochebuena/",
-      "fecha": "Thu, 24 Dec 2026 06:05:00 +0000",
-      "categoria": "Editorial",
-      "resumen": "El momento de lograr unas elecciones libres de la influencia del narcotráfico es ahora y no debe desaprovecharse el respaldo de Washington."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Los gobiernos europeos afirman que el peligro que representa Rusia se intensificará en 2027",
-      "link": "https://www.prensalibre.com/internacional/los-gobiernos-europeos-afirman-que-el-peligro-que-representa-rusia-se-intensificara-en-2027/",
-      "fecha": "Thu, 24 Dec 2026 06:05:00 +0000",
-      "categoria": "Internacional",
-      "resumen": "La agencia de inteligencia militar rusa ha recibido el encargo de reclutar agentes más capacitados para su guerra híbrida contra Europa."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Jesús y los fariseos",
-      "link": "https://www.prensalibre.com/opinion/columnasdiarias/jesus-y-los-fariseos/",
-      "fecha": "Thu, 24 Dec 2026 06:04:00 +0000",
-      "categoria": "Columnas Diarias",
-      "resumen": "Deseo que este año haya paz en sus corazones."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Eastwood y la libertad",
-      "link": "https://www.prensalibre.com/opinion/columnasdiarias/eastwood-y-la-libertad/",
-      "fecha": "Thu, 24 Dec 2026 06:03:00 +0000",
-      "categoria": "Columnas Diarias",
-      "resumen": "El proyecto de vida de cada uno debe ser respetado y valorado como corresponde, con dignidad."
     }
   ]
 }
