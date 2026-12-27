@@ -1,7 +1,31 @@
 {
-  "actualizado": "2026-12-27T08:31:02.645Z",
+  "actualizado": "2026-12-27T15:58:05.490Z",
   "total": 99,
   "noticias": [
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "PNC rescata a hombre de ser linchado en Cuyotenango, señalado de ofrecer láminas y becas a cambio de dinero y copias del DPI",
+      "link": "https://www.prensalibre.com/guatemala/comunitario/pnc-rescata-a-hombre-de-ser-linchado-en-cuyotenango-senalado-de-ofrecer-laminas-y-becas-a-cambio-de-dinero-y-copias-del-dpi/",
+      "fecha": "Sun, 27 Dec 2026 14:41:57 +0000",
+      "categoria": "Comunitario",
+      "resumen": "Un hombre fue retenido por unos 150 vecinos que lo señalaban de hacerse pasar por delegado del Ministerio de Desarrollo Social (Mides) para ofrecer supuestos beneficios."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Guatemala lleva 30 años sin guerra interna ¿Qué país dejaron los Acuerdos de Paz?",
+      "link": "https://www.prensalibre.com/guatemala/comunitario/30-anos-acuerdos-de-paz-guatemala/",
+      "fecha": "Sun, 27 Dec 2026 11:00:00 +0000",
+      "categoria": "Comunitario",
+      "resumen": "Tres décadas después de la firma de la paz, un balance del retorno de familias refugiadas, las nuevas instituciones, el Pacto Fiscal y las reformas pendientes."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "La curiosa prisión en Alemania sin rejas ni muros donde una familia convive con jóvenes delincuentes",
+      "link": "https://www.prensalibre.com/internacional/bbc-news-mundo-internacional/la-curiosa-prision-en-alemania-sin-rejas-ni-muros-donde-una-familia-convive-con-jovenes-delincuentes/",
+      "fecha": "Sun, 27 Dec 2026 10:47:59 +0000",
+      "categoria": "BBC News Mundo",
+      "resumen": "Un proyecto familiar que apuesta por dar una segunda oportunidad y creer en el prójimo. Pero que también tiene sus desafíos."
+    },
     {
       "fuente": "Prensa Libre",
       "titulo": "Bodas de perla",
@@ -769,30 +793,6 @@
       "fecha": "Thu, 24 Dec 2026 16:04:18 +0000",
       "categoria": "Deporte Nacional",
       "resumen": "Entre recuerdos de infancia, medallas y nuevos desafíos, el gimnasta comparte una reflexión sobre la importancia de la familia y la perseverancia."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "&#8220;No lo puedo condenar por un error&#8221;: Amarini Villatoro respalda a Kevin Briceño tras la derrota",
-      "link": "https://www.prensalibre.com/deportes/futbol-internacional/no-lo-puedo-condenar-por-un-error-amarini-villatoro-respalda-a-kevin-briceno-tras-la-derrota-breaking/",
-      "fecha": "Thu, 24 Dec 2026 15:14:00 +0000",
-      "categoria": "Fútbol Internacional",
-      "resumen": "El técnico guatemalteco reconoció errores de concentración y falta de contundencia en el 1-0 ante Alajuelense. Cartaginés buscará remontar el sábado en el Fello Meza."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Viviana Aroche: una Navidad entre entrenamientos, familia y el mejor año de su carrera",
-      "link": "https://www.prensalibre.com/deportes/deporte-nacional/viviana-aroche-una-navidad-entre-entrenamientos-familia-y-el-mejor-ano-de-su-carrera/",
-      "fecha": "Thu, 24 Dec 2026 14:33:09 +0000",
-      "categoria": "Deporte Nacional",
-      "resumen": "Tras una temporada de récords y triunfos históricos, la fondista guatemalteca comparte cómo vive las fiestas de fin de año sin abandonar la disciplina que la ha llevado al éxito."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Políticos sancionados por EE. UU. emiten pronunciamientos entre preocupación y rechazo ante señalamientos",
-      "link": "https://www.prensalibre.com/guatemala/politica/sanciones-de-ee-uu-agitan-el-escenario-electoral-y-provocan-reacciones-entre-los-aspirantes-a-la-presidencia-breaking/",
-      "fecha": "Thu, 24 Dec 2026 14:21:00 +0000",
-      "categoria": "Política",
-      "resumen": "Aspirantes a la Presidencia de Guatemala reaccionan a las sanciones de Estados Unidos y defienden sus trayectorias y patrimonios, mientras otros aún no fijan una postura personal."
     }
   ]
 }
