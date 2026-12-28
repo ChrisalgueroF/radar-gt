@@ -1,7 +1,247 @@
 {
-  "actualizado": "2026-12-28T07:53:23.680Z",
+  "actualizado": "2026-12-28T18:48:03.416Z",
   "total": 99,
   "noticias": [
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Aventura al aire libre: tres destinos para disfrutar de miradores, senderismo y naturaleza",
+      "link": "https://www.prensalibre.com/vida/salud-y-familia/aventura-al-aire-libre-tres-destinos-para-disfrutar-de-miradores-senderismo-y-naturaleza/",
+      "fecha": "Mon, 28 Dec 2026 18:15:34 +0000",
+      "categoria": "Salud y Familia",
+      "resumen": "Cada descanso es una oportunidad para descubrir destinos rodeados de naturaleza y disfrutar de momentos especiales con amigos y familiares. Conozca algunos lugares que puede visitar."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Por qué es tan significativo el ataque de EE.UU. a Cuba más allá de los objetivos militares",
+      "link": "https://www.prensalibre.com/internacional/bbc-news-mundo-internacional/por-que-es-tan-significativo-el-ataque-de-ee-uu-a-cuba-mas-alla-de-los-objetivos-militares/",
+      "fecha": "Mon, 28 Dec 2026 18:14:28 +0000",
+      "categoria": "BBC News Mundo",
+      "resumen": "La acción anunciada por Trump es trascendente desde el punto de vista político e histórico, aunque sus consecuencias son inciertas."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Arévalo advierte que ataque de EE. UU. contra Cuba constituye un precedente peligroso para la paz regional",
+      "link": "https://www.prensalibre.com/guatemala/politica/arevalo-advierte-que-ataque-de-ee-uu-contra-cuba-constituye-un-precedente-peligroso-para-la-paz-regional-breaking/",
+      "fecha": "Mon, 28 Dec 2026 17:37:27 +0000",
+      "categoria": "Política",
+      "resumen": "El presidente de Guatemala, Bernardo Arévalo, se pronuncia sobre el ataque de Estados Unidos contra Cuba y llama a las partes a evitar una escalada de la crisis."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "La Cuba que dejó atrás y a la que sueña regresar: el testimonio de un periodista tras el ataque de Estados Unidos a la isla",
+      "link": "https://www.prensalibre.com/internacional/la-cuba-que-dejo-atras-y-a-la-que-suena-regresar-el-testimonio-de-un-periodista-tras-el-ataque-de-estados-unidos-a-la-isla/",
+      "fecha": "Mon, 28 Dec 2026 17:22:00 +0000",
+      "categoria": "Internacional",
+      "resumen": "Entre el temor por su familia y el sueño de regresar a su país, un periodista cubano revela cómo se vive en la isla y qué espera ahora."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Selección de Guatemala: del 0-7 ante Argelia al 6-0 frente a El Salvador, así fue el 2026 de la Bicolor",
+      "link": "https://www.prensalibre.com/deportes/futbol-nacional/seleccion-de-guatemala-del-0-7-ante-argelia-al-6-0-frente-a-el-salvador-asi-fue-el-2026-de-la-bicolor/",
+      "fecha": "Mon, 28 Dec 2026 17:10:36 +0000",
+      "categoria": "Fútbol Nacional",
+      "resumen": "Guatemala cierra el 2026 entre avances históricos, duras derrotas y cuestionamientos al proceso de Luis Fernando Tena."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Minex confirma que más de 45 guatemaltecos viven en Cuba, y que no hay afectados por el ataque de Estados Unidos a la isla",
+      "link": "https://www.prensalibre.com/guatemala/comunitario/minex-confirma-que-mas-de-45-guatemaltecos-viven-en-cuba-y-que-no-hay-afectados-por-el-ataque-de-estados-unidos-a-la-isla/",
+      "fecha": "Mon, 28 Dec 2026 17:00:48 +0000",
+      "categoria": "Comunitario",
+      "resumen": "El Ministerio de Relaciones Exteriores da seguimiento a la situación de los guatemaltecos que residen en Cuba tras la ofensiva militar de Estados Unidos contra la isla."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Así reaccionaron los mercados tras los ataques de Estados Unidos contra Cuba",
+      "link": "https://www.prensalibre.com/economia/asi-reaccionaron-los-mercados-tras-los-ataques-de-estados-unidos-contra-cuba/",
+      "fecha": "Mon, 28 Dec 2026 17:00:00 +0000",
+      "categoria": "Economía",
+      "resumen": "Wall Street abrió en rojo este lunes y su principal indicador, el Dow Jones de Industriales, restaba un 0.35% después de que Estados Unidos lanzara una ofensiva militar contra Cuba."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Guatemala expresa preocupación por ataque de EE. UU. a Cuba y llama al diálogo",
+      "link": "https://www.prensalibre.com/guatemala/politica/gobierno-de-guatemala-sigue-de-cerca-la-situacion-en-cuba-tras-ataque-de-ee-uu-breaking/",
+      "fecha": "Mon, 28 Dec 2026 16:53:00 +0000",
+      "categoria": "Política",
+      "resumen": "Guatemala expresó preocupación por el ataque de EE. UU. a Cuba, llamó al diálogo y pidió evitar una escalada que amenace la paz regional."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "¿Quiénes ganaron los premios de LaLiga 2025-2026 en los Globe Soccer Awards?",
+      "link": "https://www.prensalibre.com/deportes/futbol-internacional/quienes-ganaron-los-premios-de-laliga-2025-2026-en-los-globe-soccer-awards/",
+      "fecha": "Mon, 28 Dec 2026 16:49:00 +0000",
+      "categoria": "Deportes",
+      "resumen": "Barcelona y Real Madrid coparon los premios de LaLiga 2025-2026, entregados este lunes en Dubái durante los Globe Soccer Awards."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Playas en Guatemala: Tres destinos ideales para explorar y descansar",
+      "link": "https://www.prensalibre.com/vida/salud-y-familia/playas-en-guatemala-tres-destinos-ideales-para-explorar-y-descansar/",
+      "fecha": "Mon, 28 Dec 2026 16:31:29 +0000",
+      "categoria": "Salud y Familia",
+      "resumen": "Caminar sobre la arena y disfrutar de la brisa son algunas de las actividades que se pueden realizar en destinos privilegiados de Guatemala, ideales para conocer en este cierre del año."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Petróleo de Texas se queda en US$81 tras decir Trump que no busca más ataques en Cuba",
+      "link": "https://www.prensalibre.com/economia/petroleo-de-texas-se-queda-en-us81-tras-decir-trump-que-no-busca-mas-ataques-en-cuba/",
+      "fecha": "Mon, 28 Dec 2026 16:13:49 +0000",
+      "categoria": "Economía",
+      "resumen": "El petróleo intermedio de Texas (WTI, en inglés) se mantuvo este lunes en los US$81 el barril después de que el presidente de Estados Unidos, Donald Trump, asegurara que no busca más ataques contra Cuba tras lanzar una ofensiva en La Habana."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Bahía de Cochinos, una de las crisis históricas entre Estados Unidos y Cuba",
+      "link": "https://www.prensalibre.com/internacional/bahia-de-cochinos-una-de-las-crisis-historicas-entre-estados-unidos-y-cuba/",
+      "fecha": "Mon, 28 Dec 2026 16:12:03 +0000",
+      "categoria": "Internacional",
+      "resumen": "El ataque de este lunes contra instalaciones militares es el primero que lanza EE. UU. contra suelo cubano desde el fracasado desembarco de Bahía de Cochinos, en abril de 1961."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Las imágenes de la destrucción causada por el bombardeo de EE.UU. en Cuba",
+      "link": "https://www.prensalibre.com/internacional/bbc-news-mundo-internacional/las-imagenes-de-la-destruccion-causada-por-el-bombardeo-de-ee-uu-en-cuba/",
+      "fecha": "Mon, 28 Dec 2026 15:41:03 +0000",
+      "categoria": "BBC News Mundo",
+      "resumen": "Trump alega que su gobierno buscaba destruir un arsenal de drones y misiles cubanos que podía ser usado en su contra, algo que la isla niega."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Latinoamérica se divide por ataque de EE. UU. contra Cuba",
+      "link": "https://www.prensalibre.com/internacional/latinoamerica-se-divide-por-ataque-de-ee-uu-contra-cuba/",
+      "fecha": "Mon, 28 Dec 2026 15:06:05 +0000",
+      "categoria": "Internacional",
+      "resumen": "Mientras unos países de la región aplauden las acciones de Washington en la isla, otros expresan su preocupación por las consecuencias de la ofensiva."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "A 30 años de la firma de la paz, Impunity Watch plantea cinco acciones para retomar la agenda",
+      "link": "https://www.prensalibre.com/guatemala/politica/a-30-anos-de-la-firma-de-la-paz-impunity-watch-plantea-cinco-acciones-para-retomar-la-agenda/",
+      "fecha": "Mon, 28 Dec 2026 14:00:00 +0000",
+      "categoria": "Guatemala",
+      "resumen": "La creación de una secretaría, una comisión multisectorial y el retorno del acompañamiento internacional figuran entre las propuestas para retomar la agenda de la paz."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "&#8220;Se veía el humo y la parte naranja oscura, como la candela&#8221;: los testimonios de los cubanos que presenciaron el ataque de EE.UU.",
+      "link": "https://www.prensalibre.com/internacional/bbc-news-mundo-internacional/se-veia-el-humo-y-la-parte-naranja-oscura-como-la-candela-los-testimonios-de-los-cubanos-que-presenciaron-el-ataque-de-ee-uu/",
+      "fecha": "Mon, 28 Dec 2026 12:34:26 +0000",
+      "categoria": "BBC News Mundo",
+      "resumen": "Varios testigos relataron el momento en que descubrieron que la isla estaba bajo ataque al escuchar el sonido de las explosiones."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Cuba asegura estar preparada para el combate y lanza advertencia tras ataque de EE. UU.",
+      "link": "https://www.prensalibre.com/internacional/cuba-asegura-estar-preparada-para-el-combate-y-lanza-advertencia-tras-ataque-de-ee-uu-breaking/",
+      "fecha": "Mon, 28 Dec 2026 12:09:59 +0000",
+      "categoria": "Internacional",
+      "resumen": "Presidente de Cuba afirma que las fuerzas armadas están listas para “repeler cualquier agresión” tras el ataque de EE. UU."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Por qué EE.UU. atacó a Cuba ahora y otras 3 preguntas clave sobre la operación militar contra la isla",
+      "link": "https://www.prensalibre.com/internacional/bbc-news-mundo-internacional/por-que-ee-uu-ataco-a-cuba-ahora-y-otras-3-preguntas-clave-sobre-la-operacion-militar-contra-la-isla/",
+      "fecha": "Mon, 28 Dec 2026 11:45:50 +0000",
+      "categoria": "BBC News Mundo",
+      "resumen": "Tras meses de tensiones, que se intensificaron en los últimos días, Washington lanzó una serie de bombardeos contra instalaciones militares de la isla caribeña."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "EN VIVO: Cuba solicita reunión de emergencia de la ONU tras ataque de EE. UU. contra La Habana",
+      "link": "https://www.prensalibre.com/internacional/en-vivo-ataque-de-ee-uu-contra-cuba-trump-afirma-que-ofensiva-es-para-eliminar-programa-de-drones-y-misiles-ofensivos-breaking/",
+      "fecha": "Mon, 28 Dec 2026 10:16:18 +0000",
+      "categoria": "Internacional",
+      "resumen": "Cuba pidió una reunión de emergencia del Consejo de Seguridad de la ONU tras denunciar un ataque de Estados Unidos contra La Habana."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "&#8220;Esta agresión viola el derecho internacional&#8221;: el gobierno de Cuba condena el ataque de Estados Unidos contra la isla",
+      "link": "https://www.prensalibre.com/guatemala/esta-agresion-viola-el-derecho-internacional-el-gobierno-de-cuba-condena-el-ataque-de-estados-unidos-contra-la-isla/",
+      "fecha": "Mon, 28 Dec 2026 10:13:05 +0000",
+      "categoria": "Guatemala",
+      "resumen": "El presidente de Estados Unidos, Donald Trump, afirmó que el \"ataque de precisión\" destruyó \"la instalación militar y el astillero naval en el puerto de La Habana\"."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Ataque de EE. UU. contra Cuba: vehículos policiales y de bomberos se desplazan por el puerto de La Habana",
+      "link": "https://www.prensalibre.com/guatemala/ataque-de-ee-uu-contra-cuba-vehiculos-policiales-y-de-bomberos-se-desplazan-por-el-puerto-de-la-habana-breaking/",
+      "fecha": "Mon, 28 Dec 2026 10:05:36 +0000",
+      "categoria": "Guatemala",
+      "resumen": "Vehículos policiales y de salvamento cubano se desplazan   hasta el astillero de Casablanca (puerto de La Habana), zona cercana al lugar donde Estados Unidos había ordenado un ataque."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Ataque de EE.UU. contra Cuba no tiene precedentes desde el momento más álgido de la Guerra Fría",
+      "link": "https://www.prensalibre.com/internacional/bbc-news-mundo-internacional/analisis-de-la-bbc-el-ataque-de-ee-uu-contra-cuba-no-tiene-precedentes-desde-el-momento-mas-algido-de-la-guerra-fria-breaking/",
+      "fecha": "Mon, 28 Dec 2026 10:02:15 +0000",
+      "categoria": "BBC News Mundo",
+      "resumen": "Tras una escalada de las tensiones entre Cuba y Estados Unidos, y pocos días después de que el presidente estadounidense anunciara que tenía previsto emprender una acción militar contra la isla en las próximas semanas, EE.UU. lanzó un \"ataque de precisión\" contra territorio cubano.\nLa operación, anunciada por Trump en su red Truth Social, comenzó el lunes a las 02:00 EST (07:00 GMT) y alcanzó cuatro instalaciones militares, según informaron funcionarios estadounidenses a CBS News, socio de la BBC en EE.UU.\nEE.UU. lanzó un \"ataque de precisión contra Cuba para eliminar su programa ofensivo de d"
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Seis ministerios no alcanzan el 90% de ejecución presupuestaria a pocos días de concluir el 2026",
+      "link": "https://www.prensalibre.com/guatemala/politica/seis-ministerios-no-alcanzan-el-90-de-ejecucion-presupuestaria-a-pocos-dias-de-concluir-el-2026/",
+      "fecha": "Mon, 28 Dec 2026 10:01:00 +0000",
+      "categoria": "Guatemala",
+      "resumen": "El Gobierno tiene pendientes de ejecutar más de Q19 mil millones, mientras el Ministerio de Comunicaciones registra el porcentaje de ejecución más bajo de los 14 ministerios."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Turismo en Guatemala: visitas crecen, pero no al ritmo que se espera",
+      "link": "https://www.prensalibre.com/economia/turismo-en-guatemala-visitas-crecen-pero-no-al-ritmo-que-se-espera/",
+      "fecha": "Mon, 28 Dec 2026 10:00:00 +0000",
+      "categoria": "Economía",
+      "resumen": "Guatemala alcanzaría un nuevo récord de visitantes extranjeros pese a crecer menos de los previsto para el 2026.  Mientras el Inguat no identifica indicios de que las recientes advertencias de seguridad afecten la llegada de visitantes estadounidenses, la Cámara de Turismo reporta cancelaciones de reservas, principalmente vinculadas con viajes de negocios."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Narcotráfico, extradiciones y condenas: los círculos cercanos de los 20 políticos a quienes EE. UU. revocó o negó la visa",
+      "link": "https://www.prensalibre.com/guatemala/justicia/narcotrafico-extradiciones-y-condenas-los-circulos-cercanos-de-los-20-politicos-a-quienes-ee-uu-revoco-o-nego-la-visa/",
+      "fecha": "Mon, 28 Dec 2026 10:00:00 +0000",
+      "categoria": "Guatemala",
+      "resumen": "Entre los familiares de los políticos a quienes EE. UU. revocó o negó la visa figuran personas condenadas por narcotráfico y lavado de dinero en EE. UU. y Guatemala"
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Bien Hecho 2026: Un descubrimiento arqueológico en Xultún permitió identificar al autor de una antigua fórmula matemática maya",
+      "link": "https://www.prensalibre.com/vida/ciencia/bien-hecho-2026-un-descubrimiento-arqueologico-en-xultun-permitio-identificar-al-autor-de-una-antigua-formula-matematica-maya/",
+      "fecha": "Mon, 28 Dec 2026 10:00:00 +0000",
+      "categoria": "Ciencia",
+      "resumen": "El hallazgo de una estructura en el sitio arqueológico San Bartolo-Xultún permitió a los investigadores identificar, por primera vez, la autoría de un matemático-astrónomo maya del período Clásico Tardío."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Qué se sabe sobre el ataque de &#8220;precisión&#8221; que EE.UU. lanzó contra Cuba",
+      "link": "https://www.prensalibre.com/internacional/bbc-news-mundo-internacional/que-se-sabe-sobre-el-ataque-de-precision-que-ee-uu-lanzo-contra-cuba/",
+      "fecha": "Mon, 28 Dec 2026 09:49:20 +0000",
+      "categoria": "BBC News Mundo",
+      "resumen": "El ataque de EE.UU. contra Cuba ocurre tras semanas de tensión entre ambos países y la movilización de equipos, personal y naves militares estadounidenses."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Análisis de la BBC: &#8220;Nada de esta magnitud había ocurrido desde la invasión de Bahía de Cochinos en 1961&#8221;",
+      "link": "https://www.prensalibre.com/internacional/bbc-news-mundo-internacional/analisis-de-la-bbc-el-ataque-de-ee-uu-contra-cuba-no-tiene-precedentes-desde-el-momento-mas-algido-de-la-guerra-fria-2/",
+      "fecha": "Mon, 28 Dec 2026 09:48:50 +0000",
+      "categoria": "BBC News Mundo",
+      "resumen": "\"Ha habido momentos de tensión y escaramuzas entre ambos viejos enemigos desde que la Revolución cubana llegó al poder en 1959. Pero nada de esta magnitud desde la invasión de Bahía de Cochinos en 1961\", comenta el corresponsal de la BBC en La Habana Will Grant."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "El Gobierno de La Habana exige &#8220;respeto a la soberanía cubana&#8221; tras el ataque de EEUU",
+      "link": "https://www.prensalibre.com/internacional/el-gobierno-de-la-habana-exige-respeto-a-la-soberania-cubana-tras-el-ataque-de-eeuu-breaking/",
+      "fecha": "Mon, 28 Dec 2026 09:33:04 +0000",
+      "categoria": "Internacional",
+      "resumen": "El Ministerio de Comunicaciones de Cuba exigió este lunes en la red social X &#8220;respeto a la soberanía cubana&#8221; tras el ataque de EE.UU. a supuestas instalaciones militares en la isla, una acción que calificó de &#8220;agresión&#8221; que &#8220;viola el derecho internacional&#8221;.\nEl presidente de Estados Unidos, Donald Trump, anunció horas antes que el Ejército de su país había lanzado un &#8220;ataque de precisión&#8221; contra Cuba para eliminar su &#8220;programa de drones y misiles ofensivos&#8221;, en una operación que, según informó, destruyó instalaciones militares cubanas "
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "EE. UU. lanza &#8220;ataque de precisión&#8221; contra Cuba y advierte de golpes &#8220;más severos&#8221;",
+      "link": "https://www.prensalibre.com/internacional/trump-anuncia-ataque-de-precision-contra-cuba-y-advierte-de-golpes-mas-severos-breaking/",
+      "fecha": "Mon, 28 Dec 2026 09:20:09 +0000",
+      "categoria": "Internacional",
+      "resumen": "El presidente de Estados Unidos, Donald Trump, anunció este lunes que el Ejército de su país lanzó un &#8220;ataque de precisión&#8221; contra Cuba para eliminar su &#8220;programa de drones y misiles ofensivos&#8221; y advirtió sobre un golpe &#8220;mucho más contundente&#8221; si La Habana responde a la ofensiva.\nTrump aseguró en su red Truth Social que el ataque &#8220;completamente exitoso&#8221; de EE.UU. fue dirigido contra las infraestructuras donde el Gobierno cubano &#8220;ha estado construyendo, ensamblando y probando diversos drones de ataque, tanto anfibios como aéreos, que podrían"
+    },
     {
       "fuente": "Prensa Libre",
       "titulo": "Día de los Inocentes",
@@ -553,246 +793,6 @@
       "fecha": "Sat, 26 Dec 2026 06:25:00 +0000",
       "categoria": "Guatemala",
       "resumen": "Más de Q7 mil 410 millones tienen pendientes de ejecutar los Codedes, mientras analistas cuestionan el incremento de las asignaciones y la calidad del gasto público."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Tras dos intentos fallidos, Gobernación busca comprar 10 escáneres para cárceles por más de Q24 millones",
-      "link": "https://www.prensalibre.com/guatemala/justicia/tras-dos-intentos-fallidos-gobernacion-busca-comprar-10-escaneres-para-carceles-por-mas-de-q24-millones/",
-      "fecha": "Sat, 26 Dec 2026 06:16:00 +0000",
-      "categoria": "Guatemala",
-      "resumen": "En el 2024 y el 2025, Gobernación buscó comprar 20 escáneres para cárceles. En el 2025, la oferta más baja fue de Q35.7 millones y ahora es de Q24.7 millones por 10."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Estadio Doroteo Guamuch Flores: CGC desconoce avances de tres denuncias presentadas ante el MP",
-      "link": "https://www.prensalibre.com/guatemala/estadio-doroteo-guamuch-flores-cgc-desconoce-avances-de-tres-denuncias-presentadas-ante-el-mp-2/",
-      "fecha": "Sat, 26 Dec 2026 06:12:00 +0000",
-      "categoria": "Guatemala",
-      "resumen": "La Contraloría General de Cuentas ha presentado tres denuncias por anomalías detectadas en el remozamiento del recinto deportivo, pero asegura que el Ministerio Público no le ha notificado avances en las investigaciones."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Elecciones del 2027 pueden marcar el rumbo de la relación entre Guatemala y EE. UU.",
-      "link": "https://www.prensalibre.com/guatemala/politica/elecciones-del-2027-pueden-marcar-el-rumbo-de-la-relacion-entre-guatemala-y-ee-uu/",
-      "fecha": "Sat, 26 Dec 2026 06:12:00 +0000",
-      "categoria": "Guatemala",
-      "resumen": "La cooperación militar con Estados Unidos continúe en el 2027, pero el resultado del proceso electoral que se realizará el próximo definirá si se abre espacio para el diálogo político con el país vecino asegura el exvicecanciller Luis Fernando Andrade Falla."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "La mano de Dios",
-      "link": "https://www.prensalibre.com/opinion/caricatura/la-mano-de-dios-2/",
-      "fecha": "Sat, 26 Dec 2026 06:07:00 +0000",
-      "categoria": "Caricatura",
-      "resumen": "Caricaturas de Fo"
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "A 30 años de la firma de los acuerdos de paz",
-      "link": "https://www.prensalibre.com/opinion/editorial/a-30-anos-de-la-firma-de-los-acuerdos-de-paz/",
-      "fecha": "Sat, 26 Dec 2026 06:06:00 +0000",
-      "categoria": "Editorial",
-      "resumen": "El reciente anuncio de sanciones de Estados Unidos contra 20 políticos vuelve a poner en evidencia este conflicto de intereses armados en las sombras."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Si evalúo mis acciones, fácilmente mejorarán",
-      "link": "https://www.prensalibre.com/opinion/columnasdiarias/si-evaluo-mis-acciones-facilmente-mejoraran/",
-      "fecha": "Sat, 26 Dec 2026 06:05:00 +0000",
-      "categoria": "Columnas Diarias",
-      "resumen": "La evidencia de poder avanzar se manifiesta en la habilidad de una sana evaluación."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "La Casa Blanca abre un canal de comunicación secreto con los demócratas mientras Trump se enfrenta a una nueva realidad",
-      "link": "https://www.prensalibre.com/internacional/la-casa-blanca-abre-un-canal-de-comunicacion-secreto-con-los-democratas-mientras-trump-se-enfrenta-a-una-nueva-realidad/",
-      "fecha": "Sat, 26 Dec 2026 06:05:00 +0000",
-      "categoria": "Internacional",
-      "resumen": "Por ahora, el canal de comunicación es secreto y se propone discutir temas vitales, como los precios de las medicinas."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Hogares que acogen la promesa",
-      "link": "https://www.prensalibre.com/opinion/columnasdiarias/hogares-que-acogen-la-promesa/",
-      "fecha": "Sat, 26 Dec 2026 06:04:00 +0000",
-      "categoria": "Columnas Diarias",
-      "resumen": "En la familia de Nazaret, la ternura se vuelve profecía y la fe sostiene la esperanza."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Navidad: mucho más que un nacimiento",
-      "link": "https://www.prensalibre.com/opinion/columnasdiarias/navidad-mucho-mas-que-un-nacimiento/",
-      "fecha": "Sat, 26 Dec 2026 06:03:00 +0000",
-      "categoria": "Columnas Diarias",
-      "resumen": "Jesús demostró, mediante su vida y sus obras, el poder del amor."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "El Nacimiento en la plaza Belén",
-      "link": "https://www.prensalibre.com/opinion/columnasdiarias/el-nacimiento-en-la-plaza-belen/",
-      "fecha": "Sat, 26 Dec 2026 06:02:00 +0000",
-      "categoria": "Columnas Diarias",
-      "resumen": "Escena de un inusual Nacimiento, en donde el artesano plasmó merecido homenaje al Hermano Pedro."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "El deporte y la formación de carácter",
-      "link": "https://www.prensalibre.com/opinion/plumas-invitadas/el-deporte-y-la-formacion-de-caracter/",
-      "fecha": "Sat, 26 Dec 2026 06:01:00 +0000",
-      "categoria": "Plumas invitadas",
-      "resumen": "En una cancha, un niño aprende que el talento sin disciplina es insuficiente."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "6 factores que explican el sorpresivo y espectacular colapso de la Unión Soviética hace 35 años (y su impacto hasta nuestros días)",
-      "link": "https://www.prensalibre.com/internacional/bbc-news-mundo-internacional/6-factores-que-explican-el-sorpresivo-y-espectacular-colapso-de-la-union-sovietica-hace-35-anos-y-su-impacto-hasta-nuestros-dias/",
-      "fecha": "Sat, 26 Dec 2026 04:59:32 +0000",
-      "categoria": "BBC News Mundo",
-      "resumen": "La Unión de Repúblicas Socialistas Soviéticas (URSS) era un enorme y poderoso Estado integrado por 15 repúblicas, que llegó a tener una enorme influencia política, económica y tecnológica. ¿Cómo se explica su disolución tan rápida e inesperada, que se oficializó en la Navidad de 1991?"
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "China advierte de un caos económico mundial por la ley estadounidense sobre chips",
-      "link": "https://www.prensalibre.com/economia/bbc-news-mundo-economia/china-advierte-de-un-caos-economico-mundial-por-la-ley-estadounidense-sobre-chips/",
-      "fecha": "Sat, 26 Dec 2026 02:31:05 +0000",
-      "categoria": "BBC News Mundo",
-      "resumen": "Trump ha reconocido que la legislación \"probablemente provocaría una guerra comercial a gran escala, y algo peor\"."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Guatemalteco muerto en metro de Nueva York: autopsia determina que fue homicidio",
-      "link": "https://www.prensalibre.com/guatemala/migrantes/guatemalteco-muerto-en-metro-de-nueva-york-autopsia-determina-que-fue-homicidio/",
-      "fecha": "Sat, 26 Dec 2026 01:00:00 +0000",
-      "categoria": "Guatemala",
-      "resumen": "El migrante de Los Amates, Izabal, alcanzó a subir a un tren tras ser golpeado y luego se desplomó en Manhattan. Murió al día siguiente en el hospital Bellevue."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Boxing Day 2026: el City visita al Newcastle y el United llega último a la jornada navideña",
-      "link": "https://www.prensalibre.com/deportes/futbol-internacional/boxing-day-2026-el-city-visita-al-newcastle-y-el-united-llega-ultimo-a-la-jornada-navidena-breaking/",
-      "fecha": "Fri, 25 Dec 2026 22:09:00 +0000",
-      "categoria": "Fútbol Internacional",
-      "resumen": "La Premier League tendrá siete partidos este sábado 26 de diciembre. El Manchester City intentará recortar la distancia con el líder Arsenal, mientras que el United recibirá al Nottingham Forest."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Familia guatemalteca figura entre los 13 fallecidos en accidente de tránsito en Chiapas, México",
-      "link": "https://www.prensalibre.com/guatemala/comunitario/accidente-de-transito-en-chiapas-deja-13-fallecidos-entre-ellos-una-familia-guatemalteca/",
-      "fecha": "Fri, 25 Dec 2026 22:08:26 +0000",
-      "categoria": "Comunitario",
-      "resumen": "Las autoridades mexicanas investigan las causas del accidente de tránsito en el que murieron cinco guatemaltecos en un municipio fronterizo con Guatemala."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Latinos mueren tras el derrumbe de una bodega en Texas: Consulado brinda apoyo a sus familias",
-      "link": "https://www.prensalibre.com/internacional/latinos-mueren-tras-el-derrumbe-de-una-bodega-en-texas-consulado-brinda-apoyo-a-sus-familias/",
-      "fecha": "Fri, 25 Dec 2026 22:02:34 +0000",
-      "categoria": "Internacional",
-      "resumen": "Las autoridades locales señalaron que se requiere maquinaria especializada para recuperar los cuerpos de las tres víctimas de entre los escombros."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Al menos nueve personas muertas entre ataques armados, accidentes y hallazgos de cuerpos",
-      "link": "https://www.prensalibre.com/guatemala/al-menos-nueve-personas-muertas-entre-ataques-armados-accidentes-y-hallazgos-de-cuerpos/",
-      "fecha": "Fri, 25 Dec 2026 21:08:57 +0000",
-      "categoria": "Guatemala",
-      "resumen": "Ataques armados, accidentes mortales, un ahogamiento en el lago de Atitlán y el hallazgo de varios cuerpos marcan las celebraciones de Nochebuena y Navidad en distintos puntos de Guatemala."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "China cuestiona acuerdos comerciales entre EE. UU. y otros países, entre estos Guatemala",
-      "link": "https://www.prensalibre.com/economia/china-cuestiona-acuerdos-comerciales-entre-ee-uu-y-otros-paises-entre-estos-guatemala/",
-      "fecha": "Fri, 25 Dec 2026 20:28:31 +0000",
-      "categoria": "Economía",
-      "resumen": "China señala riesgos de los acuerdos comerciales bilaterales impulsados por Washington con diferentes países o regiones. Guatemala y Estados Unidos han defendido durante el 2025 y el 2026 el acuerdo de comercio recíproco firmado entre ambos países como una oportunidad para consolidar su relación económica y comercial."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Comunicaciones ficha a Jafet Soriano para el Clausura 2027",
-      "link": "https://www.prensalibre.com/deportes/futbol-nacional/comunicaciones-ficha-a-jafet-soriano-para-el-clausura-2027-breaking/",
-      "fecha": "Fri, 25 Dec 2026 20:15:00 +0000",
-      "categoria": "Fútbol Nacional",
-      "resumen": "El defensor guatemalteco regresa a la Liga Nacional tras su paso por Alianza FC de El Salvador para reforzar al conjunto crema para el próximo torneo."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "California pone fin al matrimonio infantil: Ley impedirá que menores de 18 años puedan casarse",
-      "link": "https://www.prensalibre.com/internacional/california-pone-fin-al-matrimonio-infantil-ley-impedira-que-menores-de-18-anos-puedan-casarse/",
-      "fecha": "Fri, 25 Dec 2026 19:52:33 +0000",
-      "categoria": "Internacional",
-      "resumen": "California no establecía una edad mínima para contraer matrimonio, por lo que los menores podían casarse con el consentimiento de sus padres."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Así felicitó el papa León XIV la Navidad en diez idiomas: Su mensaje sobre los desafíos de la IA",
-      "link": "https://www.prensalibre.com/internacional/asi-felicito-el-papa-leon-xiv-la-navidad-en-diez-idiomas-su-mensaje-sobre-los-desafios-de-la-ia/",
-      "fecha": "Fri, 25 Dec 2026 18:37:56 +0000",
-      "categoria": "Internacional",
-      "resumen": "El papa León XIV expresó sus felicitaciones navideñas en diez idiomas, manifestó su preocupación por los conflictos e hizo un llamado de atención sobre la IA."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Calidad del aire en Ciudad de Guatemala llegó a niveles &#8220;peligrosos&#8221; tras la Nochebuena",
-      "link": "https://www.prensalibre.com/guatemala/comunitario/calidad-del-aire-en-ciudad-de-guatemala-llego-a-niveles-peligrosos-tras-la-nochebuena/",
-      "fecha": "Fri, 25 Dec 2026 18:07:44 +0000",
-      "categoria": "Comunitario",
-      "resumen": "La contaminación del aire se disparó después de la medianoche del 25 de diciembre y alcanzó concentraciones de partículas que pueden afectar la salud, según los registros de monitoreo del Insivumeh."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Videos muestran la magnitud del alud que deja 73 muertos y decenas de desaparecidos en Perú",
-      "link": "https://www.prensalibre.com/internacional/videos-muestran-la-magnitud-del-alud-que-deja-73-muertos-y-decenas-de-desaparecidos-en-peru/",
-      "fecha": "Fri, 25 Dec 2026 17:55:02 +0000",
-      "categoria": "Internacional",
-      "resumen": "Mientras aumenta la cifra de fallecidos por el alud en Perú, pobladores y equipos de rescate buscan a desaparecidos y autoridades locales piden mayor apoyo estatal."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "De Messi a Haaland: así celebraron la Navidad las figuras del futbol",
-      "link": "https://www.prensalibre.com/deportes/futbol-internacional/de-messi-a-haaland-asi-celebraron-la-navidad-las-figuras-del-futbol-breaking/",
-      "fecha": "Fri, 25 Dec 2026 17:52:13 +0000",
-      "categoria": "Fútbol Internacional",
-      "resumen": "Lionel Messi regresó a Argentina para pasar las fiestas con su familia. Erling Haaland, Robert Lewandowski y otros futbolistas compartieron imágenes de sus celebraciones."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Ni Santa se salvó: Arrestan a un hombre disfrazado por sospecha de conducir ebrio",
-      "link": "https://www.prensalibre.com/internacional/ni-santa-se-salvo-arrestan-a-un-hombre-disfrazado-por-sospecha-de-conducir-ebrio/",
-      "fecha": "Fri, 25 Dec 2026 17:28:25 +0000",
-      "categoria": "Internacional",
-      "resumen": "Un conductor disfrazado de Santa fue detenido bajo sospecha de conducir bajo los efectos del alcohol o las drogas tras protagonizar un choque entre dos vehículos."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Jake Paul es trasladado al hospital tras ser noqueado por Cédric Doumbé en Navidad",
-      "link": "https://www.prensalibre.com/deportes/deporte-internacional/jake-paul-es-trasladado-al-hospital-tras-ser-noqueado-por-cedric-doumbe-en-navidad-breaking/",
-      "fecha": "Fri, 25 Dec 2026 16:44:37 +0000",
-      "categoria": "Deporte Internacional",
-      "resumen": "El francés noqueó a Jake Paul en el sexto asalto, en su regreso al ring tras un año de ausencia. El estadounidense fue trasladado al hospital por precaución después de la pelea en Dubái."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Temblor de magnitud 4.4 en el Pacífico se suma a otros 17 registrados en las últimas horas",
-      "link": "https://www.prensalibre.com/guatemala/comunitario/temblor-magnitud-4-4-en-el-pacifico-se-registra-viernes-25-de-diciembre/",
-      "fecha": "Fri, 25 Dec 2026 16:00:42 +0000",
-      "categoria": "Comunitario",
-      "resumen": "En las últimas 24 horas se han registrado 17 sismos, el más reciente fue esta mañana  de magnitud 4.4, con epicentro en el océano Pacífico."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "¿Cómo era la higiene y los productos de limpieza que se usaban en el pasado en Guatemala?",
-      "link": "https://www.prensalibre.com/revista-d/como-era-la-higiene-y-los-productos-de-limpieza-que-se-usaban-en-el-pasado-en-guatemala/",
-      "fecha": "Fri, 25 Dec 2026 16:00:00 +0000",
-      "categoria": "Revista D",
-      "resumen": "Hábitos y productos profilácticos han cambiado a lo largo de los siglos, pero el fin continúa siendo mismo: preservar la salud al cuidar del aseo general."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Bebé de tres meses y su madre sufren quemaduras graves tras explosión de pirotecnia en San Juan Sacatepéquez",
-      "link": "https://www.prensalibre.com/guatemala/comunitario/bebe-de-tres-meses-y-su-madre-sufren-quemaduras-graves-tras-explosion-de-pirotecnia-en-san-juan-sacatepequez/",
-      "fecha": "Fri, 25 Dec 2026 15:29:33 +0000",
-      "categoria": "Comunitario",
-      "resumen": "Ambos resultaron con quemaduras de segundo grado y lesiones en el rostro, tórax y brazos cuando un artefacto pirotécnico explotó dentro de su vivienda, en San Juan Sacatepéquez."
     }
   ]
 }
