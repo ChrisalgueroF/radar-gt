@@ -1,7 +1,31 @@
 {
-  "actualizado": "2026-12-27T20:32:32.176Z",
+  "actualizado": "2026-12-28T00:48:28.359Z",
   "total": 99,
   "noticias": [
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Amenaza de Trump sobre Cuba divide posturas en EE. UU. y genera reacciones en la región",
+      "link": "https://www.prensalibre.com/internacional/amenaza-de-trump-sobre-cuba-divide-posturas-en-ee-uu-y-genera-reacciones-en-la-region/",
+      "fecha": "Mon, 28 Dec 2026 00:30:00 +0000",
+      "categoria": "Internacional",
+      "resumen": "Decenas de legisladores rechazan una intervención sin aval del Congreso, mientras México pide diálogo y Cuba advierte que no se rendirá."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Trump dice que EE. UU. tiene &#8220;la oportunidad de liberar Cuba&#8221; en medio de despliegue militar",
+      "link": "https://www.prensalibre.com/internacional/trump-dice-que-ee-uu-tiene-la-oportunidad-de-liberar-cuba-en-medio-de-despliegue-militar/",
+      "fecha": "Sun, 27 Dec 2026 22:16:10 +0000",
+      "categoria": "Internacional",
+      "resumen": "Trump habla de \"liberar Cuba\" mientras legisladores, incluidos republicanos, se oponen a un ataque sin autorización."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "PNC despliega operativo contra carreras clandestinas y detecta motocicletas con placas irregulares en San Lucas Sacatepéquez",
+      "link": "https://www.prensalibre.com/guatemala/comunitario/pnc-despliega-operativo-contra-carreras-clandestinas-y-detecta-motocicletas-con-placas-irregulares-en-san-lucas-sacatepequez/",
+      "fecha": "Sun, 27 Dec 2026 21:38:40 +0000",
+      "categoria": "Comunitario",
+      "resumen": "Decenas de motoristas fueron interceptados durante un operativo de Tránsito de la PNC en San Lucas Sacatepéquez, donde las autoridades detectaron irregularidades en placas de circulación."
+    },
     {
       "fuente": "Prensa Libre",
       "titulo": "Alajuelense anuncia la salida de Óscar Ramírez tras la eliminación ante Cartaginés",
@@ -769,30 +793,6 @@
       "fecha": "Thu, 24 Dec 2026 20:06:23 +0000",
       "categoria": "Justicia",
       "resumen": "Tres deportados de Estados Unidos fueron capturados al arribar a Guatemala, debido a que tenían órdenes de aprehensión por distintos delitos."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Inacif supera cifra de necropsias del 2025 y las heridas por arma de fuego siguen como principal causa de muerte",
-      "link": "https://www.prensalibre.com/guatemala/justicia/inacif-supera-cifra-de-necropsias-del-2025-y-las-heridas-por-arma-de-fuego-siguen-como-principal-causa-de-muerte/",
-      "fecha": "Thu, 24 Dec 2026 19:50:26 +0000",
-      "categoria": "Guatemala",
-      "resumen": "La PNC atribuye el 45% de los homicidios a venganzas personales y registra otros móviles vinculados con las pandillas, el narcotráfico y el narcomenudeo en Guatemala."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Estados Unidos sancionó a más de 60 políticos de Latinoamérica, muchos de ellos guatemaltecos",
-      "link": "https://www.prensalibre.com/guatemala/politica/estados-unidos-sanciono-a-mas-de-60-politicos-de-latinoamerica-muchos-de-ellos-guatemaltecos/",
-      "fecha": "Thu, 24 Dec 2026 19:39:52 +0000",
-      "categoria": "Guatemala",
-      "resumen": "Nery Ramos, Sandra Torres, Carlos Pineda y Roberto Arzú son algunos de los políticos guatemaltecos amonestados por  Estados Unidos por posibles vínculos con narcotráfico."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Trump decidirá &#8220;en las próximas semanas&#8221; si es necesaria una intervención militar en Cuba",
-      "link": "https://www.prensalibre.com/internacional/trump-decidira-en-las-proximas-semanas-si-es-necesaria-una-intervencion-militar-en-cuba/",
-      "fecha": "Thu, 24 Dec 2026 19:30:39 +0000",
-      "categoria": "Internacional",
-      "resumen": "\"En las próximas dos semanas lo averiguaremos\", dijo el presidente Donald Trump al hablar sobre una posible intervención militar de Estados Unidos en Cuba."
     }
   ]
 }
