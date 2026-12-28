@@ -1,7 +1,103 @@
 {
-  "actualizado": "2026-12-28T00:48:28.359Z",
+  "actualizado": "2026-12-28T07:53:23.680Z",
   "total": 99,
   "noticias": [
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Día de los Inocentes",
+      "link": "https://www.prensalibre.com/opinion/caricatura/dia-de-los-inocentes-2/",
+      "fecha": "Mon, 28 Dec 2026 06:06:00 +0000",
+      "categoria": "Caricatura",
+      "resumen": "Caricatura de Fo"
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Fracaso codedero: anunciado y oneroso",
+      "link": "https://www.prensalibre.com/opinion/editorial/fracaso-codedero-anunciado-y-oneroso/",
+      "fecha": "Mon, 28 Dec 2026 06:05:00 +0000",
+      "categoria": "Editorial",
+      "resumen": "Legisladores y alcaldes coaligados buscaban contar con fondos disponibles para efectuar contrataciones, a dedo."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Hegseth pregonó un auge en la contratación de soldados. Pagar a todos está resultando difícil",
+      "link": "https://www.prensalibre.com/internacional/hegseth-pregono-un-auge-en-la-contratacion-de-soldados-pagar-a-todos-esta-resultando-dificil/",
+      "fecha": "Mon, 28 Dec 2026 06:05:00 +0000",
+      "categoria": "Internacional",
+      "resumen": "El coste de la guerra contra Irán y el interés por alistarse en el ejércitoa han supuesto una carga para el presupuesto del Pentágono."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "A 30 años de los acuerdos de paz, hoy casi olvidados",
+      "link": "https://www.prensalibre.com/opinion/columnasdiarias/a-30-anos-de-los-acuerdos-de-paz-hoy-casi-olvidados/",
+      "fecha": "Mon, 28 Dec 2026 06:04:00 +0000",
+      "categoria": "Columnas Diarias",
+      "resumen": "Una de las condiciones fundamentales para ahondar en ese conocimiento histórico es renunciar a la venganza o la represalia."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Infraestructura para mejorar la movilidad",
+      "link": "https://www.prensalibre.com/opinion/columnasdiarias/infraestructura-para-mejorar-la-movilidad-2/",
+      "fecha": "Mon, 28 Dec 2026 06:03:00 +0000",
+      "categoria": "Columnas Diarias",
+      "resumen": "El país necesita cumplir la ley."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Preparándonos para el año nuevo",
+      "link": "https://www.prensalibre.com/opinion/columnasdiarias/preparandonos-para-el-ano-nuevo/",
+      "fecha": "Mon, 28 Dec 2026 06:02:00 +0000",
+      "categoria": "Columnas Diarias",
+      "resumen": "Antes de formular los propósitos para el 2027, conviene revisar cómo estamos utilizando nuestro tiempo."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Cerrando el año pensando en cómo retomar el rumbo",
+      "link": "https://www.prensalibre.com/opinion/columnasdiarias/cerrando-el-ano-pensando-en-como-retomar-el-rumbo/",
+      "fecha": "Mon, 28 Dec 2026 06:01:00 +0000",
+      "categoria": "Columnas Diarias",
+      "resumen": "La elección que se vuelve sumamente importante en el 2027 es la de legisladores."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Elecciones justas",
+      "link": "https://www.prensalibre.com/opinion/columnasdiarias/elecciones-justas/",
+      "fecha": "Mon, 28 Dec 2026 06:00:00 +0000",
+      "categoria": "Columnas Diarias",
+      "resumen": "El TSE, conforme a la Constitución, es reconocido como la autoridad máxima, neutral y exclusiva en materia política y electoral."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "&#8220;Quieren traumatizar a una generación&#8221;: los iraníes denuncian la escalada de torturas y ejecuciones",
+      "link": "https://www.prensalibre.com/internacional/bbc-news-mundo-internacional/quieren-traumatizar-a-una-generacion-los-iranies-denuncian-la-escalada-de-torturas-y-ejecuciones/",
+      "fecha": "Mon, 28 Dec 2026 04:56:07 +0000",
+      "categoria": "BBC News Mundo",
+      "resumen": "Organizaciones de derechos humanos afirman que Irán ha intensificado el uso de la tortura contra los detenidos desde la represión de enero."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Incendio de grandes proporciones alcanza viviendas en Sumpango y vecinos se suman a las labores de los bomberos",
+      "link": "https://www.prensalibre.com/guatemala/sucesos/incendio-de-grandes-proporciones-alcanza-viviendas-en-sumpango-y-vecinos-se-suman-a-las-labores-de-los-bomberos/",
+      "fecha": "Mon, 28 Dec 2026 02:35:26 +0000",
+      "categoria": "Guatemala",
+      "resumen": "Intensas llamas y enormes columnas de humo se observan en la aldea Santa Marta, Sumpango, Sacatepéquez, donde varios cuerpos de socorro trabajan para contener un incendio estructural."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Cruz Roja atiende más de 60 emergencias durante las fiestas navideñas",
+      "link": "https://www.prensalibre.com/guatemala/comunitario/cruz-roja-atiende-mas-de-60-emergencias-durante-las-fiestas-navidenas/",
+      "fecha": "Mon, 28 Dec 2026 01:06:10 +0000",
+      "categoria": "Comunitario",
+      "resumen": "Los accidentes de tránsito, los incendios y las emergencias médicas figuran entre los principales incidentes atendidos por la Cruz Roja durante las fiestas navideñas."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Transporte pesado encabeza accidentes en rutas en el 2026, según balance de Provial",
+      "link": "https://www.prensalibre.com/guatemala/comunitario/transporte-pesado-encabeza-accidentes-en-rutas-en-el-2026-segun-balance-de-provial/",
+      "fecha": "Mon, 28 Dec 2026 01:00:00 +0000",
+      "categoria": "Comunitario",
+      "resumen": "El transporte pesado es el principal vehículo involucrado en los accidentes registrados en las rutas CA-9 Norte y Sur, según información brindada por la Dirección de Provial."
+    },
     {
       "fuente": "Prensa Libre",
       "titulo": "Amenaza de Trump sobre Cuba divide posturas en EE. UU. y genera reacciones en la región",
@@ -9,6 +105,14 @@
       "fecha": "Mon, 28 Dec 2026 00:30:00 +0000",
       "categoria": "Internacional",
       "resumen": "Decenas de legisladores rechazan una intervención sin aval del Congreso, mientras México pide diálogo y Cuba advierte que no se rendirá."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "&#8220;¿Más hambre todavía?&#8221;: cubanos cuentan su temor y sus ansias de cambio ante una posible intervención de EE.UU.",
+      "link": "https://www.prensalibre.com/internacional/mas-hambre-todavia-cubanos-cuentan-su-temor-y-sus-ansias-de-cambio-ante-una-posible-intervencion-de-ee-uu/",
+      "fecha": "Sun, 27 Dec 2026 23:25:12 +0000",
+      "categoria": "Internacional",
+      "resumen": "Entre apagones, inflación y amenazas desde Washington, en la isla conviven el escepticismo, la preocupación y el deseo de una vida distinta."
     },
     {
       "fuente": "Prensa Libre",
@@ -20,11 +124,11 @@
     },
     {
       "fuente": "Prensa Libre",
-      "titulo": "PNC despliega operativo contra carreras clandestinas y detecta motocicletas con placas irregulares en San Lucas Sacatepéquez",
+      "titulo": "PNC utiliza drones en operativo contra carreras clandestinas y captura a cinco motoristas en San Lucas Sacatepéquez",
       "link": "https://www.prensalibre.com/guatemala/comunitario/pnc-despliega-operativo-contra-carreras-clandestinas-y-detecta-motocicletas-con-placas-irregulares-en-san-lucas-sacatepequez/",
       "fecha": "Sun, 27 Dec 2026 21:38:40 +0000",
       "categoria": "Comunitario",
-      "resumen": "Decenas de motoristas fueron interceptados durante un operativo de Tránsito de la PNC en San Lucas Sacatepéquez, donde las autoridades detectaron irregularidades en placas de circulación."
+      "resumen": "Cinco motoristas fueron capturados por portar placas posiblemente falsas durante un operativo en San Lucas Sacatepéquez, donde la PNC utilizó drones tras recibir denuncias ciudadanas."
     },
     {
       "fuente": "Prensa Libre",
@@ -689,110 +793,6 @@
       "fecha": "Fri, 25 Dec 2026 15:29:33 +0000",
       "categoria": "Comunitario",
       "resumen": "Ambos resultaron con quemaduras de segundo grado y lesiones en el rostro, tórax y brazos cuando un artefacto pirotécnico explotó dentro de su vivienda, en San Juan Sacatepéquez."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Incendio en zona 7 es controlado tras poner en riesgo a más de 500 viviendas durante la Navidad",
-      "link": "https://www.prensalibre.com/guatemala/comunitario/incendio-en-zona-7-es-controlado-tras-poner-en-riesgo-a-mas-de-500-viviendas-durante-la-navidad/",
-      "fecha": "Fri, 25 Dec 2026 14:01:33 +0000",
-      "categoria": "Comunitario",
-      "resumen": "El fuego comenzó alrededor de la 1 de la madrugada y fue controlado a las 4.30 horas. Seis unidades contra incendios trabajaron para evitar que las llamas alcanzaran las viviendas cercanas."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "La niña de 8 años que hace más de un siglo logró que un diario de EE.UU. afirmara que Papá Noel existe",
-      "link": "https://www.prensalibre.com/guatemala/la-nina-de-8-anos-que-hace-mas-de-un-siglo-logro-que-un-diario-de-ee-uu-afirmara-que-papa-noel-existe/",
-      "fecha": "Fri, 25 Dec 2026 12:03:43 +0000",
-      "categoria": "Guatemala",
-      "resumen": "En 1897 un periódico de Nueva York recibió una carta con una pregunta comprometedora. La respuesta que publicó fue mucho más allá de alimentar un mito: ofreció razones para seguir creyendo."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Temblor con epicentro en el departamento de Guatemala se siente en cinco municipios durante la Nochebuena",
-      "link": "https://www.prensalibre.com/guatemala/temblor-de-hoy-24-de-diciembre-en-guatemala-breaking/",
-      "fecha": "Fri, 25 Dec 2026 02:30:15 +0000",
-      "categoria": "Guatemala",
-      "resumen": "Un sismo de magnitud 3.3 se registró la noche de este 24 de diciembre, con epicentro en el departamento de Guatemala."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "La superluna de Navidad ilumina el cielo y deja imágenes espectaculares alrededor del mundo",
-      "link": "https://www.prensalibre.com/guatemala/comunitario/la-superluna-de-navidad-ilumina-el-cielo-y-deja-imagenes-espectaculares-alrededor-del-mundo/",
-      "fecha": "Fri, 25 Dec 2026 01:13:08 +0000",
-      "categoria": "Comunitario",
-      "resumen": "La superluna de Navidad deja impresionantes imágenes en distintos países al lucir más grande y brillante de lo habitual."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Avión de Delta se sale del pavimento en Minneapolis durante tormenta de Nochebuena",
-      "link": "https://www.prensalibre.com/internacional/avion-de-delta-se-sale-del-pavimento-en-minneapolis-durante-tormenta-de-nochebuena/",
-      "fecha": "Fri, 25 Dec 2026 00:23:14 +0000",
-      "categoria": "Internacional",
-      "resumen": "Un Airbus A321 de Delta con destino a Seattle se salió del área pavimentada antes de despegar de Minneapolis. Llevaba 196 personas a bordo y no se reportaron heridos."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Los bancos canadienses intentan aliviar la preocupación por la escasez de efectivo tras advertencia de un ciberataque",
-      "link": "https://www.prensalibre.com/economia/bbc-news-mundo-economia/los-bancos-canadienses-intentan-aliviar-la-preocupacion-por-la-escasez-de-efectivo-tras-advertencia-de-un-ciberataque/",
-      "fecha": "Thu, 24 Dec 2026 23:59:13 +0000",
-      "categoria": "BBC News Mundo",
-      "resumen": "Algunos canadienses han reportado problemas para retirar efectivo después de que Ottawa aconsejara a los residentes que tuvieran efectivo a mano en caso de que un ciberataque afectara la banca en línea"
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Alcalde de San Pedro Necta estalla contra asistentes, los insulta y cancela evento deportivo",
-      "link": "https://www.prensalibre.com/guatemala/politica/alcalde-de-san-pedro-necta-estalla-contra-asistentes-los-insulta-y-cancela-evento-deportivo-breaking/",
-      "fecha": "Thu, 24 Dec 2026 23:12:55 +0000",
-      "categoria": "Política",
-      "resumen": "El alcalde de San Pedro Necta, Huehuetenango, Rony Vitalino Galicia Herrera, insultó y lanzó amenazas a micrófono abierto antes de cancelar una actividad deportiva."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Videos: Bus extraurbano vuelca y se incendia en el km 19 de la ruta al Pacífico y deja 20 pasajeros afectados",
-      "link": "https://www.prensalibre.com/guatemala/comunitario/videos-bus-extraurbano-vuelca-y-se-incendia-en-el-km-19-de-la-ruta-al-pacifico-y-deja-20-pasajeros-afectados-breaking/",
-      "fecha": "Thu, 24 Dec 2026 23:10:13 +0000",
-      "categoria": "Comunitario",
-      "resumen": "Un bus extraurbano se incendió tras volcar en el kilómetro 19 de la ruta al Pacífico, en Villa Nueva. El accidente provocó el cierre total de la vía hacia la capital."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Videos muestran cómo fue la mortal explosión de pirotecnia dentro de un auto en México",
-      "link": "https://www.prensalibre.com/internacional/videos-muestran-como-fue-la-mortal-explosion-de-pirotecnia-dentro-de-un-auto-en-mexico/",
-      "fecha": "Thu, 24 Dec 2026 22:32:42 +0000",
-      "categoria": "Internacional",
-      "resumen": "La explosión de un automóvil que transportaba material pirotécnico durante un cortejo fúnebre en Ciudad de México dejó un joven fallecido y varios lesionados hospitalizados."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Pasó siete años en Las Gaviotas y ahora es capturado por disparar a una radiopatrulla en la zona 18",
-      "link": "https://www.prensalibre.com/guatemala/justicia/paso-siete-anos-en-las-gaviotas-y-ahora-es-capturado-por-disparar-a-una-radiopatrulla-en-la-zona-18/",
-      "fecha": "Thu, 24 Dec 2026 22:30:44 +0000",
-      "categoria": "Guatemala",
-      "resumen": "Un patrullaje de rutina en la colonia Maya, zona 18, terminó en una persecución y en la captura de dos presuntos miembros de la Mara Salvatrucha."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Clima en Guatemala: frente frío favorecerá lluvias y vientos más fuertes en Nochebuena",
-      "link": "https://www.prensalibre.com/guatemala/comunitario/clima-en-guatemala-frente-frio-favorecera-lluvias-y-vientos-mas-fuertes-en-nochebuena-breaking/",
-      "fecha": "Thu, 24 Dec 2026 22:01:39 +0000",
-      "categoria": "Comunitario",
-      "resumen": "La Conred mantendrá habilitados seis albergues en cinco departamentos para personas que buscan resguardarse del frío durante la Nochebuena y la madrugada de Navidad."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Hombre residente en Estados Unidos muere en el volcán Pacaya y se desconocen las causas de su fallecimiento",
-      "link": "https://www.prensalibre.com/guatemala/justicia/hombre-residente-en-estados-unidos-muere-en-el-volcan-pacaya-y-se-desconocen-las-causas-de-su-fallecimiento-breaking/",
-      "fecha": "Thu, 24 Dec 2026 21:02:21 +0000",
-      "categoria": "Justicia",
-      "resumen": "Un hombre residente en Wisconsin, Estados Unidos, murió en el volcán Pacaya por causas que aún se desconocen."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Tres deportados de EE. UU. son capturados por intento de homicidio, allanamiento agravado y deserción",
-      "link": "https://www.prensalibre.com/guatemala/justicia/tres-deportados-de-ee-uu-son-capturados-por-intento-de-homicidio-allanamiento-agravado-y-desercion-breaking/",
-      "fecha": "Thu, 24 Dec 2026 20:06:23 +0000",
-      "categoria": "Justicia",
-      "resumen": "Tres deportados de Estados Unidos fueron capturados al arribar a Guatemala, debido a que tenían órdenes de aprehensión por distintos delitos."
     }
   ]
 }
