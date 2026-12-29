@@ -1,7 +1,135 @@
 {
-  "actualizado": "2026-12-29T02:15:23.377Z",
+  "actualizado": "2026-12-29T10:39:23.719Z",
   "total": 99,
   "noticias": [
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Ataque de EE. UU. a Cuba: excanciller propone que Guatemala respalde una transición democrática en la isla",
+      "link": "https://www.prensalibre.com/guatemala/politica/los-escenarios-diplomaticos-tras-el-ataque-estadounidense-contra-cuba-y-la-postura-de-guatemala/",
+      "fecha": "Tue, 29 Dec 2026 10:00:00 +0000",
+      "categoria": "Política",
+      "resumen": "Excanciller, Luis Fernando Andrade Falla, cuestiona la postura del presidente Bernardo Arévalo y analiza los cambios en las alianzas internacionales de Cuba tras el ataque estadounidense."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Bien hecho: Club Constelación Quetzal acerca la astronomía a nuevas generaciones",
+      "link": "https://www.prensalibre.com/vida/ciencia/bien-hecho-club-constelacion-quetzal-acerca-la-astronomia-a-nuevas-generaciones/",
+      "fecha": "Tue, 29 Dec 2026 10:00:00 +0000",
+      "categoria": "Ciencia",
+      "resumen": "El Club Constelación Quetzal, fundado por David  y su madre, Pamela López, es un espacio gratuito donde niños y adolescentes aprenden y comparten su pasión por el universo."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "MEM confirma rechazo de oferta por Q375.4 millones para el cierre del campo Xan y prepara nueva licitación",
+      "link": "https://www.prensalibre.com/economia/mem-confirma-rechazo-de-oferta-por-q375-4-millones-para-el-cierre-del-campo-xan-y-prepara-nueva-licitacion/",
+      "fecha": "Tue, 29 Dec 2026 10:00:00 +0000",
+      "categoria": "Economía",
+      "resumen": "La compañía oferente cuestiona la calificación obtenida y sostiene que cumplió con los requisitos, mientras las autoridades defienden la decisión de no adjudicar el concurso."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Bien Hecho 2026: Xochi y la apuesta empresarial por mejorar la movilidad por la costa sur de Guatemala",
+      "link": "https://www.prensalibre.com/economia/bien-hecho-2026-xochi-y-la-apuesta-empresarial-por-mejorar-la-movilidad-por-la-costa-sur-de-guatemala/",
+      "fecha": "Tue, 29 Dec 2026 10:00:00 +0000",
+      "categoria": "Economía",
+      "resumen": "Con el respaldo de más de 700 inversionistas, el proyecto vial ofrece una alternativa para mejorar la movilidad, la seguridad y la productividad en la costa sur del país, méritos por los que recibe el reconocimiento Bien Hecho 2026 de Prensa Libre en la categoría empresarial."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Guatemala y su papel en el añejo conflicto entre Cuba y Estados Unidos: el entrenamiento, la finca y el perdón",
+      "link": "https://www.prensalibre.com/guatemala/politica/guatemala-y-su-papel-en-el-anejo-conflicto-entre-cuba-y-estados-unidos-el-entrenamiento-la-finca-y-el-perdon/",
+      "fecha": "Tue, 29 Dec 2026 09:55:00 +0000",
+      "categoria": "Política",
+      "resumen": "Guatemala fue escenario de los preparativos para la invasión de la Bahía de Cochinos, la que hasta ayer fue la mayor operación militar contra la dictadura cubana; un episodio que décadas después motivó una disculpa oficial."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Ataque de Estados Unidos a Cuba: ¿qué impacto podría tener en las exportaciones de Guatemala y las rutas comerciales de la región?",
+      "link": "https://www.prensalibre.com/economia/ataque-de-estados-unidos-a-cuba-que-impacto-podria-tener-en-las-exportaciones-de-guatemala-y-las-rutas-comerciales-de-la-region/",
+      "fecha": "Tue, 29 Dec 2026 06:10:00 +0000",
+      "categoria": "Economía",
+      "resumen": "Guatemala mantiene una histórica relación comercial con Cuba, aunque el intercambio entre ambos países ha disminuido en el último lustro. Se espera que las actividades comerciales y las rutas logísticas marítimas no se vean afectadas."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Antes de que termine el año",
+      "link": "https://www.prensalibre.com/opinion/caricatura/antes-de-que-termine-el-ano/",
+      "fecha": "Tue, 29 Dec 2026 06:07:00 +0000",
+      "categoria": "Caricatura",
+      "resumen": "Caricaturas de Fo"
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Los cubanos merecen una Cuba democrática",
+      "link": "https://www.prensalibre.com/opinion/editorial/los-cubanos-merecen-una-cuba-democratica/",
+      "fecha": "Tue, 29 Dec 2026 06:06:00 +0000",
+      "categoria": "Editorial",
+      "resumen": "La prioridad para Cuba debe ser la renovación institucional y las garantías; no el control de sus riquezas."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "¿Cómo se alcanza la paz?",
+      "link": "https://www.prensalibre.com/opinion/columnasdiarias/como-se-alcanza-la-paz/",
+      "fecha": "Tue, 29 Dec 2026 06:05:00 +0000",
+      "categoria": "Columnas Diarias",
+      "resumen": "Han pasado 30 años desde que se firmó la paz"
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Más allá del salario mínimo",
+      "link": "https://www.prensalibre.com/opinion/columnasdiarias/mas-alla-del-salario-minimo/",
+      "fecha": "Tue, 29 Dec 2026 06:04:00 +0000",
+      "categoria": "Columnas Diarias",
+      "resumen": "El trabajador y el empresario se necesitan; el problema es un Estado que tiene malos administradores."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Hobbes, Aristóteles y una hamaca",
+      "link": "https://www.prensalibre.com/opinion/columnasdiarias/hobbes-aristoteles-y-una-hamaca/",
+      "fecha": "Tue, 29 Dec 2026 06:03:00 +0000",
+      "categoria": "Columnas Diarias",
+      "resumen": "No nacemos educados, tolerantes, respetuosos, solidarios o responsables: nos hacemos."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "La sinfonía oculta en Belén: engranajes del propósito humano",
+      "link": "https://www.prensalibre.com/opinion/plumas-invitadas/la-sinfonia-oculta-en-belen-engranajes-del-proposito-humano/",
+      "fecha": "Tue, 29 Dec 2026 06:02:00 +0000",
+      "categoria": "Plumas invitadas",
+      "resumen": "En este mundo no hay personajes de relleno ni piezas que sobren."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "El Niño: tenemos las herramientas para evitar que se convierta en una crisis",
+      "link": "https://www.prensalibre.com/opinion/plumas-invitadas/el-nino-tenemos-las-herramientas-para-evitar-que-se-convierta-en-una-crisis/",
+      "fecha": "Tue, 29 Dec 2026 06:01:00 +0000",
+      "categoria": "Plumas invitadas",
+      "resumen": "Están en juego los avances de la región contra el hambre."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Conred tiene pendiente entregar más de 432 mil raciones a familias afectadas por el clima",
+      "link": "https://www.prensalibre.com/guatemala/comunitario/conred-tiene-pendiente-entregar-mas-de-432-mil-raciones-a-familias-afectadas-por-el-clima/",
+      "fecha": "Tue, 29 Dec 2026 06:01:00 +0000",
+      "categoria": "Comunitario",
+      "resumen": "Institución ha distribuido el 31% de las raciones de alimentos solicitadas para las familias que perdieron sus cultivos por la variabilidad climática."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Amplía su cobertura con un nuevo Centro de Negocios en Huehuetenango",
+      "link": "https://www.prensalibre.com/economia/vida-empresarial/amplia-su-cobertura-con-un-nuevo-centro-de-negocios-en-huehuetenango/",
+      "fecha": "Tue, 29 Dec 2026 04:23:08 +0000",
+      "categoria": "Vida Empresarial",
+      "resumen": "Por su visión de acercar soluciones financieras a más guatemaltecos, facilitando el acceso a asesoría especializada y herramientas que contribuyan al fortalecimiento de su actividad productiva, InterBanco apertura un nuevo Centro de Negocios en Huehuetenango, fortaleciendo así su presencia en una de las regiones con mayor dinamismo económico del occidente del país."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Ataque armado en restaurante de la zona 9: identifican a las cuatro personas heridas",
+      "link": "https://www.prensalibre.com/guatemala/comunitario/ataque-armado-restaurante-zona-9-guatemala-cuatro-heridos-breaking/",
+      "fecha": "Tue, 29 Dec 2026 02:32:08 +0000",
+      "categoria": "Comunitario",
+      "resumen": "Investigadores de la Policía Nacional Civil localizaron indicios balísticos y un vehículo con impactos de bala, mientras buscan esclarecer las circunstancias del ataque armado capitalino."
+    },
     {
       "fuente": "Prensa Libre",
       "titulo": "&#8220;Lo que ningún presidente hizo, lo está haciendo Trump&#8221;: el exilio cubano en Miami celebra el ataque de EE.UU. pese a la incertidumbre sobre lo que viene",
@@ -9,6 +137,14 @@
       "fecha": "Tue, 29 Dec 2026 01:48:40 +0000",
       "categoria": "BBC News Mundo",
       "resumen": "La Pequeña Habana de Miami se llenó este lunes de personas que celebraron el ataque que EE.UU. lanzó contra Cuba esta madrugada. Sin embargo, también se oyeron que expresaron su rechazo a una guerra en la isla."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "¿Viajar en carretera para Año Nuevo? las recomendaciones de expertos para evitar accidentes de tránsito",
+      "link": "https://www.prensalibre.com/guatemala/comunitario/viajar-en-carretera-para-ano-nuevo-las-recomendaciones-de-expertos-para-evitar-accidentes-de-transito/",
+      "fecha": "Tue, 29 Dec 2026 01:07:41 +0000",
+      "categoria": "Comunitario",
+      "resumen": "En víspera de las fiestas de Año Nuevo, los viajes en carretera van en aumento, y con ello, los riesgos de sufrir algún accidente de tránsito."
     },
     {
       "fuente": "Prensa Libre",
@@ -292,11 +428,11 @@
     },
     {
       "fuente": "Prensa Libre",
-      "titulo": "EN VIVO: Consejo de Seguridad de la ONU se reunirá de emergencia el 29 de diciembre por ataque de EE. UU. a Cuba",
+      "titulo": "Ataque de EE. UU. a Cuba EN VIVO: Consejo de Seguridad de la ONU se reunirá este martes",
       "link": "https://www.prensalibre.com/internacional/en-vivo-ataque-de-ee-uu-contra-cuba-trump-afirma-que-ofensiva-es-para-eliminar-programa-de-drones-y-misiles-ofensivos-breaking/",
       "fecha": "Mon, 28 Dec 2026 10:16:18 +0000",
       "categoria": "Internacional",
-      "resumen": "El órgano de paz de Naciones Unidas se reunirá después de que Washington lanzara un ataque contra instalaciones militares en La Habana donde, según el presidente Donald Trump, Cuba albergaba un programa secreto de armamento de drones aéreos, misiles y drones submarinos."
+      "resumen": "El Consejo de Seguridad de la ONU se reunirá este martes 29 de diciembre, mientras legisladores estadounidenses cuestionan los argumentos de Trump para justificar el ataque."
     },
     {
       "fuente": "Prensa Libre",
@@ -657,142 +793,6 @@
       "fecha": "Sun, 27 Dec 2026 06:01:00 +0000",
       "categoria": "Columnas Diarias",
       "resumen": "La revocatoria o negación de visa para 20 políticos guatemaltecos es un capítulo más del prólogo a las elecciones del 2027."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "“Después de ese marcador hay poco que decir”: Amarini Villatoro tras golear 3-0 a Alajuelense",
-      "link": "https://www.prensalibre.com/deportes/futbol-internacional/despues-de-ese-marcador-hay-poco-que-decir-amarini-villatoro-tras-golear-a-alajuelense-breaking/",
-      "fecha": "Sun, 27 Dec 2026 04:38:19 +0000",
-      "categoria": "Fútbol Internacional",
-      "resumen": "El técnico guatemalteco reivindicó el trabajo del Cartaginés, destacó la fortaleza de sus dirigidos ante las adversidades y expresó su ilusión de conquistar el título en Costa Rica ante Saprissa."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "¡Revancha! Cartaginés de Amarini Villatoro golea y elimina a Alajuelense y va por el título",
-      "link": "https://www.prensalibre.com/deportes/futbol-internacional/revancha-el-cartagines-de-amarini-villatoro-golea-y-elimina-a-alajuelense-y-va-por-el-titulo-breaking/",
-      "fecha": "Sun, 27 Dec 2026 03:57:58 +0000",
-      "categoria": "Fútbol Internacional",
-      "resumen": "Cartaginés venció 3-0 a Alajuelense y, con un global de 3-1, se clasificó a la gran final del Apertura 2026, donde enfrentará a Saprissa."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "DGAC advierte de posibles retrasos en vuelos hacia EE. UU. y emite recomendaciones a los viajeros",
-      "link": "https://www.prensalibre.com/guatemala/comunitario/dgac-advierte-de-posibles-retrasos-en-vuelos-hacia-ee-uu-y-emite-recomendaciones-a-los-viajeros-breaking/",
-      "fecha": "Sun, 27 Dec 2026 03:39:38 +0000",
-      "categoria": "Comunitario",
-      "resumen": "La DGAC alerta sobre posibles retrasos en vuelos hacia Estados Unidos y recomienda a los viajeros verificar sus itinerarios."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Revive la polémica detrás del cameo de Trump en Mi probre angelito 2",
-      "link": "https://www.prensalibre.com/vida/escenario/revive-la-polemica-detras-del-cameo-de-trump-en-mi-probre-angelito-2/",
-      "fecha": "Sun, 27 Dec 2026 01:18:02 +0000",
-      "categoria": "Escenario",
-      "resumen": "Trump la eligió como su película navideña favorita y se revive el  recuerdo sobre cómo se rodó la escena y la intervención de Marla Maples, entonces novia del presidente de EE. UU."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Cuba denuncia amenazas contra su soberanía ante una eventual intervención militar estadounidense",
-      "link": "https://www.prensalibre.com/internacional/cuba-denuncia-amenazas-contra-su-soberania-ante-una-eventual-intervencion-militar-estadounidense/",
-      "fecha": "Sun, 27 Dec 2026 00:56:23 +0000",
-      "categoria": "Internacional",
-      "resumen": "Cuba defiende su soberanía y advierte de una posible agresión militar ante las crecientes presiones de Estados Unidos."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "“Estoy solo en la cabina”: copiloto queda incapacitado en pleno vuelo y una sobrecargo asiste al capitán en el aterrizaje en Denver",
-      "link": "https://www.prensalibre.com/internacional/estoy-solo-en-la-cabina-copiloto-queda-incapacitado-en-pleno-vuelo-y-una-sobrecargo-asiste-al-capitan-en-el-aterrizaje-en-denver/",
-      "fecha": "Sun, 27 Dec 2026 00:23:32 +0000",
-      "categoria": "Internacional",
-      "resumen": "Una sobrecargo acompañó en la cabina al capitán durante la llegada a Denver, luego de que el primer oficial sufriera una emergencia médica. El avión procedía de Boston y aterrizó sin daños."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Liga Nacional: así se han reforzado los equipos de cara al Clausura 2027",
-      "link": "https://www.prensalibre.com/deportes/futbol-nacional/liga-nacional-asi-se-han-reforzado-los-equipos-de-cara-al-clausura-2027-breaking/",
-      "fecha": "Sat, 26 Dec 2026 23:02:00 +0000",
-      "categoria": "Fútbol Nacional",
-      "resumen": "Comunicaciones y Malacateco ya anunciaron cuatro incorporaciones cada uno. Municipal, Antigua GFC, Cobán Imperial y Marquense cambiaron de entrenador."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Tragedia en Florida: Cuatro personas mueren en un ataque y otros dos menores son hospitalizados",
-      "link": "https://www.prensalibre.com/internacional/tragedia-en-florida-cuatro-personas-mueren-en-un-ataque-y-otros-dos-menores-son-hospitalizados/",
-      "fecha": "Sat, 26 Dec 2026 23:01:21 +0000",
-      "categoria": "Internacional",
-      "resumen": "El estadounidense, de 40 años, afirmó ser responsable de la muerte de varios miembros de su familia y manifestó su intención de suicidarse."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Microbús cae en una hondonada en San Juan Sacatepéquez y otros accidentes dejan dos muertos en Guatemala",
-      "link": "https://www.prensalibre.com/guatemala/sucesos/microbus-cae-en-una-hondonada-en-san-juan-sacatepequez-y-otros-accidentes-dejan-dos-muertos-en-guatemala-breaking/",
-      "fecha": "Sat, 26 Dec 2026 22:35:47 +0000",
-      "categoria": "Sucesos",
-      "resumen": "Al menos 15 personas resultaron heridas cuando un microbús cayó a una hondonada en San Juan Sacatepéquez, Guatemala."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Navidad en Guatemala: más de 2 mil 200 emergencias, ocho muertos y 96 heridos en accidentes de tránsito y hechos de violencia",
-      "link": "https://www.prensalibre.com/guatemala/justicia/navidad-en-guatemala-mas-de-2-mil-200-emergencias-ocho-muertos-y-96-heridos-en-accidentes-de-transito-y-hechos-de-violencia/",
-      "fecha": "Sat, 26 Dec 2026 21:48:46 +0000",
-      "categoria": "Guatemala",
-      "resumen": "Los tres cuerpos de bomberos compartieron el balance de las emergencias que atendieron durante las celebraciones de Nochebuena y Navidad en Guatemala."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "CC da trámite a nuevo amparo contra el Presupuesto 2027 y concede 48 horas al Congreso para responder",
-      "link": "https://www.prensalibre.com/guatemala/justicia/cc-da-tramite-a-nuevo-amparo-contra-el-presupuesto-2027-y-concede-48-horas-al-congreso-para-responder-breaking/",
-      "fecha": "Sat, 26 Dec 2026 21:44:33 +0000",
-      "categoria": "Justicia",
-      "resumen": "La CC dio trámite a un nuevo amparo contra el Presupuesto 2027 y otorgó al Congreso 48 horas para remitir los antecedentes del caso."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Excursionista cae unos 9 metros en California tras seguir una ruta sugerida por ChatGPT",
-      "link": "https://www.prensalibre.com/internacional/excursionista-cae-unos-9-metros-en-california-tras-seguir-una-ruta-sugerida-por-chatgpt/",
-      "fecha": "Sat, 26 Dec 2026 21:39:42 +0000",
-      "categoria": "Internacional",
-      "resumen": "Scott DeCordova pasó 12 días hospitalizado tras caer en Carson Peak, California. Asegura que ChatGPT le sugirió la ruta alternativa que tomó, aunque también asume su responsabilidad."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "De “el Mayo” Zambada a “Tony Montana”, los narcos mexicanos condenados en EE. UU. en el 2026",
-      "link": "https://www.prensalibre.com/internacional/de-el-mayo-zambada-a-tony-montana-los-narcos-mexicanos-condenados-en-ee-uu-en-el-2026/",
-      "fecha": "Sat, 26 Dec 2026 21:10:30 +0000",
-      "categoria": "Internacional",
-      "resumen": "Tribunales de EE. UU. impusieron condenas de hasta cadena perpetua a figuras del narcotráfico mexicano durante el 2026."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Asuetos y feriados del 2027 en Guatemala: estas son las fechas de descanso y los fines de semana largos del año",
-      "link": "https://www.prensalibre.com/vida/asuetos-y-feriados-del-2027-en-guatemala-estas-son-las-fechas-de-descanso-y-los-fines-de-semana-largos-del-ano/",
-      "fecha": "Sat, 26 Dec 2026 20:57:16 +0000",
-      "categoria": "Vida",
-      "resumen": "El calendario de asuetos del 2027 en Guatemala incluye fines de semana largos, descansos trasladados y fechas clave para organizar vacaciones y actividades durante el año."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Explosión de pirotecnia sacude Puebla, México: Reportan 9 heridos y daños en casas y negocios",
-      "link": "https://www.prensalibre.com/internacional/explosion-de-pirotecnia-sacude-puebla-mexico-reportan-9-heridos-y-danos-en-casas-y-negocios/",
-      "fecha": "Sat, 26 Dec 2026 20:48:17 +0000",
-      "categoria": "Internacional",
-      "resumen": "El gobernador recomendó a la población extremar las precauciones en el manejo y el uso de pirotecnia, debido a que los festejos se prolongan más allá de diciembre."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Fiesta familiar termina en tragedia en Honduras: Seis muertos y cinco heridos tras riña en Olancho",
-      "link": "https://www.prensalibre.com/internacional/fiesta-familiar-termina-en-tragedia-en-honduras-seis-muertos-y-cinco-heridos-tras-rina-en-olancho/",
-      "fecha": "Sat, 26 Dec 2026 19:23:47 +0000",
-      "categoria": "Internacional",
-      "resumen": "La masacre en Olancho, Honduras, se registró en medio de un altercado entre varios asistentes a una reunión familiar, algunos de ellos armados."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Agentes del ICE participan en operativo que permitió decomisar 116 kilos de cocaína en Carolina del Norte",
-      "link": "https://www.prensalibre.com/internacional/afp/agentes-del-ice-participan-en-operativo-que-permitio-decomisar-116-kilos-de-cocaina-en-carolina-del-norte/",
-      "fecha": "Sat, 26 Dec 2026 19:20:52 +0000",
-      "categoria": "AFP",
-      "resumen": "Autoridades estadounidenses incautaron 116 kilos de cocaína valorados en US$23.2 millones durante un operativo en Carolina del Norte."
     }
   ]
 }
