@@ -1,7 +1,103 @@
 {
-  "actualizado": "2026-12-29T10:39:23.719Z",
+  "actualizado": "2026-12-29T18:39:22.486Z",
   "total": 99,
   "noticias": [
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Fenómenos astronómicos de enero del 2027: lluvia de cuadrántidas, cometa y Luna llena cerca del perigeo",
+      "link": "https://www.prensalibre.com/vida/ciencia/fenomenos-astronomicos-de-enero-del-2027-lluvia-de-cuadrantidas-cometa-y-luna-llena-cerca-del-perigeo/",
+      "fecha": "Tue, 29 Dec 2026 18:10:18 +0000",
+      "categoria": "Ciencia",
+      "resumen": "El primer mes del año ofrecerá varios fenómenos astronómicos, entre ellos una lluvia de meteoros, la Luna llena y la observación de distintos planetas. Conozca los eventos de enero."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "3 de los momentos más tensos de la turbulenta relación entre Cuba y EE.UU.",
+      "link": "https://www.prensalibre.com/internacional/bbc-news-mundo-internacional/3-de-los-momentos-mas-tensos-de-la-turbulenta-relacion-entre-cuba-y-ee-uu/",
+      "fecha": "Tue, 29 Dec 2026 17:35:27 +0000",
+      "categoria": "BBC News Mundo",
+      "resumen": "El bombardeo del 28 de diciembre es el último episodio de una turbulenta relación marcada por la tensión desde hace más de un siglo."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Tribunal de Honor del Cang admite denuncia contra Patricia Gámez y pide al TSE registros de Firmes y Calidad",
+      "link": "https://www.prensalibre.com/guatemala/politica/tribunal-de-honor-del-cang-admite-denuncia-contra-patricia-gamez-y-pide-al-tse-registros-de-firmes-y-calidad-breaking/",
+      "fecha": "Tue, 29 Dec 2026 17:23:05 +0000",
+      "categoria": "Política",
+      "resumen": "El tribunal dio nueve días a Patricia Gámez y a la tesorera Karla Díaz para presentar su defensa y pidió al TSE verificar si alguna figura como candidata para las elecciones generales del 2027."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Selección de Brasil: Ancelotti pidió rivales europeos y la Canarinha ya tiene dos pruebas para abrir el 2027",
+      "link": "https://www.prensalibre.com/deportes/futbol-internacional/seleccion-de-brasil-ancelotti-pidio-rivales-europeos-y-la-canarinha-ya-tiene-dos-pruebas-para-abrir-el-2027/",
+      "fecha": "Tue, 29 Dec 2026 17:14:09 +0000",
+      "categoria": "Fútbol Internacional",
+      "resumen": "Brasil inicia un nuevo año con dos exigentes desafíos europeos para fortalecer el proyecto deportivo de Carlo Ancelotti."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Las imágenes satelitales que muestran el antes y el después del ataque de EE.UU. contra Cuba",
+      "link": "https://www.prensalibre.com/internacional/bbc-news-mundo-internacional/las-imagenes-satelitales-que-muestran-el-antes-y-el-despues-del-ataque-de-ee-uu-contra-cuba/",
+      "fecha": "Tue, 29 Dec 2026 16:46:58 +0000",
+      "categoria": "BBC News Mundo",
+      "resumen": "Las imágenes del lugar exacto donde ocurrió el ataque perpetrado por EE.UU. tomadas antes y después permiten visualizar el daño provocado por las explosiones."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Dos personas mueren en ataque armado en la ruta al Pacífico, Villa Nueva",
+      "link": "https://www.prensalibre.com/guatemala/sucesos/ataque-armado-en-la-ruta-al-pacifico-deja-dos-muertos-en-barcena-villa-nueva-breaking/",
+      "fecha": "Tue, 29 Dec 2026 16:14:39 +0000",
+      "categoria": "Sucesos",
+      "resumen": "La PMT informó que hallaron un arma de fuego y un casco de motorista junto a una de las víctimas del ataque en el kilómetro 22 de la ruta al Pacífico, en Bárcena."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Supuesta discusión termina con tres hombres muertos en una vivienda de Champerico",
+      "link": "https://www.prensalibre.com/guatemala/sucesos/supuesta-discusion-termina-con-tres-hombres-muertos-en-una-vivienda-de-champerico-breaking/",
+      "fecha": "Tue, 29 Dec 2026 15:39:07 +0000",
+      "categoria": "Sucesos",
+      "resumen": "Tres hombres, entre ellos dos menores de edad, murieron en un hecho armado en una vivienda de Champerico, Retalhuleu."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Condenan a asesor del Congreso por crimen contra trabajador de entidad bancaria",
+      "link": "https://www.prensalibre.com/guatemala/justicia/condenan-a-asesor-del-congreso-por-crimen-contra-trabajador-de-entidad-bancaria/",
+      "fecha": "Tue, 29 Dec 2026 15:23:08 +0000",
+      "categoria": "Justicia",
+      "resumen": "Los hechos ocurrieron luego de un incidente de tránsito el 14 de octubre de 2026 en la zona 4 de la ciudad de Guatemala."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Ataque armado contra fiscales del Ministerio Público en Suchitepéquez deja un herido",
+      "link": "https://www.prensalibre.com/guatemala/sucesos/ataque-armado-contra-fiscales-del-ministerio-publico-en-suchitepequez-deja-un-herido-breaking/",
+      "fecha": "Tue, 29 Dec 2026 15:17:37 +0000",
+      "categoria": "Sucesos",
+      "resumen": "Vehículo en el que se movilizaba personal del Ministerio Público fue atacado en la ruta de San Bernardino a Samayac, Suchitepéquez."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Guatemala figura entre los países afectados por los desastres climáticos más devastadores de 2026",
+      "link": "https://www.prensalibre.com/guatemala/comunitario/guatemala-figura-entre-los-paises-afectados-por-los-desastres-climaticos-mas-devastadores-de-2026/",
+      "fecha": "Tue, 29 Dec 2026 14:00:00 +0000",
+      "categoria": "Comunitario",
+      "resumen": "Un informe internacional destaca las consecuencias de la sequía en Guatemala, donde tres millones de personas afrontan una crisis alimentaria, entre otros efectos del cambio climático."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Análisis BBC: Trump optó por un ataque limitado contra Cuba, pero lo que viene ahora es incierto",
+      "link": "https://www.prensalibre.com/internacional/bbc-news-mundo-internacional/analisis-bbc-trump-opto-por-un-ataque-limitado-contra-cuba-pero-lo-que-viene-ahora-es-incierto/",
+      "fecha": "Tue, 29 Dec 2026 11:57:55 +0000",
+      "categoria": "BBC News Mundo",
+      "resumen": "Los bombardeos del lunes por parte de EE.UU. abren una campaña de presión por una Cuba “libre” que, según analistas, puede derivar en un conflicto largo y sin salida clara."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "3 posibles respuestas de Cuba al ataque de EE.UU.",
+      "link": "https://www.prensalibre.com/internacional/bbc-news-mundo-internacional/3-posibles-respuestas-de-cuba-al-ataque-de-ee-uu/",
+      "fecha": "Tue, 29 Dec 2026 10:57:23 +0000",
+      "categoria": "BBC News Mundo",
+      "resumen": "Según los expertos consultados por BBC Mundo, La Habana tiene escaso margen de maniobra para responder a los bombardeos de Washington."
+    },
     {
       "fuente": "Prensa Libre",
       "titulo": "Ataque de EE. UU. a Cuba: excanciller propone que Guatemala respalde una transición democrática en la isla",
@@ -97,6 +193,14 @@
       "fecha": "Tue, 29 Dec 2026 06:02:00 +0000",
       "categoria": "Plumas invitadas",
       "resumen": "En este mundo no hay personajes de relleno ni piezas que sobren."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Horóscopo de hoy martes 29 de diciembre de 2026",
+      "link": "https://www.prensalibre.com/vida/horoscopo-de-hoy-martes-29-de-diciembre-de-2026/",
+      "fecha": "Tue, 29 Dec 2026 06:01:00 +0000",
+      "categoria": "Vida",
+      "resumen": "Conozca su horóscopo del día según su signo zodiacal: Aries, Tauro, Géminis, Cáncer, Leo, Virgo, Libra, Escorpio, Sagitario, Capricornio, Acuario, Piscis."
     },
     {
       "fuente": "Prensa Libre",
@@ -233,6 +337,14 @@
       "fecha": "Mon, 28 Dec 2026 21:35:46 +0000",
       "categoria": "Internacional",
       "resumen": "Donald Trump compartió en su red Truth Social el supuesto armamento que fue eliminado tras un ataque estadounidense en Cuba."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "El futbol mexicano acompaña a Julián Quiñones tras la muerte de Ana Gabriela Esparza",
+      "link": "https://www.prensalibre.com/deportes/futbol-internacional/el-futbol-mexicano-acompana-a-julian-quinones-tras-la-muerte-de-ana-gabriela-esparza/",
+      "fecha": "Mon, 28 Dec 2026 21:32:09 +0000",
+      "categoria": "Fútbol Internacional",
+      "resumen": "El futbol mexicano lamenta el fallecimiento de la esposa de Julián Quiñones y expresa su solidaridad con el delantero."
     },
     {
       "fuente": "Prensa Libre",
@@ -428,11 +540,11 @@
     },
     {
       "fuente": "Prensa Libre",
-      "titulo": "Ataque de EE. UU. a Cuba EN VIVO: Consejo de Seguridad de la ONU se reunirá este martes",
+      "titulo": "EN VIVO Ataque a Cuba: EE. UU. defiende en la ONU intervención militar y China “repudia” acción ordenada por Trump",
       "link": "https://www.prensalibre.com/internacional/en-vivo-ataque-de-ee-uu-contra-cuba-trump-afirma-que-ofensiva-es-para-eliminar-programa-de-drones-y-misiles-ofensivos-breaking/",
       "fecha": "Mon, 28 Dec 2026 10:16:18 +0000",
       "categoria": "Internacional",
-      "resumen": "El Consejo de Seguridad de la ONU se reunirá este martes 29 de diciembre, mientras legisladores estadounidenses cuestionan los argumentos de Trump para justificar el ataque."
+      "resumen": "El embajador de Estados Unidos ante la ONU, Mike Waltz, defendió este martes ante el Consejo de Seguridad  los ataques llevados a cabo por Washington contra Cuba."
     },
     {
       "fuente": "Prensa Libre",
@@ -681,118 +793,6 @@
       "fecha": "Sun, 27 Dec 2026 19:04:47 +0000",
       "categoria": "Fútbol Nacional",
       "resumen": "El delantero guatemalteco Óscar Santis regresó al país tras su paso por el Brunei DPMM FC de Malasia  y mantiene contrato con el conjunto colonial."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Accidentes de tránsito este domingo dejan varios heridos, entre ellos dos agentes de la PNC",
-      "link": "https://www.prensalibre.com/guatemala/sucesos/accidentes-de-transito-este-domingo-dejan-varios-heridos-entre-ellos-dos-agentes-de-la-pnc/",
-      "fecha": "Sun, 27 Dec 2026 17:39:58 +0000",
-      "categoria": "Guatemala",
-      "resumen": "Dos accidentes de tránsito ocurridos este domingo en Escuintla y Suchitepéquez dejaron varios heridos, entre ellos pasajeros de un autobús y dos agentes de la PNC."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Imágenes muestran a ballena jorobada que quedó sin vida en Puerto San José",
-      "link": "https://www.prensalibre.com/guatemala/comunitario/imagenes-muestran-a-ballena-jorobada-que-quedo-sin-vida-en-puerto-san-jose/",
-      "fecha": "Sun, 27 Dec 2026 17:20:00 +0000",
-      "categoria": "Comunitario",
-      "resumen": "Una ballena jorobada terminó sus días en las costas del puerto de San José. La escena de su cuerpo, de unos 10 metros, a la orilla de la playa, movilizó a las autoridades."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Cómo preparar una receta de lomo con reducción de vino tinto",
-      "link": "https://www.prensalibre.com/vida/salud-y-familia/como-preparar-una-receta-de-lomo-con-reduccion-de-vino-tinto/",
-      "fecha": "Sun, 27 Dec 2026 17:00:00 +0000",
-      "categoria": "Salud y Familia",
-      "resumen": "La reducción es una técnica culinaria en la que los alimentos se cocinan sin usar agua, caldos, vapor, o grasas, generalmente, aplicando altas temperaturas."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Soluciones de protección financiera a los guatemaltecos",
-      "link": "https://www.prensalibre.com/economia/vida-empresarial/soluciones-de-proteccion-financiera-a-los-guatemaltecos/",
-      "fecha": "Sun, 27 Dec 2026 16:44:00 +0000",
-      "categoria": "Vida Empresarial",
-      "resumen": "Contar con respaldo ante situaciones inesperadas puede marcar una diferencia en la tranquilidad de las personas y sus familias; con este propósito, Banco G&#38;T Continental creó la campaña GTCMeCuida, que promueve sus soluciones de Bancaseguros y acerca a los guatemaltecos distintas alternativas de protección financiera."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Adolescente de 12 años desapareció mientras nadaba en el lago de Atitlán y fue hallado sin vida",
-      "link": "https://www.prensalibre.com/guatemala/comunitario/menor-muere-ahogado-en-el-lago-de-atitlan-fue-localizado-a-40-pies-de-profundidad/",
-      "fecha": "Sun, 27 Dec 2026 16:27:46 +0000",
-      "categoria": "Comunitario",
-      "resumen": "La búsqueda terminó con el hallazgo del cuerpo del menor de 12 años, mientras su amigo, de 14, logró sobrevivir a la emergencia en las aguas del lago de Atitlán."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "PNC rescata a hombre de ser linchado en Cuyotenango, señalado de ofrecer láminas y becas a cambio de dinero y copias del DPI",
-      "link": "https://www.prensalibre.com/guatemala/comunitario/pnc-rescata-a-hombre-de-ser-linchado-en-cuyotenango-senalado-de-ofrecer-laminas-y-becas-a-cambio-de-dinero-y-copias-del-dpi/",
-      "fecha": "Sun, 27 Dec 2026 14:41:57 +0000",
-      "categoria": "Comunitario",
-      "resumen": "Un hombre fue retenido por unos 150 vecinos que lo señalaban de hacerse pasar por delegado del Ministerio de Desarrollo Social (Mides) para ofrecer supuestos beneficios."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Guatemala lleva 30 años sin guerra interna ¿Qué país dejaron los Acuerdos de Paz?",
-      "link": "https://www.prensalibre.com/guatemala/comunitario/30-anos-acuerdos-de-paz-guatemala/",
-      "fecha": "Sun, 27 Dec 2026 11:00:00 +0000",
-      "categoria": "Comunitario",
-      "resumen": "Tres décadas después de la firma de la paz, un balance del retorno de familias refugiadas, las nuevas instituciones, el Pacto Fiscal y las reformas pendientes."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "La curiosa prisión en Alemania sin rejas ni muros donde una familia convive con jóvenes delincuentes",
-      "link": "https://www.prensalibre.com/internacional/bbc-news-mundo-internacional/la-curiosa-prision-en-alemania-sin-rejas-ni-muros-donde-una-familia-convive-con-jovenes-delincuentes/",
-      "fecha": "Sun, 27 Dec 2026 10:47:59 +0000",
-      "categoria": "BBC News Mundo",
-      "resumen": "Un proyecto familiar que apuesta por dar una segunda oportunidad y creer en el prójimo. Pero que también tiene sus desafíos."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Bodas de perla",
-      "link": "https://www.prensalibre.com/opinion/caricatura/bodas-de-perla/",
-      "fecha": "Sun, 27 Dec 2026 06:06:00 +0000",
-      "categoria": "Caricatura",
-      "resumen": "Caricatura de Fo"
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Bien en acción",
-      "link": "https://www.prensalibre.com/opinion/editorial/bien-en-accion/",
-      "fecha": "Sun, 27 Dec 2026 06:05:00 +0000",
-      "categoria": "Editorial",
-      "resumen": "Se necesita solidaridad, no excusas ni juicios."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Una Cuba libre, democrática y justa",
-      "link": "https://www.prensalibre.com/opinion/columnasdiarias/una-cuba-libre-democratica-y-justa/",
-      "fecha": "Sun, 27 Dec 2026 06:04:00 +0000",
-      "categoria": "Columnas Diarias",
-      "resumen": "A la luz de lo que pueda pasar en estas semanas, el Manifiesto de la Sierra Maestra adquiere nuevamente vigencia."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "TSE: el narco fuera de la papeleta",
-      "link": "https://www.prensalibre.com/opinion/columnasdiarias/tse-el-narco-fuera-de-la-papeleta/",
-      "fecha": "Sun, 27 Dec 2026 06:03:00 +0000",
-      "categoria": "Columnas Diarias",
-      "resumen": "De cara a las elecciones de 2027, los magistrados del TSE tienen una responsabilidad histórica."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "El 2026 de los migrantes en 3,600 caracteres",
-      "link": "https://www.prensalibre.com/opinion/columnasdiarias/el-2026-de-los-migrantes-en-3600-caracteres/",
-      "fecha": "Sun, 27 Dec 2026 06:02:00 +0000",
-      "categoria": "Columnas Diarias",
-      "resumen": "En 2026, por fin Trump logró superar (por un pelo) la última cifra anual de Biden."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Hasta la visa, baby",
-      "link": "https://www.prensalibre.com/opinion/columnasdiarias/hasta-la-visa-baby/",
-      "fecha": "Sun, 27 Dec 2026 06:01:00 +0000",
-      "categoria": "Columnas Diarias",
-      "resumen": "La revocatoria o negación de visa para 20 políticos guatemaltecos es un capítulo más del prólogo a las elecciones del 2027."
     }
   ]
 }
