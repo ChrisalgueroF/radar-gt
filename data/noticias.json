@@ -1,7 +1,167 @@
 {
-  "actualizado": "2026-12-30T15:55:14.367Z",
+  "actualizado": "2026-12-30T21:56:18.896Z",
   "total": 99,
   "noticias": [
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Trump dice al Congreso que ordenó el ataque contra Cuba para “proteger el territorio de Estados Unidos”",
+      "link": "https://www.prensalibre.com/internacional/estados-unidos/trump-dice-al-congreso-que-ordeno-el-ataque-contra-cuba-para-proteger-el-territorio-de-estados-unidos/",
+      "fecha": "Wed, 30 Dec 2026 21:54:40 +0000",
+      "categoria": "Estados Unidos",
+      "resumen": "En una carta, Trump aseguró que las fuerzas estadounidenses están preparadas para defender la base de Guantánamo y la embajada de EE. UU. si Cuba escala la situación."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Semana Santa 2027: Irtra agota reservas en tres días y adelanta cuándo abrirá las de 2028",
+      "link": "https://www.prensalibre.com/economia/semana-santa-2027-irtra-agota-reservas-en-tres-dias-y-adelanta-cuando-abrira-las-de-2028/",
+      "fecha": "Wed, 30 Dec 2026 21:16:01 +0000",
+      "categoria": "Economía",
+      "resumen": "El Irtra agotó en tres días las reservaciones de hospedaje para Semana Santa 2027, invita a aprovechar otras fechas disponibles y anticipa cuándo habilitará las reservas para 2028."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Capturan a guardias del SP por caso de reo que habría salido de la cárcel Los Jocotes, en Zacapa, para ir a una feria",
+      "link": "https://www.prensalibre.com/guatemala/justicia/capturan-a-guardias-del-sp-por-caso-de-reo-que-habria-salido-de-la-carcel-los-jocotes-en-zacapa-para-ir-a-una-feria-breaking/",
+      "fecha": "Wed, 30 Dec 2026 20:30:11 +0000",
+      "categoria": "Justicia",
+      "resumen": "La Fiscalía señala a dos guardias penitenciarios por cooperación en la evasión y a otros cinco por un posible incumplimiento de deberes en el caso de la prisión Los Jocotes."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Conciertos en Guatemala: Shakira, La Adictiva y Apocalyptica, entre las presentaciones de enero de 2027",
+      "link": "https://www.prensalibre.com/vida/escenario/conciertos-en-guatemala-shakira-la-adictiva-y-apocalyptica-entre-las-presentaciones-de-enero-de-2027/",
+      "fecha": "Wed, 30 Dec 2026 20:21:42 +0000",
+      "categoria": "Escenario",
+      "resumen": "Enero traerá los primeros conciertos del año, con presentaciones de Shakira, Dominic Miller y Apocalyptica, quienes se reunirán con sus fanáticos. Estos son los conciertos anunciados."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Evacúan un avión por amenaza de bomba en el aeropuerto LaGuardia de Nueva York",
+      "link": "https://www.prensalibre.com/internacional/estados-unidos/evacuan-un-avion-de-frontier-por-amenaza-de-bomba-en-el-aeropuerto-laguardia-de-nueva-york/",
+      "fecha": "Wed, 30 Dec 2026 19:41:56 +0000",
+      "categoria": "Estados Unidos",
+      "resumen": "El vuelo 2652 llegó desde Detroit y fue dirigido a una zona apartada. Los pasajeros fueron trasladados a la terminal mientras la policía revisaba la aeronave."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Lúmino Fest 2027: el espectáculo de música y luces para recibir el Año Nuevo en Antigua Guatemala",
+      "link": "https://www.prensalibre.com/vida/escenario/lumino-fest-2027-el-espectaculo-de-musica-y-luces-para-recibir-el-ano-nuevo-en-antigua-guatemala/",
+      "fecha": "Wed, 30 Dec 2026 19:29:50 +0000",
+      "categoria": "Escenario",
+      "resumen": "Con un espectáculo que combina fuegos artificiales, video mapping y música, Antigua Guatemala despide el 2026 y recibe el Año Nuevo. Esto debe conocer del evento."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "¿Cómo llegó una casa flotante hasta las pistas del aeropuerto de Boston?",
+      "link": "https://www.prensalibre.com/internacional/estados-unidos/casa-flotante-encalla-cerca-de-las-pistas-del-aeropuerto-de-boston-tras-una-tormenta-invernal/",
+      "fecha": "Wed, 30 Dec 2026 19:06:23 +0000",
+      "categoria": "Estados Unidos",
+      "resumen": "Vientos de más de 110 km/h soltaron la vivienda en el puerto deportivo de Winthrop, Massachusetts. La estructura recorrió poco más de un kilómetro a la deriva."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Así quedan los sueldos básicos iniciales para el magisterio en 2027, según Finanzas",
+      "link": "https://www.prensalibre.com/guatemala/comunitario/asi-quedan-los-sueldos-basicos-iniciales-para-el-magisterio-en-2027-segun-finanzas-breaking/",
+      "fecha": "Wed, 30 Dec 2026 19:02:09 +0000",
+      "categoria": "Comunitario",
+      "resumen": "El Ministerio de Finanzas Públicas detalló los sueldos iniciales para el 2027 de los puestos docentes, técnicos y técnico-administrativos del magisterio nacional."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Un ejecutivo de la empresa dueña de Gucci y Balenciaga se disculpa por decir que &#8220;ordeñan&#8221; a sus grandes clientes como vacas",
+      "link": "https://www.prensalibre.com/internacional/bbc-news-mundo-internacional/un-ejecutivo-de-la-empresa-duena-de-gucci-y-balenciaga-se-disculpa-por-decir-que-ordenan-a-sus-grandes-clientes-como-vacas/",
+      "fecha": "Wed, 30 Dec 2026 18:25:47 +0000",
+      "categoria": "BBC News Mundo",
+      "resumen": "La empresa Kering señaló en los medios de comunicación que los comentarios de De Meo \"no reflejan el fondo ni el espíritu del debate\"."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "“El pueblo de Cuba merece, después de 68 años, recuperar su libertad”, según opositor cubano",
+      "link": "https://www.prensalibre.com/guatemala/politica/el-pueblo-de-cuba-merece-despues-de-68-anos-recuperar-su-libertad-segun-opositor-cubano/",
+      "fecha": "Wed, 30 Dec 2026 18:20:59 +0000",
+      "categoria": "Política",
+      "resumen": "Orlando Gutiérrez Boronat, escritor, analista político y defensor de los derechos humanos en Cuba, habla sobre la situación en la isla, luego del ataque de Estados Unidos."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Fenómenos astronómicos de 2027 en Guatemala: cometas, lluvias de meteoros, eclipses y otros eventos para observar",
+      "link": "https://www.prensalibre.com/vida/ciencia/fenomenos-astronomicos-de-2027-en-guatemala-cometas-lluvias-de-meteoros-eclipses-y-otros-eventos-para-observar/",
+      "fecha": "Wed, 30 Dec 2026 18:15:27 +0000",
+      "categoria": "Ciencia",
+      "resumen": "El 2027 traerá diversos fenómenos astronómicos que invitarán a observar el cielo desde Guatemala, entre ellos el paso de cometas, la visibilidad de planetas y eclipses lunares."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "“Estás haciendo un gran trabajo”: por qué Trump elogió a Bukele en el Escudo de las Américas",
+      "link": "https://www.prensalibre.com/internacional/estas-haciendo-un-gran-trabajo-por-que-trump-elogio-a-bukele-en-el-escudo-de-las-americas/",
+      "fecha": "Wed, 30 Dec 2026 18:08:17 +0000",
+      "categoria": "Internacional",
+      "resumen": "En Mar-a-Lago, Nayib Bukele habló de la capacidad de Estados Unidos para combatir a las organizaciones criminales y destacó la voluntad de Donald Trump."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Matt Evans gana el Gol del Año 2026 de la Concacaf con la anotación que hizo historia para Guatemala",
+      "link": "https://www.prensalibre.com/deportes/futbol-nacional/matt-evans-gana-el-gol-del-ano-2026-de-la-concacaf-con-la-anotacion-que-hizo-historia-para-guatemala/",
+      "fecha": "Wed, 30 Dec 2026 18:06:10 +0000",
+      "categoria": "Deportes",
+      "resumen": "El golazo de Matt Evans ante Surinam recibe el máximo reconocimiento de la Concacaf y se convierte en el mejor del 2026."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Qué pasó con Unicornio Negro, el &#8220;Brujo Mayor de Catemaco&#8221;, asesinado a balazos junto a su esposa",
+      "link": "https://www.prensalibre.com/internacional/que-paso-con-unicornio-negro-el-brujo-mayor-de-catemaco-asesinado-a-balazos-junto-a-su-esposa/",
+      "fecha": "Wed, 30 Dec 2026 17:53:30 +0000",
+      "categoria": "Internacional",
+      "resumen": "El youtuber mexicano Edwin Jasiel Baxín Sánchez fue ultimado tras haberse revelado una supuesta \"red de brujería\" que se dedicaba a estafar. Esta es la cronología del caso."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "California enfrenta una fuerte tormenta invernal: qué zonas tienen alertas de evacuación y riesgo de inundaciones",
+      "link": "https://www.prensalibre.com/internacional/california-enfrenta-una-fuerte-tormenta-invernal-que-zonas-tienen-alertas-de-evacuacion-y-riesgo-de-inundaciones/",
+      "fecha": "Wed, 30 Dec 2026 17:51:36 +0000",
+      "categoria": "Internacional",
+      "resumen": "Una fuerte tormenta invernal golpea California, donde las lluvias intensas elevan el riesgo de inundaciones, deslizamientos y obligan a emitir alertas de evacuación."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Capturan de nuevo a pandillero del Barrio 18 nueve meses después de fuga del Hospital Roosevelt",
+      "link": "https://www.prensalibre.com/guatemala/justicia/capturan-de-nuevo-a-pandillero-del-barrio-18-nueve-meses-despues-de-fuga-del-hospital-roosevelt-breaking/",
+      "fecha": "Wed, 30 Dec 2026 17:31:34 +0000",
+      "categoria": "Justicia",
+      "resumen": "La PNC localizó al sospechoso en la aldea Sacoj Grande, Mixco. Gerardo “N”, el agente detenido tras la fuga del Hospital Roosevelt, permanece en prisión preventiva."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Repuntan los temblores en Santa Rosa y ya suman 147 desde el 1 de diciembre",
+      "link": "https://www.prensalibre.com/guatemala/comunitario/repuntan-los-temblores-en-santa-rosa-y-ya-suman-147-desde-el-1-de-diciembre-breaking/",
+      "fecha": "Wed, 30 Dec 2026 17:04:35 +0000",
+      "categoria": "Comunitario",
+      "resumen": "El Insivumeh sitúa el inicio del repunte el 29 de diciembre. De toda la secuencia, la población solo percibió dos temblores."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Carrera San Silvestre 2026: así será el recorrido y estos son los campeones defensores",
+      "link": "https://www.prensalibre.com/deportes/deporte-nacional/carrera-san-silvestre-2026-asi-sera-el-recorrido-y-estos-son-los-campeones-defensores/",
+      "fecha": "Wed, 30 Dec 2026 16:52:42 +0000",
+      "categoria": "Deporte Nacional",
+      "resumen": "El atletismo guatemalteco se prepara para despedir el 2026 con la tradicional carrera San Silvestre, que llenará de color y alegría las calles capitalinas."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Activista cubano afirma que EE. UU. tiene la capacidad de neutralizar al régimen y propiciar un cambio democrático",
+      "link": "https://www.prensalibre.com/internacional/activista-cubano-afirma-que-ee-uu-tiene-la-capacidad-de-neutralizar-al-regimen-y-propiciar-un-cambio-democratico-breaking/",
+      "fecha": "Wed, 30 Dec 2026 16:09:21 +0000",
+      "categoria": "Internacional",
+      "resumen": "Orlando Gutiérrez-Boronat, defensor de los derechos humanos en Cuba, analizó en entrevista cómo podría influir la reciente intervención militar de Estados Unidos en el futuro de la isla."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Elecciones generales 2027: ¿Cómo será el sorteo para colocar a los candidatos en las papeletas?",
+      "link": "https://www.prensalibre.com/guatemala/politica/elecciones-generales-2027-como-sera-el-sorteo-para-colocar-a-los-candidatos-en-las-papeletas/",
+      "fecha": "Wed, 30 Dec 2026 15:49:48 +0000",
+      "categoria": "Política",
+      "resumen": "El Diario de Centro América publica nueva disposición del TSE en la que se definirá por sorteo público el orden en que aparecerán los candidatos en las papeletas electorales."
+    },
     {
       "fuente": "Prensa Libre",
       "titulo": "Encuentran el cuerpo de Diógenes Vinicius, portero del Santos, tras varios días de búsqueda",
@@ -633,166 +793,6 @@
       "fecha": "Tue, 29 Dec 2026 06:01:00 +0000",
       "categoria": "Plumas invitadas",
       "resumen": "Están en juego los avances de la región contra el hambre."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Conred tiene pendiente entregar más de 432 mil raciones a familias afectadas por el clima",
-      "link": "https://www.prensalibre.com/guatemala/comunitario/conred-tiene-pendiente-entregar-mas-de-432-mil-raciones-a-familias-afectadas-por-el-clima/",
-      "fecha": "Tue, 29 Dec 2026 06:01:00 +0000",
-      "categoria": "Comunitario",
-      "resumen": "Institución ha distribuido el 31% de las raciones de alimentos solicitadas para las familias que perdieron sus cultivos por la variabilidad climática."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Amplía su cobertura con un nuevo Centro de Negocios en Huehuetenango",
-      "link": "https://www.prensalibre.com/economia/vida-empresarial/amplia-su-cobertura-con-un-nuevo-centro-de-negocios-en-huehuetenango/",
-      "fecha": "Tue, 29 Dec 2026 04:23:08 +0000",
-      "categoria": "Vida Empresarial",
-      "resumen": "Por su visión de acercar soluciones financieras a más guatemaltecos, facilitando el acceso a asesoría especializada y herramientas que contribuyan al fortalecimiento de su actividad productiva, InterBanco apertura un nuevo Centro de Negocios en Huehuetenango, fortaleciendo así su presencia en una de las regiones con mayor dinamismo económico del occidente del país."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Ataque armado en restaurante de la zona 9: identifican a las cuatro personas heridas",
-      "link": "https://www.prensalibre.com/guatemala/comunitario/ataque-armado-restaurante-zona-9-guatemala-cuatro-heridos-breaking/",
-      "fecha": "Tue, 29 Dec 2026 02:32:08 +0000",
-      "categoria": "Comunitario",
-      "resumen": "Investigadores de la Policía Nacional Civil localizaron indicios balísticos y un vehículo con impactos de bala, mientras buscan esclarecer las circunstancias del ataque armado capitalino."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "&#8220;Lo que ningún presidente hizo, lo está haciendo Trump&#8221;: el exilio cubano en Miami celebra el ataque de EE.UU. pese a la incertidumbre sobre lo que viene",
-      "link": "https://www.prensalibre.com/internacional/bbc-news-mundo-internacional/lo-que-ningun-presidente-hizo-lo-esta-haciendo-trump-el-exilio-cubano-en-miami-celebra-el-ataque-de-ee-uu-pese-a-la-incertidumbre-sobre-lo-que-viene/",
-      "fecha": "Tue, 29 Dec 2026 01:48:40 +0000",
-      "categoria": "BBC News Mundo",
-      "resumen": "La Pequeña Habana de Miami se llenó este lunes de personas que celebraron el ataque que EE.UU. lanzó contra Cuba esta madrugada. Sin embargo, también se oyeron que expresaron su rechazo a una guerra en la isla."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "¿Viajar en carretera para Año Nuevo? las recomendaciones de expertos para evitar accidentes de tránsito",
-      "link": "https://www.prensalibre.com/guatemala/comunitario/viajar-en-carretera-para-ano-nuevo-las-recomendaciones-de-expertos-para-evitar-accidentes-de-transito/",
-      "fecha": "Tue, 29 Dec 2026 01:07:41 +0000",
-      "categoria": "Comunitario",
-      "resumen": "En víspera de las fiestas de Año Nuevo, los viajes en carretera van en aumento, y con ello, los riesgos de sufrir algún accidente de tránsito."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Ley antilavado: CC suspende provisionalmente la clasificación como PEP de representantes del sector privado en juntas directivas",
-      "link": "https://www.prensalibre.com/economia/ley-antilavado-cc-suspende-provisionalmente-la-clasificacion-como-pep-de-representantes-del-sector-privado-en-juntas-directivas/",
-      "fecha": "Tue, 29 Dec 2026 01:00:00 +0000",
-      "categoria": "Economía",
-      "resumen": "La Corte de Constitucionalidad (CC) suspendió las disposiciones que incluían en la categoría de personas expuestas políticamente (PEP) a los representantes del sector privado organizado que integran juntas directivas de diversas entidades públicas."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Resultados de su transformación de la Agroindustria hacia la Bioindustria",
-      "link": "https://www.prensalibre.com/economia/vida-empresarial/resultados-de-su-transformacion-de-la-agroindustria-hacia-la-bioindustria/",
-      "fecha": "Tue, 29 Dec 2026 00:17:27 +0000",
-      "categoria": "Vida Empresarial",
-      "resumen": "Magdalena, la empresa de origen guatemalteco con operaciones productivas en Guatemala y Perú y un laboratorio de investigación en Portugal, presentó su Informe de Sostenibilidad 2025-2026 tras renovar su Estrategia 2030, que reúne los resultados de las operaciones en Guatemala y Perú e incluye un anexo sobre Biorbis, el laboratorio de la compañía en Portugal."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Estas son las aerolíneas que suspendieron sus vuelos a Cuba tras el reciente ataque de EE. UU.",
-      "link": "https://www.prensalibre.com/internacional/estas-son-las-aerolineas-que-suspendieron-sus-vuelos-a-cuba-tras-el-reciente-ataque-de-ee-uu/",
-      "fecha": "Mon, 28 Dec 2026 23:59:24 +0000",
-      "categoria": "Internacional",
-      "resumen": "Varias aerolíneas han suspendidos sus vuelos hacia Cuba luego del ataque confirmado por EE. UU. este 28 de diciembre."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Ricardo Arjona revela cómo compuso “Te quiero”, “Huérfano feliz” y “Ama de casa”",
-      "link": "https://www.prensalibre.com/vida/escenario/ricardo-arjona-revela-como-compuso-te-quiero-huerfano-feliz-y-ama-de-casa/",
-      "fecha": "Mon, 28 Dec 2026 23:42:43 +0000",
-      "categoria": "Escenario",
-      "resumen": "Tras el lanzamiento de varios de los 21 temas que conformarán su próximo álbum, el cantautor guatemalteco Ricardo Arjona compartió detalles sobre el proceso de composición de tres de sus canciones."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Bombas, aviones y ¿mal clima?: así fue el &#8220;meticuloso&#8221; plan de EE. UU. para atacar Cuba",
-      "link": "https://www.prensalibre.com/internacional/bombas-aviones-y-mal-clima-asi-fue-el-meticuloso-plan-de-ee-uu-para-atacar-cuba/",
-      "fecha": "Mon, 28 Dec 2026 22:34:44 +0000",
-      "categoria": "Internacional",
-      "resumen": "El jefe del Estado Mayor de EE. UU., junto a Donald Trump, detalló cómo EE. UU. elaboró el plan par efectuar el ataque en Cuba que ocurrió este 28 de diciembre."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Contrabando se incrementa en fiestas de fin de año: ¿Cuáles son los productos afectados?",
-      "link": "https://www.prensalibre.com/economia/contrabando-se-incrementa-en-fiestas-de-fin-de-ano-cuales-son-los-productos-afectados/",
-      "fecha": "Mon, 28 Dec 2026 22:25:54 +0000",
-      "categoria": "Economía",
-      "resumen": "Comercio ilegal de temporada desata preocupación por violación a normas de calidad y control tributario."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Qué dicen los expertos sobre la supuesta amenaza de los drones de Cuba a EE.UU. (y cuál es la capacidad militar de la isla)",
-      "link": "https://www.prensalibre.com/internacional/bbc-news-mundo-internacional/que-dicen-los-expertos-sobre-la-supuesta-amenaza-de-los-drones-de-cuba-a-ee-uu-y-cual-es-la-capacidad-militar-de-la-isla/",
-      "fecha": "Mon, 28 Dec 2026 22:08:56 +0000",
-      "categoria": "BBC News Mundo",
-      "resumen": "Estados Unidos asegura haber destruido un programa de armamento ofensivo cubano, pero los expertos cuestionan el alcance de la amenaza y destacan el deterioro de las Fuerzas Armadas de la isla."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Tormenta invernal golpea la costa este de EE. UU.: las zonas afectadas por lluvias, nieve y fuertes vientos",
-      "link": "https://www.prensalibre.com/internacional/tormenta-invernal-golpea-la-costa-este-de-ee-uu-las-zonas-afectadas-por-lluvias-nieve-y-fuertes-vientos/",
-      "fecha": "Mon, 28 Dec 2026 22:07:34 +0000",
-      "categoria": "Internacional",
-      "resumen": "La segunda tormenta invernal afecta el este de EE. UU. con inundaciones, fuertes vientos, retrasos en vuelos y más de 600 mil hogares sin luz."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Calcomanía y tarjeta de circulación 2026: siete datos que debe conocer antes del 31 de diciembre, aunque ya haya pagado el impuesto",
-      "link": "https://www.prensalibre.com/economia/calcomania-y-tarjeta-de-circulacion-2026-siete-datos-que-debe-conocer-antes-del-31-de-diciembre-aunque-ya-haya-pagado-el-impuesto/",
-      "fecha": "Mon, 28 Dec 2026 21:55:00 +0000",
-      "categoria": "Economía",
-      "resumen": "El plazo para pagar el impuesto de circulación 2026 vence el 30 de diciembre, mientras que para descargar la calcomanía y la tarjeta de circulación hay un día adicional. Conozca qué debe hacer antes de fin de año, incluso si ya pagó el impuesto."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "CC rechaza el quinto amparo contra el presupuesto del 2027: ¿qué sigue y qué pasará con el veto presidencial?",
-      "link": "https://www.prensalibre.com/economia/cc-rechaza-el-quinto-amparo-contra-el-presupuesto-del-2027-que-sigue-y-que-pasara-con-el-veto-presidencial/",
-      "fecha": "Mon, 28 Dec 2026 21:37:05 +0000",
-      "categoria": "Economía",
-      "resumen": "Con esta resolución, la Corte de Constitucionalidad se pronuncia sobre la última acción legal que tenía pendiente de resolver contra el Decreto 32-2026, que contiene el presupuesto nacional para el año electoral."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Astillero naval y drones: Las imágenes del supuesto armamento de Cuba que EE. UU. eliminó en La Habana",
-      "link": "https://www.prensalibre.com/internacional/astillero-naval-y-drones-las-imagenes-del-supuesto-armamento-de-cuba-que-ee-uu-elimino-en-la-habana/",
-      "fecha": "Mon, 28 Dec 2026 21:35:46 +0000",
-      "categoria": "Internacional",
-      "resumen": "Donald Trump compartió en su red Truth Social el supuesto armamento que fue eliminado tras un ataque estadounidense en Cuba."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "El futbol mexicano acompaña a Julián Quiñones tras la muerte de su esposa, Ana Gabriela Esparza",
-      "link": "https://www.prensalibre.com/deportes/futbol-internacional/el-futbol-mexicano-acompana-a-julian-quinones-tras-la-muerte-de-ana-gabriela-esparza/",
-      "fecha": "Mon, 28 Dec 2026 21:32:09 +0000",
-      "categoria": "Fútbol Internacional",
-      "resumen": "El futbol mexicano lamenta el fallecimiento de la esposa de Julián Quiñones y expresa su solidaridad con el delantero."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Año Nuevo chino 2027: cuándo inicia, animal del zodiaco, significado y lo que debe saber para celebrarlo",
-      "link": "https://www.prensalibre.com/vida/escenario/ano-nuevo-chino-2027-cuando-inicia-animal-del-zodiaco-significado-y-lo-que-debe-saber-para-celebrarlo/",
-      "fecha": "Mon, 28 Dec 2026 20:01:26 +0000",
-      "categoria": "Escenario",
-      "resumen": "Una tradición de origen oriental da la bienvenida a un nuevo ciclo, regido por un animal del zodiaco y un elemento. Esto debe saber sobre la celebración del Año Nuevo chino."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Liga Nacional: Marquense anuncia a Antonio Torres Servín como técnico para el Clausura 2027",
-      "link": "https://www.prensalibre.com/deportes/futbol-nacional/liga-nacional-marquense-anuncia-a-antonio-torres-servin-como-tecnico-para-el-clausura-2027/",
-      "fecha": "Mon, 28 Dec 2026 19:51:46 +0000",
-      "categoria": "Fútbol Nacional",
-      "resumen": "El estratega mexicano regresa al futbol guatemalteco para dirigir a los leones en el Torneo Clausura 2027."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Kylian Mbappé revela los consejos de Cristiano Ronaldo cuando fichó por el Real Madrid",
-      "link": "https://www.prensalibre.com/deportes/futbol-internacional/kylian-mbappe-revela-los-consejos-de-cristiano-ronaldo-cuando-ficho-por-el-real-madrid/",
-      "fecha": "Mon, 28 Dec 2026 18:55:17 +0000",
-      "categoria": "Fútbol Internacional",
-      "resumen": "Kylian Mbappé reveló los consejos que recibió de Cristiano Ronaldo antes de fichar por el Real Madrid y destacó su ambición goleadora."
     }
   ]
 }
