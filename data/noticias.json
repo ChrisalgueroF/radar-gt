@@ -1,7 +1,175 @@
 {
-  "actualizado": "2026-12-29T18:39:22.486Z",
+  "actualizado": "2026-12-30T00:17:19.741Z",
   "total": 99,
   "noticias": [
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Ricardo Arjona estrena el videoclip de “Ama de casa”, un adelanto de su álbum De todo un poco",
+      "link": "https://www.prensalibre.com/vida/escenario/ricardo-arjona-estrena-el-videoclip-de-ama-de-casa-un-adelanto-de-su-album-de-todo-un-poco/",
+      "fecha": "Wed, 30 Dec 2026 00:09:24 +0000",
+      "categoria": "Escenario",
+      "resumen": "El cantautor guatemalteco Ricardo Arjona estrenó el videoclip oficial de “Ama de casa”, producción con la que regresa al hotel donde comenzó su historia en México."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Ataque en restaurante de la zona 9: Ministro plantea que los atacantes habrían sido comensales",
+      "link": "https://www.prensalibre.com/guatemala/justicia/ataque-en-restaurante-de-la-zona-9-ministro-plantea-que-los-atacantes-habrian-sido-comensales-breaking/",
+      "fecha": "Tue, 29 Dec 2026 23:42:06 +0000",
+      "categoria": "Justicia",
+      "resumen": "Marco Antonio Villeda planteó que los disparos pudieron provenir de otros comensales. La Policía revisa las cámaras del restaurante donde resultaron heridas cuatro personas."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Incendio y accidentes: hechos en Guatemala afectan la movilidad en el sur este 29 de diciembre",
+      "link": "https://www.prensalibre.com/guatemala/sucesos/incendio-y-accidentes-hechos-en-guatemala-afectan-la-movilidad-en-el-sur-en-este-29-de-diciembre-breaking/",
+      "fecha": "Tue, 29 Dec 2026 23:27:45 +0000",
+      "categoria": "Sucesos",
+      "resumen": "Las autoridades de tránsito y cuerpos de socorro han informado de numerosos incidentes que podrían afectar la movilidad vehicular de Guatemala en este 29 de diciembre."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Cómo dos aviones F-16 colisionaron en un aeropuerto de Arizona y qué detalles revelaron las autoridades",
+      "link": "https://www.prensalibre.com/internacional/como-dos-aviones-f-16-colisionaron-en-un-aeropuerto-de-arizona-y-que-detalles-revelaron-las-autoridades/",
+      "fecha": "Tue, 29 Dec 2026 22:49:03 +0000",
+      "categoria": "Internacional",
+      "resumen": "Dos aviones de combate F-16 colisionaron este 29 de diciembre en un aeropuerto de Arizona."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Jose Rubén Zamora deberá enfrentar juicio por supuesta obstrucción a la justicia",
+      "link": "https://www.prensalibre.com/guatemala/justicia/jose-ruben-zamora-debera-enfrentar-juicio-por-obstruccion-a-la-justicia/",
+      "fecha": "Tue, 29 Dec 2026 22:33:00 +0000",
+      "categoria": "Justicia",
+      "resumen": "Juez rechaza la solicitud de sobreseimiento de la defensa de Zamora al considerar que existen elementos suficientes para discutir el caso en debate oral y público."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Cartaginés vs. Saprissa: fecha, hora y dónde ver la final de ida en Guatemala",
+      "link": "https://www.prensalibre.com/deportes/futbol-nacional/cartagines-vs-saprissa-fecha-hora-y-donde-ver-la-final-de-ida-en-guatemala/",
+      "fecha": "Tue, 29 Dec 2026 21:49:46 +0000",
+      "categoria": "Fútbol Nacional",
+      "resumen": "El Cartaginés, dirigido por Amarini Villatoro, recibe al Saprissa en el primer duelo de la gran final del futbol costarricense."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Caso Sean “Diddy” Combs: adelantan la fecha de su salida de prisión tras su traslado a otro centro penitenciario",
+      "link": "https://www.prensalibre.com/vida/escenario/caso-sean-diddy-combs-adelantan-la-fecha-de-su-salida-de-prision-tras-su-traslado-a-otro-centro-penitenciario/",
+      "fecha": "Tue, 29 Dec 2026 21:47:43 +0000",
+      "categoria": "Escenario",
+      "resumen": "La fecha de salida de prisión de Sean “Diddy” Combs volvió a modificarse tras su traslado a otro centro penitenciario y los señalamientos sobre supuestos privilegios."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "¿Está obligado Mauricio Tapia a salir campeón con Municipal en el Clausura 2027?",
+      "link": "https://www.prensalibre.com/deportes/futbol-nacional/esta-obligado-mauricio-tapia-a-salir-campeon-con-municipal-en-el-clausura-2027/",
+      "fecha": "Tue, 29 Dec 2026 21:40:00 +0000",
+      "categoria": "Fútbol Nacional",
+      "resumen": "El técnico argentino Mauricio Tapia llega a Municipal con una misión clara: conquistar el Clausura 2027 y responder a la exigencia roja."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "PNC analiza el perfil de las víctimas para esclarecer el ataque en un restaurante de la zona 9",
+      "link": "https://www.prensalibre.com/guatemala/justicia/pnc-analiza-el-perfil-de-las-victimas-para-esclarecer-el-ataque-en-un-restaurante-de-la-zona-9-breaking/",
+      "fecha": "Tue, 29 Dec 2026 21:37:20 +0000",
+      "categoria": "Justicia",
+      "resumen": "La Policía localizó dos vehículos abandonados, uno con reporte de robo. Según Gobernación, en los automotores había armas, municiones y chalecos antibalas."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "SAT: ¿pagará el impuesto de circulación de vehículos con tarjeta? Así funciona y esto debe saber sobre las cuotas y recargos",
+      "link": "https://www.prensalibre.com/economia/sat-pagara-el-impuesto-de-circulacion-de-vehiculos-con-tarjeta-asi-funciona-y-esto-debe-saber-sobre-las-cuotas-y-recargos/",
+      "fecha": "Tue, 29 Dec 2026 21:15:00 +0000",
+      "categoria": "Economía",
+      "resumen": "La SAT habilitó el pago de impuestos con tarjetas de crédito y débito. Conozca cómo funciona el servicio, sus modalidades y posibles recargos."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Partidos políticos hacen fila frente al TSE, pero lugar en las papeletas se definirá por sorteo",
+      "link": "https://www.prensalibre.com/guatemala/politica/partidos-politicos-hacen-fila-frente-al-tse-pero-lugar-en-las-papeletas-se-definira-por-sorteo-breaking/",
+      "fecha": "Tue, 29 Dec 2026 20:58:52 +0000",
+      "categoria": "Política",
+      "resumen": "Mientras algunos partidos políticos hacen fila en el Registro de Ciudadanos, el TSE anunció que habrá un sorteo para definir el lugar que las organizaciones políticas tendrán en las papeletas."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "MP pide retirar el antejuicio al juez Fredy Orellana por cinco posibles delitos",
+      "link": "https://www.prensalibre.com/guatemala/justicia/mp-pide-retirar-el-antejuicio-al-juez-fredy-orellana-por-cinco-posibles-delitos-breaking/",
+      "fecha": "Tue, 29 Dec 2026 20:29:57 +0000",
+      "categoria": "Justicia",
+      "resumen": "Según la denuncia, el juez Fredy Orellana habría retenido un expediente y dictado un nuevo fallo en el mismo proceso después de que una sala de Apelaciones lo apartó del caso."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "¿Cuánto durará en su fase máxima el eclipse solar del 2027, uno de los más largos del siglo XXI?",
+      "link": "https://www.prensalibre.com/vida/ciencia/eclipse-solar-del-2027-cuanto-durara-cuando-ocurrira-y-en-que-paises-sera-visible/",
+      "fecha": "Tue, 29 Dec 2026 20:22:02 +0000",
+      "categoria": "Ciencia",
+      "resumen": "El 2027 traerá uno de los eclipses solares más esperados del siglo XXI, cuya fase de totalidad superará los seis minutos. Conozca cuándo y dónde será visible."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Política monetaria 2027: qué cambia y qué se mantiene en el manejo del tipo de cambio, la inflación y la liquidez bancaria",
+      "link": "https://www.prensalibre.com/economia/politica-monetaria-2027-que-cambia-y-que-se-mantiene-en-el-manejo-del-tipo-de-cambio-la-inflacion-y-la-liquidez-bancaria/",
+      "fecha": "Tue, 29 Dec 2026 20:05:45 +0000",
+      "categoria": "Economía",
+      "resumen": "La Junta Monetaria actualizó las disposiciones para preservar la estabilidad de precios, participar en el mercado cambiario y fortalecer la coordinación entre las políticas monetaria y fiscal en el 2027, según la resolución publicada en el diario oficial."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Acuerdos de Paz cumplen 30 años en Guatemala, entre llamados al diálogo y desafíos pendientes",
+      "link": "https://www.prensalibre.com/guatemala/comunitario/guatemala-celebra-tres-decadas-de-la-firma-de-los-acuerdos-de-paz/",
+      "fecha": "Tue, 29 Dec 2026 19:48:19 +0000",
+      "categoria": "Comunitario",
+      "resumen": "Países que acompañaron el proceso de paz recuerdan la importancia del diálogo y de la concienciación a las generaciones futuras."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Google revela que sufrió un ciberataque en Navidad y explica qué información fue comprometida",
+      "link": "https://www.prensalibre.com/vida/tecnologia/google-revela-que-sufrio-un-ciberataque-en-navidad-y-explica-que-informacion-fue-comprometida/",
+      "fecha": "Tue, 29 Dec 2026 19:43:59 +0000",
+      "categoria": "Tecnología",
+      "resumen": "Google confirmó un ciberataque durante Navidad, en el que intrusos copiaron el código de dos modelos de inteligencia artificial Gemini."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Más de 930 mil vehículos tienen pendiente el impuesto de circulación del 2026 y el plazo vence el 30 de diciembre",
+      "link": "https://www.prensalibre.com/economia/mas-de-930-mil-vehiculos-tienen-pendiente-el-impuesto-de-circulacion-del-2026-y-el-plazo-vence-el-30-de-diciembre-breaking/",
+      "fecha": "Tue, 29 Dec 2026 19:40:08 +0000",
+      "categoria": "Economía",
+      "resumen": "La SAT reportó que el 13.12% del parque vehicular de Guatemala seguía sin registrar el pago. El trámite puede completarse en la Agencia Virtual y pagar con tarjeta de débito o crédito."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "La rifa que transforma vidas realizó la entrega de premios",
+      "link": "https://www.prensalibre.com/economia/vida-empresarial/la-rifa-que-transforma-vidas-realizo-la-entrega-de-premios/",
+      "fecha": "Tue, 29 Dec 2026 19:21:42 +0000",
+      "categoria": "Vida Empresarial",
+      "resumen": "Las Obras Sociales del Santo Hermano Pedro y la Asociación Amigos Pro Obras Sociales realizaron la entrega de los cuatro premios de la IX edición de la Rifa 1 Millón de Amigos."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "¿Por qué ICE mantiene bajo custodia al actor Pablo Lyle tras cumplir su pena de prisión?",
+      "link": "https://www.prensalibre.com/vida/escenario/por-que-ice-mantiene-bajo-custodia-al-actor-pablo-lyle-tras-cumplir-su-pena-de-prision/",
+      "fecha": "Tue, 29 Dec 2026 19:18:54 +0000",
+      "categoria": "Escenario",
+      "resumen": "Tras cumplir su pena de prisión, el actor mexicano Pablo Lyle quedó bajo custodia de agentes migratorios de ICE. Esto es lo que se conoce de su situación legal."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "“¿Para qué necesita Cuba drones suicidas?” EE. UU. defiende sus ataques ante la ONU",
+      "link": "https://www.prensalibre.com/internacional/para-que-necesita-cuba-drones-suicidas-ee-uu-defiende-sus-ataques-ante-la-onu/",
+      "fecha": "Tue, 29 Dec 2026 18:47:54 +0000",
+      "categoria": "Internacional",
+      "resumen": "Mike Waltz acusó a La Habana de acumular tecnología militar con posible ayuda de Irán. El Gobierno cubano negó tener armas para atacar a Estados Unidos."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Directivo del Fopavi permanece en cuidados intensivos tras ser baleado en la ruta al Atlántico",
+      "link": "https://www.prensalibre.com/guatemala/justicia/directivo-del-fopavi-permanece-en-cuidados-intensivos-tras-ser-baleado-en-la-ruta-al-atlantico-breaking/",
+      "fecha": "Tue, 29 Dec 2026 18:42:39 +0000",
+      "categoria": "Justicia",
+      "resumen": "Carlos Cumes Luc, directivo del Fondo para la Vivienda (Fopavi), fue atacado a balazos cuando se desplazaba por el kilómetro 5.5 de la ruta al Atlántico."
+    },
     {
       "fuente": "Prensa Libre",
       "titulo": "Fenómenos astronómicos de enero del 2027: lluvia de cuadrántidas, cometa y Luna llena cerca del perigeo",
@@ -9,6 +177,14 @@
       "fecha": "Tue, 29 Dec 2026 18:10:18 +0000",
       "categoria": "Ciencia",
       "resumen": "El primer mes del año ofrecerá varios fenómenos astronómicos, entre ellos una lluvia de meteoros, la Luna llena y la observación de distintos planetas. Conozca los eventos de enero."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Clausura 2027: los objetivos de Pablo De Giovi con el Cobán Imperial y su llamado a la afición",
+      "link": "https://www.prensalibre.com/deportes/futbol-nacional/clausura-2027-los-objetivos-de-pablo-de-giovi-con-el-coban-imperial-y-su-llamado-a-la-aficion/",
+      "fecha": "Tue, 29 Dec 2026 17:35:31 +0000",
+      "categoria": "Fútbol Nacional",
+      "resumen": "Los príncipes azules intensifican su preparación para el Clausura 2027, con la mirada puesta en los primeros puestos de la Liga Nacional."
     },
     {
       "fuente": "Prensa Libre",
@@ -68,7 +244,7 @@
     },
     {
       "fuente": "Prensa Libre",
-      "titulo": "Ataque armado contra fiscales del Ministerio Público en Suchitepéquez deja un herido",
+      "titulo": "Ataque armado contra fiscales del Ministerio Público en Suchitepéquez deja dos guardias heridos",
       "link": "https://www.prensalibre.com/guatemala/sucesos/ataque-armado-contra-fiscales-del-ministerio-publico-en-suchitepequez-deja-un-herido-breaking/",
       "fecha": "Tue, 29 Dec 2026 15:17:37 +0000",
       "categoria": "Sucesos",
@@ -340,7 +516,7 @@
     },
     {
       "fuente": "Prensa Libre",
-      "titulo": "El futbol mexicano acompaña a Julián Quiñones tras la muerte de Ana Gabriela Esparza",
+      "titulo": "El futbol mexicano acompaña a Julián Quiñones tras la muerte de su esposa, Ana Gabriela Esparza",
       "link": "https://www.prensalibre.com/deportes/futbol-internacional/el-futbol-mexicano-acompana-a-julian-quinones-tras-la-muerte-de-ana-gabriela-esparza/",
       "fecha": "Mon, 28 Dec 2026 21:32:09 +0000",
       "categoria": "Fútbol Internacional",
@@ -540,7 +716,7 @@
     },
     {
       "fuente": "Prensa Libre",
-      "titulo": "EN VIVO Ataque a Cuba: EE. UU. defiende en la ONU intervención militar y China “repudia” acción ordenada por Trump",
+      "titulo": "EN VIVO: EE. UU. flexibiliza las restricciones aéreas sobre Cuba pero mantiene límites en el este",
       "link": "https://www.prensalibre.com/internacional/en-vivo-ataque-de-ee-uu-contra-cuba-trump-afirma-que-ofensiva-es-para-eliminar-programa-de-drones-y-misiles-ofensivos-breaking/",
       "fecha": "Mon, 28 Dec 2026 10:16:18 +0000",
       "categoria": "Internacional",
@@ -617,182 +793,6 @@
       "fecha": "Mon, 28 Dec 2026 09:48:50 +0000",
       "categoria": "BBC News Mundo",
       "resumen": "\"Ha habido momentos de tensión y escaramuzas entre ambos viejos enemigos desde que la Revolución cubana llegó al poder en 1959. Pero nada de esta magnitud desde la invasión de Bahía de Cochinos en 1961\", comenta el corresponsal de la BBC en La Habana Will Grant."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "El Gobierno de La Habana exige &#8220;respeto a la soberanía cubana&#8221; tras el ataque de EEUU",
-      "link": "https://www.prensalibre.com/internacional/el-gobierno-de-la-habana-exige-respeto-a-la-soberania-cubana-tras-el-ataque-de-eeuu-breaking/",
-      "fecha": "Mon, 28 Dec 2026 09:33:04 +0000",
-      "categoria": "Internacional",
-      "resumen": "El Ministerio de Comunicaciones de Cuba exigió este lunes en la red social X &#8220;respeto a la soberanía cubana&#8221; tras el ataque de EE.UU. a supuestas instalaciones militares en la isla, una acción que calificó de &#8220;agresión&#8221; que &#8220;viola el derecho internacional&#8221;.\nEl presidente de Estados Unidos, Donald Trump, anunció horas antes que el Ejército de su país había lanzado un &#8220;ataque de precisión&#8221; contra Cuba para eliminar su &#8220;programa de drones y misiles ofensivos&#8221;, en una operación que, según informó, destruyó instalaciones militares cubanas "
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "EE. UU. lanza &#8220;ataque de precisión&#8221; contra Cuba y advierte de golpes &#8220;más severos&#8221;",
-      "link": "https://www.prensalibre.com/internacional/trump-anuncia-ataque-de-precision-contra-cuba-y-advierte-de-golpes-mas-severos-breaking/",
-      "fecha": "Mon, 28 Dec 2026 09:20:09 +0000",
-      "categoria": "Internacional",
-      "resumen": "El presidente de Estados Unidos, Donald Trump, anunció este lunes que el Ejército de su país lanzó un &#8220;ataque de precisión&#8221; contra Cuba para eliminar su &#8220;programa de drones y misiles ofensivos&#8221; y advirtió sobre un golpe &#8220;mucho más contundente&#8221; si La Habana responde a la ofensiva.\nTrump aseguró en su red Truth Social que el ataque &#8220;completamente exitoso&#8221; de EE.UU. fue dirigido contra las infraestructuras donde el Gobierno cubano &#8220;ha estado construyendo, ensamblando y probando diversos drones de ataque, tanto anfibios como aéreos, que podrían"
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Día de los Inocentes",
-      "link": "https://www.prensalibre.com/opinion/caricatura/dia-de-los-inocentes-2/",
-      "fecha": "Mon, 28 Dec 2026 06:06:00 +0000",
-      "categoria": "Caricatura",
-      "resumen": "Caricatura de Fo"
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Fracaso codedero: anunciado y oneroso",
-      "link": "https://www.prensalibre.com/opinion/editorial/fracaso-codedero-anunciado-y-oneroso/",
-      "fecha": "Mon, 28 Dec 2026 06:05:00 +0000",
-      "categoria": "Editorial",
-      "resumen": "Legisladores y alcaldes coaligados buscaban contar con fondos disponibles para efectuar contrataciones, a dedo."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Hegseth pregonó un auge en la contratación de soldados. Pagar a todos está resultando difícil",
-      "link": "https://www.prensalibre.com/internacional/hegseth-pregono-un-auge-en-la-contratacion-de-soldados-pagar-a-todos-esta-resultando-dificil/",
-      "fecha": "Mon, 28 Dec 2026 06:05:00 +0000",
-      "categoria": "Internacional",
-      "resumen": "El coste de la guerra contra Irán y el interés por alistarse en el ejércitoa han supuesto una carga para el presupuesto del Pentágono."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "A 30 años de los acuerdos de paz, hoy casi olvidados",
-      "link": "https://www.prensalibre.com/opinion/columnasdiarias/a-30-anos-de-los-acuerdos-de-paz-hoy-casi-olvidados/",
-      "fecha": "Mon, 28 Dec 2026 06:04:00 +0000",
-      "categoria": "Columnas Diarias",
-      "resumen": "Una de las condiciones fundamentales para ahondar en ese conocimiento histórico es renunciar a la venganza o la represalia."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Infraestructura para mejorar la movilidad",
-      "link": "https://www.prensalibre.com/opinion/columnasdiarias/infraestructura-para-mejorar-la-movilidad-2/",
-      "fecha": "Mon, 28 Dec 2026 06:03:00 +0000",
-      "categoria": "Columnas Diarias",
-      "resumen": "El país necesita cumplir la ley."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Preparándonos para el año nuevo",
-      "link": "https://www.prensalibre.com/opinion/columnasdiarias/preparandonos-para-el-ano-nuevo/",
-      "fecha": "Mon, 28 Dec 2026 06:02:00 +0000",
-      "categoria": "Columnas Diarias",
-      "resumen": "Antes de formular los propósitos para el 2027, conviene revisar cómo estamos utilizando nuestro tiempo."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Cerrando el año pensando en cómo retomar el rumbo",
-      "link": "https://www.prensalibre.com/opinion/columnasdiarias/cerrando-el-ano-pensando-en-como-retomar-el-rumbo/",
-      "fecha": "Mon, 28 Dec 2026 06:01:00 +0000",
-      "categoria": "Columnas Diarias",
-      "resumen": "La elección que se vuelve sumamente importante en el 2027 es la de legisladores."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Elecciones justas",
-      "link": "https://www.prensalibre.com/opinion/columnasdiarias/elecciones-justas/",
-      "fecha": "Mon, 28 Dec 2026 06:00:00 +0000",
-      "categoria": "Columnas Diarias",
-      "resumen": "El TSE, conforme a la Constitución, es reconocido como la autoridad máxima, neutral y exclusiva en materia política y electoral."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "&#8220;Quieren traumatizar a una generación&#8221;: los iraníes denuncian la escalada de torturas y ejecuciones",
-      "link": "https://www.prensalibre.com/internacional/bbc-news-mundo-internacional/quieren-traumatizar-a-una-generacion-los-iranies-denuncian-la-escalada-de-torturas-y-ejecuciones/",
-      "fecha": "Mon, 28 Dec 2026 04:56:07 +0000",
-      "categoria": "BBC News Mundo",
-      "resumen": "Organizaciones de derechos humanos afirman que Irán ha intensificado el uso de la tortura contra los detenidos desde la represión de enero."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Incendio de grandes proporciones alcanza viviendas en Sumpango y vecinos se suman a las labores de los bomberos",
-      "link": "https://www.prensalibre.com/guatemala/sucesos/incendio-de-grandes-proporciones-alcanza-viviendas-en-sumpango-y-vecinos-se-suman-a-las-labores-de-los-bomberos/",
-      "fecha": "Mon, 28 Dec 2026 02:35:26 +0000",
-      "categoria": "Guatemala",
-      "resumen": "Intensas llamas y enormes columnas de humo se observan en la aldea Santa Marta, Sumpango, Sacatepéquez, donde varios cuerpos de socorro trabajan para contener un incendio estructural."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Cruz Roja atiende más de 60 emergencias durante las fiestas navideñas",
-      "link": "https://www.prensalibre.com/guatemala/comunitario/cruz-roja-atiende-mas-de-60-emergencias-durante-las-fiestas-navidenas/",
-      "fecha": "Mon, 28 Dec 2026 01:06:10 +0000",
-      "categoria": "Comunitario",
-      "resumen": "Los accidentes de tránsito, los incendios y las emergencias médicas figuran entre los principales incidentes atendidos por la Cruz Roja durante las fiestas navideñas."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Transporte pesado encabeza accidentes en rutas en el 2026, según balance de Provial",
-      "link": "https://www.prensalibre.com/guatemala/comunitario/transporte-pesado-encabeza-accidentes-en-rutas-en-el-2026-segun-balance-de-provial/",
-      "fecha": "Mon, 28 Dec 2026 01:00:00 +0000",
-      "categoria": "Comunitario",
-      "resumen": "El transporte pesado es el principal vehículo involucrado en los accidentes registrados en las rutas CA-9 Norte y Sur, según información brindada por la Dirección de Provial."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Amenaza de Trump sobre Cuba divide posturas en EE. UU. y genera reacciones en la región",
-      "link": "https://www.prensalibre.com/internacional/amenaza-de-trump-sobre-cuba-divide-posturas-en-ee-uu-y-genera-reacciones-en-la-region/",
-      "fecha": "Mon, 28 Dec 2026 00:30:00 +0000",
-      "categoria": "Internacional",
-      "resumen": "Decenas de legisladores rechazan una intervención sin aval del Congreso, mientras México pide diálogo y Cuba advierte que no se rendirá."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "&#8220;¿Más hambre todavía?&#8221;: cubanos cuentan su temor y sus ansias de cambio ante una posible intervención de EE.UU.",
-      "link": "https://www.prensalibre.com/internacional/mas-hambre-todavia-cubanos-cuentan-su-temor-y-sus-ansias-de-cambio-ante-una-posible-intervencion-de-ee-uu/",
-      "fecha": "Sun, 27 Dec 2026 23:25:12 +0000",
-      "categoria": "Internacional",
-      "resumen": "Entre apagones, inflación y amenazas desde Washington, en la isla conviven el escepticismo, la preocupación y el deseo de una vida distinta."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Trump dice que EE. UU. tiene &#8220;la oportunidad de liberar Cuba&#8221; en medio de despliegue militar",
-      "link": "https://www.prensalibre.com/internacional/trump-dice-que-ee-uu-tiene-la-oportunidad-de-liberar-cuba-en-medio-de-despliegue-militar/",
-      "fecha": "Sun, 27 Dec 2026 22:16:10 +0000",
-      "categoria": "Internacional",
-      "resumen": "Trump habla de \"liberar Cuba\" mientras legisladores, incluidos republicanos, se oponen a un ataque sin autorización."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "PNC utiliza drones en operativo contra carreras clandestinas y captura a cinco motoristas en San Lucas Sacatepéquez",
-      "link": "https://www.prensalibre.com/guatemala/comunitario/pnc-despliega-operativo-contra-carreras-clandestinas-y-detecta-motocicletas-con-placas-irregulares-en-san-lucas-sacatepequez/",
-      "fecha": "Sun, 27 Dec 2026 21:38:40 +0000",
-      "categoria": "Comunitario",
-      "resumen": "Cinco motoristas fueron capturados por portar placas posiblemente falsas durante un operativo en San Lucas Sacatepéquez, donde la PNC utilizó drones tras recibir denuncias ciudadanas."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Alajuelense anuncia la salida de Óscar Ramírez tras la eliminación ante Cartaginés",
-      "link": "https://www.prensalibre.com/deportes/futbol-internacional/alajuelense-anuncia-la-salida-de-oscar-ramirez-tras-la-eliminacion-ante-cartagines-breaking/",
-      "fecha": "Sun, 27 Dec 2026 19:38:00 +0000",
-      "categoria": "Fútbol Internacional",
-      "resumen": "Óscar el “Machillo” Ramírez deja el banquillo rojinegro tras conquistar el Apertura 2025 y dos títulos consecutivos de la Copa Centroamericana."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Amarini Villatoro disputará la final con Cartaginés: fechas de los partidos ante Saprissa",
-      "link": "https://www.prensalibre.com/deportes/futbol-internacional/amarini-villatoro-disputara-la-final-con-cartagines-fechas-de-los-partidos-ante-saprissa-breaking/",
-      "fecha": "Sun, 27 Dec 2026 19:35:45 +0000",
-      "categoria": "Fútbol Internacional",
-      "resumen": "Cartaginés, el equipo del técnico guatemalteco, abrirá la serie por el título del Apertura 2026 en el Fello Meza y la cerrará en el estadio Ricardo Saprissa."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Comunidad Elefante proclama a su binomio presidencial con miras a las elecciones 2027",
-      "link": "https://www.prensalibre.com/guatemala/politica/comunidad-elefante-proclama-a-su-binomio-presidencial-con-miras-a-las-elecciones-2027/",
-      "fecha": "Sun, 27 Dec 2026 19:12:37 +0000",
-      "categoria": "Guatemala",
-      "resumen": "Comunidad Elefante proclamó a Hugo Peña y Luis Rubio como su binomio presidencial para las elecciones generales del 2027, durante su Asamblea Nacional."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Óscar Santis cierra su etapa en Brunéi y se perfila para volver a Antigua GFC",
-      "link": "https://www.prensalibre.com/deportes/futbol-nacional/oscar-santis-cierra-su-etapa-en-brunei-y-se-perfila-para-volver-a-antigua-gfc-breaking/",
-      "fecha": "Sun, 27 Dec 2026 19:04:47 +0000",
-      "categoria": "Fútbol Nacional",
-      "resumen": "El delantero guatemalteco Óscar Santis regresó al país tras su paso por el Brunei DPMM FC de Malasia  y mantiene contrato con el conjunto colonial."
     }
   ]
 }
