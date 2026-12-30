@@ -1,7 +1,87 @@
 {
-  "actualizado": "2026-12-30T07:45:10.603Z",
+  "actualizado": "2026-12-30T15:55:14.367Z",
   "total": 99,
   "noticias": [
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Encuentran el cuerpo de Diógenes Vinicius, portero del Santos, tras varios días de búsqueda",
+      "link": "https://www.prensalibre.com/deportes/futbol-internacional/hallan-el-cuerpo-de-diogenes-vinicius-portero-del-santos-tras-accidente-maritimo-en-brasil-breaking/",
+      "fecha": "Wed, 30 Dec 2026 14:46:48 +0000",
+      "categoria": "Fútbol Internacional",
+      "resumen": "El guardameta del Santos de Brasil fue encontrado sin vida después de varios días de búsqueda; en el accidente también murieron su señora madre, su hijo y la niñera."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "“No somos favoritos”: Amarini Villatoro busca su primer título fuera de Guatemala con Cartaginés",
+      "link": "https://www.prensalibre.com/deportes/futbol-nacional/no-somos-favoritos-amarini-villatoro-busca-su-primer-titulo-fuera-de-guatemala-con-cartagines/",
+      "fecha": "Wed, 30 Dec 2026 14:40:04 +0000",
+      "categoria": "Fútbol Nacional",
+      "resumen": "Amarini Villatoro afronta esta noche el primer desafío de la gran final ante Saprissa, con la ilusión de conquistar su primer título en Costa Rica."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Cómo cambiar la tarjeta de circulación y el certificado de propiedad de papel a digital antes de que la SAT los declare sin validez",
+      "link": "https://www.prensalibre.com/economia/como-cambiar-la-tarjeta-de-circulacion-y-el-certificado-de-propiedad-de-papel-a-digital-antes-de-que-la-sat-los-declare-sin-validez/",
+      "fecha": "Wed, 30 Dec 2026 14:25:00 +0000",
+      "categoria": "Economía",
+      "resumen": "Los distintivos vehiculares de papel pronto perderán validez, según la SAT. Conozca los requisitos, el costo y cómo sustituirlos por documentos electrónicos."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Paula Nicho Cúmez gana el Premio Carlos Mérida 2026",
+      "link": "https://www.prensalibre.com/vida/escenario/paula-nicho-cumez-gana-el-premio-carlos-merida-2026/",
+      "fecha": "Wed, 30 Dec 2026 13:53:34 +0000",
+      "categoria": "Escenario",
+      "resumen": "El Ministerio de Cultura y Deportes anunció que el máximo galardón a las artes  visuales fue conferido a la pintora guatemalteca, cuya trayectoria supera las cuatro décadas."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Presidente Donald Trump, junto con las naciones del Escudo de las Américas, firma una declaración conjunta sobre Cuba",
+      "link": "https://www.prensalibre.com/internacional/presidente-donald-trump-junto-con-las-naciones-del-escudo-de-las-americas-firma-una-declaracion-conjunta-sobre-cuba-breaking/",
+      "fecha": "Wed, 30 Dec 2026 13:09:46 +0000",
+      "categoria": "Internacional",
+      "resumen": "Aliados latinoamericanos de Donald Trump reconocen en una declaración conjunta las \"preocupaciones de seguridad\" que suscita Cuba."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "“Me voy a esforzar el doble de lo que hice en Santo Domingo”: la meta de María Chiroy rumbo a Lima 2027",
+      "link": "https://www.prensalibre.com/deportes/deporte-nacional/me-voy-a-esforzar-el-doble-de-lo-que-hice-en-santo-domingo-la-meta-de-maria-chiroy-rumbo-a-lima-2027/",
+      "fecha": "Wed, 30 Dec 2026 13:00:00 +0000",
+      "categoria": "Deporte Nacional",
+      "resumen": "La boxeadora guatemalteca María Victoria Chiroy cierra un 2026 histórico tras conquistar el oro en Santo Domingo y apunta a los Juegos Panamericanos de Lima 2027."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Dos directivos del Fopavi atacados a balazos en cuatro años: qué tienen en común sus trayectorias",
+      "link": "https://www.prensalibre.com/guatemala/justicia/dos-directivos-del-fopavi-atacados-a-balazos-en-cuatro-anos-que-tienen-en-comun-sus-trayectorias-breaking/",
+      "fecha": "Wed, 30 Dec 2026 12:00:00 +0000",
+      "categoria": "Justicia",
+      "resumen": "Carlos Cumes Luc, baleado el 28 de diciembre, y Luciano Colorado, excandidato de Vamos asesinado en el 2022, representaron al mismo movimiento de pobladores, que ha mantenido disputas legales con el Fopavi por la ejecución de proyectos millonarios."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Bien Hecho 2026: Cristo de la Calle, el apostolado que acompaña a quienes enfrentan la soledad y el frío de las noches",
+      "link": "https://www.prensalibre.com/guatemala/comunitario/bien-hecho-2026-cristo-de-la-calle-el-apostolado-que-acompana-a-quienes-enfrentan-la-soledad-y-el-frio-de-las-noches/",
+      "fecha": "Wed, 30 Dec 2026 10:00:00 +0000",
+      "categoria": "Comunitario",
+      "resumen": "Desde el 2019, un grupo de voluntarios recorre el Centro Histórico para dar nombre, historia y dignidad a quienes viven en la calle. Hoy trabaja para alcanzar su siguiente meta: abrir un albergue."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Bien Hecho Proyección Social: Fundación Juan Bautista Gutiérrez abre las puertas a la educación superior",
+      "link": "https://www.prensalibre.com/guatemala/comunitario/bien-hecho-proyeccion-social-fundacion-juan-bautista-gutierrez-abre-las-puertas-a-la-educacion-superior/",
+      "fecha": "Wed, 30 Dec 2026 10:00:00 +0000",
+      "categoria": "Comunitario",
+      "resumen": "La Fundación Juan Bautista Gutiérrez ha becado a 644 jóvenes para que continúen sus estudios universitarios. Este año benefició a 53."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Empleo en Guatemala 2027: las regiones y los sectores con mayores expectativas de contratación",
+      "link": "https://www.prensalibre.com/economia/empleo-en-guatemala-2027-las-regiones-y-los-sectores-con-mayores-expectativas-de-contratacion/",
+      "fecha": "Wed, 30 Dec 2026 10:00:00 +0000",
+      "categoria": "Economía",
+      "resumen": "Las perspectivas de contratación en la región Norte aumentaron 63 puntos porcentuales en un año, mientras que los sectores de recursos naturales y construcción registran los indicadores más favorables, según la encuesta de Expectativas de Empleo de ManpowerGroup."
+    },
     {
       "fuente": "Prensa Libre",
       "titulo": "Aranceles de Trump: cinco indicadores que revelan el verdadero costo de su guerra comercial",
@@ -713,86 +793,6 @@
       "fecha": "Mon, 28 Dec 2026 18:55:17 +0000",
       "categoria": "Fútbol Internacional",
       "resumen": "Kylian Mbappé reveló los consejos que recibió de Cristiano Ronaldo antes de fichar por el Real Madrid y destacó su ambición goleadora."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Capturan a dos exdirigentes interinos del Comité Olímpico Guatemalteco por presunta falsedad ideológica",
-      "link": "https://www.prensalibre.com/guatemala/justicia/capturan-a-dos-exdirigentes-interinos-del-comite-olimpico-guatemalteco-por-presunta-falsedad-ideologica-breaking/",
-      "fecha": "Mon, 28 Dec 2026 18:39:55 +0000",
-      "categoria": "Justicia",
-      "resumen": "Durante varios allanamientos fueron capturados dos exdirigentes interinos del Comité Olímpico Guatemalteco, señalados del delito de falsedad ideológica."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Ataque de EE. UU. a Cuba: la cronología de una escalada histórica",
-      "link": "https://www.prensalibre.com/internacional/ataque-de-ee-uu-a-cuba-la-cronologia-de-una-escalada-historica/",
-      "fecha": "Mon, 28 Dec 2026 18:30:30 +0000",
-      "categoria": "Internacional",
-      "resumen": "Las relaciones entre Washington y La Habana han tenido marcados altibajos, pero fue en el gobierno de Trump que se registró una escalada."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "¿Mejor que la Champions o el Balón de Oro? Cuál es el logro que Cristiano Ronaldo considera más importante en la actualidad",
-      "link": "https://www.prensalibre.com/deportes/futbol-internacional/mejor-que-la-champions-o-el-balon-de-oro-cual-es-el-logro-que-cristiano-ronaldo-considera-mas-importante-en-la-actualidad/",
-      "fecha": "Mon, 28 Dec 2026 18:17:20 +0000",
-      "categoria": "Fútbol Internacional",
-      "resumen": "El astro portugués, que acumula 992 anotaciones en su carrera, asegura que alcanzar los mil goles sería uno de los mayores logros de su vida."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Aventura al aire libre: tres destinos para disfrutar de miradores, senderismo y naturaleza",
-      "link": "https://www.prensalibre.com/vida/salud-y-familia/aventura-al-aire-libre-tres-destinos-para-disfrutar-de-miradores-senderismo-y-naturaleza/",
-      "fecha": "Mon, 28 Dec 2026 18:15:34 +0000",
-      "categoria": "Salud y Familia",
-      "resumen": "Cada descanso es una oportunidad para descubrir destinos rodeados de naturaleza y disfrutar de momentos especiales con amigos y familiares. Conozca algunos lugares que puede visitar."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Por qué es tan significativo el ataque de EE.UU. a Cuba más allá de los objetivos militares",
-      "link": "https://www.prensalibre.com/internacional/bbc-news-mundo-internacional/por-que-es-tan-significativo-el-ataque-de-ee-uu-a-cuba-mas-alla-de-los-objetivos-militares/",
-      "fecha": "Mon, 28 Dec 2026 18:14:28 +0000",
-      "categoria": "BBC News Mundo",
-      "resumen": "La acción anunciada por Trump es trascendente desde el punto de vista político e histórico, aunque sus consecuencias son inciertas."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Arévalo advierte de que ataque de EE. UU. contra Cuba constituye un precedente peligroso para la paz regional",
-      "link": "https://www.prensalibre.com/guatemala/politica/arevalo-advierte-que-ataque-de-ee-uu-contra-cuba-constituye-un-precedente-peligroso-para-la-paz-regional-breaking/",
-      "fecha": "Mon, 28 Dec 2026 17:37:27 +0000",
-      "categoria": "Política",
-      "resumen": "El presidente de Guatemala, Bernardo Arévalo, se pronuncia sobre el ataque de Estados Unidos contra Cuba y llama a las partes a evitar una escalada de la crisis."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "La Cuba que dejó atrás y a la que sueña regresar: el testimonio de un periodista tras el ataque de Estados Unidos a la isla",
-      "link": "https://www.prensalibre.com/internacional/la-cuba-que-dejo-atras-y-a-la-que-suena-regresar-el-testimonio-de-un-periodista-tras-el-ataque-de-estados-unidos-a-la-isla/",
-      "fecha": "Mon, 28 Dec 2026 17:22:00 +0000",
-      "categoria": "Internacional",
-      "resumen": "Entre el temor por su familia y el sueño de regresar a su país, un periodista cubano revela cómo se vive en la isla y qué espera ahora."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Selección de Guatemala: del 0-7 ante Argelia al 6-0 frente a El Salvador, así fue el 2026 de la Bicolor",
-      "link": "https://www.prensalibre.com/deportes/futbol-nacional/seleccion-de-guatemala-del-0-7-ante-argelia-al-6-0-frente-a-el-salvador-asi-fue-el-2026-de-la-bicolor/",
-      "fecha": "Mon, 28 Dec 2026 17:10:36 +0000",
-      "categoria": "Fútbol Nacional",
-      "resumen": "Guatemala cierra el 2026 entre avances históricos, duras derrotas y cuestionamientos al proceso de Luis Fernando Tena."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Minex confirma que más de 45 guatemaltecos viven en Cuba, y que no hay afectados por el ataque de Estados Unidos a la isla",
-      "link": "https://www.prensalibre.com/guatemala/comunitario/minex-confirma-que-mas-de-45-guatemaltecos-viven-en-cuba-y-que-no-hay-afectados-por-el-ataque-de-estados-unidos-a-la-isla/",
-      "fecha": "Mon, 28 Dec 2026 17:00:48 +0000",
-      "categoria": "Comunitario",
-      "resumen": "El Ministerio de Relaciones Exteriores da seguimiento a la situación de los guatemaltecos que residen en Cuba tras la ofensiva militar de Estados Unidos contra la isla."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Así reaccionaron los mercados tras los ataques de Estados Unidos contra Cuba",
-      "link": "https://www.prensalibre.com/economia/asi-reaccionaron-los-mercados-tras-los-ataques-de-estados-unidos-contra-cuba/",
-      "fecha": "Mon, 28 Dec 2026 17:00:00 +0000",
-      "categoria": "Economía",
-      "resumen": "Wall Street abrió en rojo este lunes y su principal indicador, el Dow Jones de Industriales, restaba un 0.35% después de que Estados Unidos lanzara una ofensiva militar contra Cuba."
     }
   ]
 }
