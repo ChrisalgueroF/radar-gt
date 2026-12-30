@@ -1,7 +1,159 @@
 {
-  "actualizado": "2026-12-30T00:17:19.741Z",
+  "actualizado": "2026-12-30T07:45:10.603Z",
   "total": 99,
   "noticias": [
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Aranceles de Trump: cinco indicadores que revelan el verdadero costo de su guerra comercial",
+      "link": "https://www.prensalibre.com/economia/aranceles-de-trump-cinco-indicadores-que-revelan-el-verdadero-costo-de-su-guerra-comercial/",
+      "fecha": "Wed, 30 Dec 2026 06:10:00 +0000",
+      "categoria": "Economía",
+      "resumen": "Tras casi dos años de medidas proteccionistas, las cifras revelan promesas incumplidas, mayores precios y una pérdida de competitividad en la economía estadounidense."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Ataques de EE. UU. contra Cuba: entre el temor a una guerra y la esperanza de un cambio político",
+      "link": "https://www.prensalibre.com/internacional/ataques-de-ee-uu-contra-cuba-entre-el-temor-a-una-guerra-y-la-esperanza-de-un-cambio-politico/",
+      "fecha": "Wed, 30 Dec 2026 06:10:00 +0000",
+      "categoria": "Internacional",
+      "resumen": "Los habitantes de la isla viven días de incertidumbre ante la posibilidad de una escalada militar, mientras crecen las expectativas de una apertura democrática."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Ampliación de Puerto Quetzal: avances del Usace, financiamiento y futuro de APM Terminals",
+      "link": "https://www.prensalibre.com/economia/ampliacion-de-puerto-quetzal-avances-del-usace-financiamiento-y-futuro-de-apm-terminals/",
+      "fecha": "Wed, 30 Dec 2026 06:10:00 +0000",
+      "categoria": "Economía",
+      "resumen": "El proyecto de ampliación y modernización de los muelles comerciales de la EPQ entró en su etapa final de planificación, a la espera de los diseños de arquitectura e ingeniería del Usace. Además, durante el primer semestre del 2027, la EPQ definirá el futuro de las operaciones de APM Terminals."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "No por mucho madrugar&#8230;",
+      "link": "https://www.prensalibre.com/opinion/caricatura/no-por-mucho-madrugar/",
+      "fecha": "Wed, 30 Dec 2026 06:07:00 +0000",
+      "categoria": "Caricatura",
+      "resumen": "Caricaturas de Fo"
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Brillantes aportes a Guatemala",
+      "link": "https://www.prensalibre.com/opinion/editorial/brillantes-aportes-a-guatemala/",
+      "fecha": "Wed, 30 Dec 2026 06:06:00 +0000",
+      "categoria": "Editorial",
+      "resumen": "Las acciones hablan y desafían."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Año Viejo en un mundo con demasiadas sorpresas",
+      "link": "https://www.prensalibre.com/opinion/columnasdiarias/ano-viejo-en-un-mundo-con-demasiadas-sorpresas/",
+      "fecha": "Wed, 30 Dec 2026 06:05:00 +0000",
+      "categoria": "Columnas Diarias",
+      "resumen": "Lo ocurrido en el mundo durante 2026 incrementó los dolores de la raza humana, casi sin excepción."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Una escuela de libertad",
+      "link": "https://www.prensalibre.com/opinion/columnasdiarias/una-escuela-de-libertad/",
+      "fecha": "Wed, 30 Dec 2026 06:04:00 +0000",
+      "categoria": "Columnas Diarias",
+      "resumen": "Cualquier afición genera comunidad y, por lo tanto, relaciones fuertes y significativas."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Más claro no canta un gallo",
+      "link": "https://www.prensalibre.com/opinion/columnasdiarias/mas-claro-no-canta-un-gallo/",
+      "fecha": "Wed, 30 Dec 2026 06:03:00 +0000",
+      "categoria": "Columnas Diarias",
+      "resumen": "Debería ponerse atención a las acciones y advertencias más recientes provenientes del país del norte."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Dramática erupción del volcán de Fuego en 2018",
+      "link": "https://www.prensalibre.com/opinion/columnasdiarias/dramatica-erupcion-del-volcan-de-fuego-en-2018/",
+      "fecha": "Wed, 30 Dec 2026 06:02:00 +0000",
+      "categoria": "Columnas Diarias",
+      "resumen": "La Cicig queda fuera de Guatemala."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "La fuerza de quienes creen",
+      "link": "https://www.prensalibre.com/opinion/columnasdiarias/la-fuerza-de-quienes-creen/",
+      "fecha": "Wed, 30 Dec 2026 06:01:00 +0000",
+      "categoria": "Columnas Diarias",
+      "resumen": "Pensar en el legado que podemos dejar y creer en el país que podemos llegar a heredar puede hacer la diferencia."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Horóscopo de hoy miércoles 30 de diciembre de 2026",
+      "link": "https://www.prensalibre.com/vida/horoscopo-de-hoy-miercoles-30-de-diciembre-de-2026/",
+      "fecha": "Wed, 30 Dec 2026 06:01:00 +0000",
+      "categoria": "Vida",
+      "resumen": "Conozca su horóscopo del día según su signo zodiacal: Aries, Tauro, Géminis, Cáncer, Leo, Virgo, Libra, Escorpio, Sagitario, Capricornio, Acuario, Piscis."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Cómo Marco Rubio, hijo de migrantes cubanos, influye en la dura política de Trump hacia América Latina",
+      "link": "https://www.prensalibre.com/internacional/bbc-news-mundo-internacional/como-marco-rubio-hijo-de-migrantes-cubanos-influye-en-la-dura-politica-de-trump-hacia-america-latina/",
+      "fecha": "Wed, 30 Dec 2026 04:58:28 +0000",
+      "categoria": "BBC News Mundo",
+      "resumen": "Marco Rubio fue en su momento uno de los principales críticos del presidente Trump. Ahora, como secretario de Estado, tiene la tarea de intentar negociar con Cuba."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Ataques armados del 28 y 29 de diciembre dejan tres muertos y cuatro heridos en restaurante de la zona 9",
+      "link": "https://www.prensalibre.com/guatemala/sucesos/ataques-armados-del-28-y-29-de-diciembre-dejan-tres-muertos-y-cuatro-heridos-en-un-restaurante-de-la-zona-9-breaking/",
+      "fecha": "Wed, 30 Dec 2026 04:08:36 +0000",
+      "categoria": "Sucesos",
+      "resumen": "Tres hombres murieron en ataques en San Miguel Petapa, Chinautla y Santiago Sacatepéquez. En Suchitepéquez, un auxiliar fiscal salió ileso y dos escoltas resultaron heridos."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "La ansiedad y los temores de los cubanos ante lo que podría suceder tras los ataques de EE.UU. en La Habana",
+      "link": "https://www.prensalibre.com/internacional/bbc-news-mundo-internacional/la-ansiedad-y-los-temores-de-los-cubanos-ante-lo-que-podria-suceder-tras-los-ataques-de-ee-uu-en-la-habana/",
+      "fecha": "Wed, 30 Dec 2026 03:15:02 +0000",
+      "categoria": "BBC News Mundo",
+      "resumen": "El ataque estadounidense a un astillero en La Habana ha generado incertidumbre entre los cubanos sobre lo que sucederá a continuación."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Rituales de Año Nuevo: Los más populares, sus orígenes y qué significa cada uno",
+      "link": "https://www.prensalibre.com/guatemala/comunitario/rituales-de-ano-nuevo-los-mas-populares-sus-origenes-y-que-significa-cada-uno/",
+      "fecha": "Wed, 30 Dec 2026 01:46:52 +0000",
+      "categoria": "Comunitario",
+      "resumen": "Desde comer 12 uvas hasta salir de casa con una maleta, existen varios rituales para despedir el año y buscar atraer la prosperidad y la abundancia."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Comparten el espíritu navideño con los niños del Hogar de Fátima",
+      "link": "https://www.prensalibre.com/economia/vida-empresarial/comparten-el-espiritu-navideno-con-los-ninos-del-hogar-de-fatima/",
+      "fecha": "Wed, 30 Dec 2026 01:46:00 +0000",
+      "categoria": "Vida Empresarial",
+      "resumen": "Santa Claus y sus duendes hicieron vivir momentos inolvidables a un grupo de niños del Hogar de Fátima, llevándoles juguetes y realizando actividades recreativas, gracias a Grupo Los Tres, importador y distribuidor exclusivo de la marca Porsche en Guatemala, bajo la iniciativa solidaria “El mejor regalo es compartir”."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "De qué hablaron Marco Rubio y el nieto de Raúl Castro tras el ataque de EE.UU. a Cuba",
+      "link": "https://www.prensalibre.com/internacional/de-que-hablaron-marco-rubio-y-el-nieto-de-raul-castro-tras-el-ataque-de-ee-uu-a-cuba/",
+      "fecha": "Wed, 30 Dec 2026 01:45:07 +0000",
+      "categoria": "Internacional",
+      "resumen": "Marco Rubio, secretario de Estado de EE. UU. habló por teléfono con el nieto del expresidente cubano Raúl Castro tras el reciente ataque en Cuba."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Agradecen la lealtad de los ganadores de sus campañas promocionales 2026",
+      "link": "https://www.prensalibre.com/economia/vida-empresarial/agradecen-la-lealtad-de-los-ganadores-de-sus-campanas-promocionales-2026/",
+      "fecha": "Wed, 30 Dec 2026 00:26:16 +0000",
+      "categoria": "Vida Empresarial",
+      "resumen": "BAC realizó la tercera edición de su Cóctel de Ganadores, una velada que sirvió para reconocer el vínculo entre la institución y sus clientes, quienes compartieron cómo el uso cotidiano de sus tarjetas les permitió disfrutar de viajes internacionales, experiencias gastronómicas y eventos exclusivos."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Dos ataques en 40 días: qué casos atiende la fiscalía de Samayac, donde trabaja Cecilio Recinos",
+      "link": "https://www.prensalibre.com/guatemala/justicia/dos-ataques-cecilio-recinos-fiscalia-samayac-breaking/",
+      "fecha": "Wed, 30 Dec 2026 00:23:01 +0000",
+      "categoria": "Justicia",
+      "resumen": "El jefe del Interior planteó esclarecer si los dos ataques contra Cecilio Recinos guardan relación con su labor en la fiscalía de Samayac, Suchitepéquez, o responden a motivos personales."
+    },
     {
       "fuente": "Prensa Libre",
       "titulo": "Ricardo Arjona estrena el videoclip de “Ama de casa”, un adelanto de su álbum De todo un poco",
@@ -9,6 +161,14 @@
       "fecha": "Wed, 30 Dec 2026 00:09:24 +0000",
       "categoria": "Escenario",
       "resumen": "El cantautor guatemalteco Ricardo Arjona estrenó el videoclip oficial de “Ama de casa”, producción con la que regresa al hotel donde comenzó su historia en México."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "¿Persistirá el frío en el país? Insivumeh revela las condiciones para Año Nuevo",
+      "link": "https://www.prensalibre.com/guatemala/comunitario/persistira-el-frio-en-el-pais-insivumeh-revela-las-condiciones-para-ano-nuevo/",
+      "fecha": "Tue, 29 Dec 2026 23:42:50 +0000",
+      "categoria": "Comunitario",
+      "resumen": "Especialista Cleofas Culajay  comparte el pronóstico del clima para este 31 de diciembre del 2026 y el 1 de enero de 2027."
     },
     {
       "fuente": "Prensa Libre",
@@ -57,6 +217,14 @@
       "fecha": "Tue, 29 Dec 2026 21:47:43 +0000",
       "categoria": "Escenario",
       "resumen": "La fecha de salida de prisión de Sean “Diddy” Combs volvió a modificarse tras su traslado a otro centro penitenciario y los señalamientos sobre supuestos privilegios."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "El niño de 11 años elegido como líder budista de Mongolia que provoca la ira de China",
+      "link": "https://www.prensalibre.com/internacional/bbc-news-mundo-internacional/el-nino-de-11-anos-elegido-como-lider-budista-de-mongolia-que-provoca-la-ira-de-china/",
+      "fecha": "Tue, 29 Dec 2026 21:44:34 +0000",
+      "categoria": "BBC News Mundo",
+      "resumen": "En 2023, el Dalái Lama reconoció públicamente al niño como el último miembro del linaje Bogd."
     },
     {
       "fuente": "Prensa Libre",
@@ -625,174 +793,6 @@
       "fecha": "Mon, 28 Dec 2026 17:00:00 +0000",
       "categoria": "Economía",
       "resumen": "Wall Street abrió en rojo este lunes y su principal indicador, el Dow Jones de Industriales, restaba un 0.35% después de que Estados Unidos lanzara una ofensiva militar contra Cuba."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Guatemala expresa preocupación por ataque de EE. UU. a Cuba y llama al diálogo",
-      "link": "https://www.prensalibre.com/guatemala/politica/gobierno-de-guatemala-sigue-de-cerca-la-situacion-en-cuba-tras-ataque-de-ee-uu-breaking/",
-      "fecha": "Mon, 28 Dec 2026 16:53:00 +0000",
-      "categoria": "Política",
-      "resumen": "Guatemala expresó preocupación por el ataque de EE. UU. a Cuba, llamó al diálogo y pidió evitar una escalada que amenace la paz regional."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "¿Quiénes ganaron los premios de LaLiga 2025-2026 en los Globe Soccer Awards?",
-      "link": "https://www.prensalibre.com/deportes/futbol-internacional/quienes-ganaron-los-premios-de-laliga-2025-2026-en-los-globe-soccer-awards/",
-      "fecha": "Mon, 28 Dec 2026 16:49:00 +0000",
-      "categoria": "Deportes",
-      "resumen": "Barcelona y Real Madrid coparon los premios de LaLiga 2025-2026, entregados este lunes en Dubái durante los Globe Soccer Awards."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Playas en Guatemala: Tres destinos ideales para explorar y descansar",
-      "link": "https://www.prensalibre.com/vida/salud-y-familia/playas-en-guatemala-tres-destinos-ideales-para-explorar-y-descansar/",
-      "fecha": "Mon, 28 Dec 2026 16:31:29 +0000",
-      "categoria": "Salud y Familia",
-      "resumen": "Caminar sobre la arena y disfrutar de la brisa son algunas de las actividades que se pueden realizar en destinos privilegiados de Guatemala, ideales para conocer en este cierre del año."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Petróleo de Texas se queda en US$81 tras decir Trump que no busca más ataques en Cuba",
-      "link": "https://www.prensalibre.com/economia/petroleo-de-texas-se-queda-en-us81-tras-decir-trump-que-no-busca-mas-ataques-en-cuba/",
-      "fecha": "Mon, 28 Dec 2026 16:13:49 +0000",
-      "categoria": "Economía",
-      "resumen": "El petróleo intermedio de Texas (WTI, en inglés) se mantuvo este lunes en los US$81 el barril después de que el presidente de Estados Unidos, Donald Trump, asegurara que no busca más ataques contra Cuba tras lanzar una ofensiva en La Habana."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Bahía de Cochinos, una de las crisis históricas entre Estados Unidos y Cuba",
-      "link": "https://www.prensalibre.com/internacional/bahia-de-cochinos-una-de-las-crisis-historicas-entre-estados-unidos-y-cuba/",
-      "fecha": "Mon, 28 Dec 2026 16:12:03 +0000",
-      "categoria": "Internacional",
-      "resumen": "El ataque de este lunes contra instalaciones militares es el primero que lanza EE. UU. contra suelo cubano desde el fracasado desembarco de Bahía de Cochinos, en abril de 1961."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Las imágenes de la destrucción causada por el bombardeo de EE.UU. en Cuba",
-      "link": "https://www.prensalibre.com/internacional/bbc-news-mundo-internacional/las-imagenes-de-la-destruccion-causada-por-el-bombardeo-de-ee-uu-en-cuba/",
-      "fecha": "Mon, 28 Dec 2026 15:41:03 +0000",
-      "categoria": "BBC News Mundo",
-      "resumen": "Trump alega que su gobierno buscaba destruir un arsenal de drones y misiles cubanos que podía ser usado en su contra, algo que la isla niega."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Latinoamérica se divide por ataque de EE. UU. contra Cuba",
-      "link": "https://www.prensalibre.com/internacional/latinoamerica-se-divide-por-ataque-de-ee-uu-contra-cuba/",
-      "fecha": "Mon, 28 Dec 2026 15:06:05 +0000",
-      "categoria": "Internacional",
-      "resumen": "Mientras unos países de la región aplauden las acciones de Washington en la isla, otros expresan su preocupación por las consecuencias de la ofensiva."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "A 30 años de la firma de la paz, Impunity Watch plantea cinco acciones para retomar la agenda",
-      "link": "https://www.prensalibre.com/guatemala/politica/a-30-anos-de-la-firma-de-la-paz-impunity-watch-plantea-cinco-acciones-para-retomar-la-agenda/",
-      "fecha": "Mon, 28 Dec 2026 14:00:00 +0000",
-      "categoria": "Guatemala",
-      "resumen": "La creación de una secretaría, una comisión multisectorial y el retorno del acompañamiento internacional figuran entre las propuestas para retomar la agenda de la paz."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "&#8220;Se veía el humo y la parte naranja oscura, como la candela&#8221;: los testimonios de los cubanos que presenciaron el ataque de EE.UU.",
-      "link": "https://www.prensalibre.com/internacional/bbc-news-mundo-internacional/se-veia-el-humo-y-la-parte-naranja-oscura-como-la-candela-los-testimonios-de-los-cubanos-que-presenciaron-el-ataque-de-ee-uu/",
-      "fecha": "Mon, 28 Dec 2026 12:34:26 +0000",
-      "categoria": "BBC News Mundo",
-      "resumen": "Varios testigos relataron el momento en que descubrieron que la isla estaba bajo ataque al escuchar el sonido de las explosiones."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Cuba asegura estar preparada para el combate y lanza advertencia tras ataque de EE. UU.",
-      "link": "https://www.prensalibre.com/internacional/cuba-asegura-estar-preparada-para-el-combate-y-lanza-advertencia-tras-ataque-de-ee-uu-breaking/",
-      "fecha": "Mon, 28 Dec 2026 12:09:59 +0000",
-      "categoria": "Internacional",
-      "resumen": "Presidente de Cuba afirma que las fuerzas armadas están listas para “repeler cualquier agresión” tras el ataque de EE. UU."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Por qué EE.UU. atacó a Cuba ahora y otras 3 preguntas clave sobre la operación militar contra la isla",
-      "link": "https://www.prensalibre.com/internacional/bbc-news-mundo-internacional/por-que-ee-uu-ataco-a-cuba-ahora-y-otras-3-preguntas-clave-sobre-la-operacion-militar-contra-la-isla/",
-      "fecha": "Mon, 28 Dec 2026 11:45:50 +0000",
-      "categoria": "BBC News Mundo",
-      "resumen": "Tras meses de tensiones, que se intensificaron en los últimos días, Washington lanzó una serie de bombardeos contra instalaciones militares de la isla caribeña."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "EN VIVO: EE. UU. flexibiliza las restricciones aéreas sobre Cuba pero mantiene límites en el este",
-      "link": "https://www.prensalibre.com/internacional/en-vivo-ataque-de-ee-uu-contra-cuba-trump-afirma-que-ofensiva-es-para-eliminar-programa-de-drones-y-misiles-ofensivos-breaking/",
-      "fecha": "Mon, 28 Dec 2026 10:16:18 +0000",
-      "categoria": "Internacional",
-      "resumen": "El embajador de Estados Unidos ante la ONU, Mike Waltz, defendió este martes ante el Consejo de Seguridad  los ataques llevados a cabo por Washington contra Cuba."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "&#8220;Esta agresión viola el derecho internacional&#8221;: el gobierno de Cuba condena el ataque de Estados Unidos contra la isla",
-      "link": "https://www.prensalibre.com/guatemala/esta-agresion-viola-el-derecho-internacional-el-gobierno-de-cuba-condena-el-ataque-de-estados-unidos-contra-la-isla/",
-      "fecha": "Mon, 28 Dec 2026 10:13:05 +0000",
-      "categoria": "Guatemala",
-      "resumen": "El presidente de Estados Unidos, Donald Trump, afirmó que el \"ataque de precisión\" destruyó \"la instalación militar y el astillero naval en el puerto de La Habana\"."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Ataque de EE. UU. contra Cuba: vehículos policiales y de bomberos se desplazan por el puerto de La Habana",
-      "link": "https://www.prensalibre.com/guatemala/ataque-de-ee-uu-contra-cuba-vehiculos-policiales-y-de-bomberos-se-desplazan-por-el-puerto-de-la-habana-breaking/",
-      "fecha": "Mon, 28 Dec 2026 10:05:36 +0000",
-      "categoria": "Guatemala",
-      "resumen": "Vehículos policiales y de salvamento cubano se desplazan   hasta el astillero de Casablanca (puerto de La Habana), zona cercana al lugar donde Estados Unidos había ordenado un ataque."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Ataque de EE.UU. contra Cuba no tiene precedentes desde el momento más álgido de la Guerra Fría",
-      "link": "https://www.prensalibre.com/internacional/bbc-news-mundo-internacional/analisis-de-la-bbc-el-ataque-de-ee-uu-contra-cuba-no-tiene-precedentes-desde-el-momento-mas-algido-de-la-guerra-fria-breaking/",
-      "fecha": "Mon, 28 Dec 2026 10:02:15 +0000",
-      "categoria": "BBC News Mundo",
-      "resumen": "Tras una escalada de las tensiones entre Cuba y Estados Unidos, y pocos días después de que el presidente estadounidense anunciara que tenía previsto emprender una acción militar contra la isla en las próximas semanas, EE.UU. lanzó un \"ataque de precisión\" contra territorio cubano.\nLa operación, anunciada por Trump en su red Truth Social, comenzó el lunes a las 02:00 EST (07:00 GMT) y alcanzó cuatro instalaciones militares, según informaron funcionarios estadounidenses a CBS News, socio de la BBC en EE.UU.\nEE.UU. lanzó un \"ataque de precisión contra Cuba para eliminar su programa ofensivo de d"
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Seis ministerios no alcanzan el 90% de ejecución presupuestaria a pocos días de concluir el 2026",
-      "link": "https://www.prensalibre.com/guatemala/politica/seis-ministerios-no-alcanzan-el-90-de-ejecucion-presupuestaria-a-pocos-dias-de-concluir-el-2026/",
-      "fecha": "Mon, 28 Dec 2026 10:01:00 +0000",
-      "categoria": "Guatemala",
-      "resumen": "El Gobierno tiene pendientes de ejecutar más de Q19 mil millones, mientras el Ministerio de Comunicaciones registra el porcentaje de ejecución más bajo de los 14 ministerios."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Turismo en Guatemala: visitas crecen, pero no al ritmo que se espera",
-      "link": "https://www.prensalibre.com/economia/turismo-en-guatemala-visitas-crecen-pero-no-al-ritmo-que-se-espera/",
-      "fecha": "Mon, 28 Dec 2026 10:00:00 +0000",
-      "categoria": "Economía",
-      "resumen": "Guatemala alcanzaría un nuevo récord de visitantes extranjeros pese a crecer menos de los previsto para el 2026.  Mientras el Inguat no identifica indicios de que las recientes advertencias de seguridad afecten la llegada de visitantes estadounidenses, la Cámara de Turismo reporta cancelaciones de reservas, principalmente vinculadas con viajes de negocios."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Narcotráfico, extradiciones y condenas: los círculos cercanos de los 20 políticos a quienes EE. UU. revocó o negó la visa",
-      "link": "https://www.prensalibre.com/guatemala/justicia/narcotrafico-extradiciones-y-condenas-los-circulos-cercanos-de-los-20-politicos-a-quienes-ee-uu-revoco-o-nego-la-visa/",
-      "fecha": "Mon, 28 Dec 2026 10:00:00 +0000",
-      "categoria": "Guatemala",
-      "resumen": "Entre los familiares de los políticos a quienes EE. UU. revocó o negó la visa figuran personas condenadas por narcotráfico y lavado de dinero en EE. UU. y Guatemala"
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Bien Hecho 2026: Un descubrimiento arqueológico en Xultún permitió identificar al autor de una antigua fórmula matemática maya",
-      "link": "https://www.prensalibre.com/vida/ciencia/bien-hecho-2026-un-descubrimiento-arqueologico-en-xultun-permitio-identificar-al-autor-de-una-antigua-formula-matematica-maya/",
-      "fecha": "Mon, 28 Dec 2026 10:00:00 +0000",
-      "categoria": "Ciencia",
-      "resumen": "El hallazgo de una estructura en el sitio arqueológico San Bartolo-Xultún permitió a los investigadores identificar, por primera vez, la autoría de un matemático-astrónomo maya del período Clásico Tardío."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Qué se sabe sobre el ataque de &#8220;precisión&#8221; que EE.UU. lanzó contra Cuba",
-      "link": "https://www.prensalibre.com/internacional/bbc-news-mundo-internacional/que-se-sabe-sobre-el-ataque-de-precision-que-ee-uu-lanzo-contra-cuba/",
-      "fecha": "Mon, 28 Dec 2026 09:49:20 +0000",
-      "categoria": "BBC News Mundo",
-      "resumen": "El ataque de EE.UU. contra Cuba ocurre tras semanas de tensión entre ambos países y la movilización de equipos, personal y naves militares estadounidenses."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Análisis de la BBC: &#8220;Nada de esta magnitud había ocurrido desde la invasión de Bahía de Cochinos en 1961&#8221;",
-      "link": "https://www.prensalibre.com/internacional/bbc-news-mundo-internacional/analisis-de-la-bbc-el-ataque-de-ee-uu-contra-cuba-no-tiene-precedentes-desde-el-momento-mas-algido-de-la-guerra-fria-2/",
-      "fecha": "Mon, 28 Dec 2026 09:48:50 +0000",
-      "categoria": "BBC News Mundo",
-      "resumen": "\"Ha habido momentos de tensión y escaramuzas entre ambos viejos enemigos desde que la Revolución cubana llegó al poder en 1959. Pero nada de esta magnitud desde la invasión de Bahía de Cochinos en 1961\", comenta el corresponsal de la BBC en La Habana Will Grant."
     }
   ]
 }
