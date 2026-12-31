@@ -1,7 +1,87 @@
 {
-  "actualizado": "2026-12-30T21:56:18.896Z",
+  "actualizado": "2026-12-31T02:23:21.174Z",
   "total": 99,
   "noticias": [
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "¿Trump evalúa nuevos ataques contra Irán? qué detalles revelan medios de EE. UU.",
+      "link": "https://www.prensalibre.com/internacional/trump-evalua-nuevos-ataques-contra-iran-que-detalles-revelan-medios-de-ee-uu/",
+      "fecha": "Thu, 31 Dec 2026 01:00:01 +0000",
+      "categoria": "Internacional",
+      "resumen": "Medios de EE. UU. informaron que Trump sopesa la posibilidad de reanudar operaciones militares de gran escala contra Irán."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Por qué Trump declaró la Ruta 66 como sendero histórico de EE. UU.",
+      "link": "https://www.prensalibre.com/internacional/por-que-trump-declaro-la-ruta-66-como-sendero-historico-de-ee-uu/",
+      "fecha": "Thu, 31 Dec 2026 00:08:09 +0000",
+      "categoria": "Internacional",
+      "resumen": "El presidente de Estados Unidos, Donald Trump, firmó este miércoles un proyecto de ley para designar la legendaria Ruta 66 como sendero histórico de EE.UU."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Deportaciones desde EE. UU. y México al país crecieron 32%, detalla Migración",
+      "link": "https://www.prensalibre.com/guatemala/migrantes/deportaciones-desde-ee-uu-y-mexico-al-pais-crecieron-32-detalla-migracion/",
+      "fecha": "Wed, 30 Dec 2026 23:27:13 +0000",
+      "categoria": "Migrantes",
+      "resumen": "Repunte responde a las medidas migratorias adoptadas en Estados Unidos y México, así como a las llamadas autodeportaciones."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "¿Qué récord histórico consiguió Luis Enrique en el futbol francés durante el 2026?",
+      "link": "https://www.prensalibre.com/deportes/futbol-internacional/que-record-historico-consiguio-luis-enrique-en-el-futbol-frances-durante-el-2026/",
+      "fecha": "Wed, 30 Dec 2026 23:22:54 +0000",
+      "categoria": "Fútbol Internacional",
+      "resumen": "El París Saint-Germain cierra un 2026 histórico, con cinco títulos conquistados y nuevos récords bajo la dirección de Luis Enrique."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "¿Qué se sabe de Joviel Acevedo tras el allanamiento en la Casa del Maestro y la orden de captura?",
+      "link": "https://www.prensalibre.com/guatemala/justicia/joviel-acevedo-orden-captura-steg-lavado-dinero-breaking/",
+      "fecha": "Wed, 30 Dec 2026 23:21:23 +0000",
+      "categoria": "Justicia",
+      "resumen": "La orden de captura contra Joviel Acevedo, confirmada por fuentes judiciales, se dictó en un expediente por lavado de dinero que permanece bajo reserva judicial."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "LeBron James cumple 42 años con una misión pendiente y lejos de despedirse de la NBA",
+      "link": "https://www.prensalibre.com/deportes/deporte-internacional/lebron-james-cumple-42-anos-con-una-mision-pendiente-y-lejos-de-despedirse-de-la-nba/",
+      "fecha": "Wed, 30 Dec 2026 22:43:36 +0000",
+      "categoria": "Deporte Internacional",
+      "resumen": "LeBron James celebra sus 42 años en la élite de la NBA, con cuatro anillos en su palmarés y el desafío de conquistar su quinto campeonato."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "&#8220;No estamos dispuestos a rendirnos y arrodillarnos ante el imperio&#8221;: el desafío del presidente Díaz-Canel a EE.UU. tras el ataque contra Cuba",
+      "link": "https://www.prensalibre.com/internacional/bbc-news-mundo-internacional/no-estamos-dispuestos-a-rendirnos-y-arrodillarnos-ante-el-imperio-el-desafio-del-presidente-diaz-canel-a-ee-uu-tras-el-ataque-contra-cuba/",
+      "fecha": "Wed, 30 Dec 2026 22:27:11 +0000",
+      "categoria": "BBC News Mundo",
+      "resumen": "En un programa de la radio estatal, el presidente cubano adoptó una postura desafiante dos días después de que el ejército estadounidense lanzara un ataque contra un astillero en La Habana."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "¿Cuba ha negociado o dialogado con EE. UU.? qué han dicho las autoridades tras el ataque en La Habana",
+      "link": "https://www.prensalibre.com/internacional/cuba-ha-negociado-o-dialogado-con-ee-uu-que-han-dicho-las-autoridades-tras-el-ataque-en-la-habana/",
+      "fecha": "Wed, 30 Dec 2026 22:12:38 +0000",
+      "categoria": "Internacional",
+      "resumen": "Funcionarios de Cuba han mencionado si la isla ha negociado o dialogado con Estados Unidos tras el ataque en La Habana ocurrido el pasado 28 de diciembre."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Hallazgo de una fotoperiodista muerta desata controversia en México",
+      "link": "https://www.prensalibre.com/internacional/hallazgo-de-una-fotoperiodista-muerta-desata-controversia-en-mexico/",
+      "fecha": "Wed, 30 Dec 2026 22:08:18 +0000",
+      "categoria": "Internacional",
+      "resumen": "Familia de víctima había denunciado presuntas irregularidades durante la investigacióin y búsqueda y exige respuestas de las autoridades."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Caso Roberto Arzú: los vehículos, armas y otros hallazgos que dejó una jornada de ocho allanamientos",
+      "link": "https://www.prensalibre.com/guatemala/justicia/caso-roberto-arzu-los-vehiculos-armas-y-otros-hallazgos-que-dejo-una-jornada-de-ocho-allanamientos-breaking/",
+      "fecha": "Wed, 30 Dec 2026 22:04:25 +0000",
+      "categoria": "Justicia",
+      "resumen": "El MP investiga el origen de los recursos utilizados para adquirir seis vehículos localizados en diligencias que un informe policial vincula con el caso Arzú."
+    },
     {
       "fuente": "Prensa Libre",
       "titulo": "Trump dice al Congreso que ordenó el ataque contra Cuba para “proteger el territorio de Estados Unidos”",
@@ -12,7 +92,7 @@
     },
     {
       "fuente": "Prensa Libre",
-      "titulo": "Semana Santa 2027: Irtra agota reservas en tres días y adelanta cuándo abrirá las de 2028",
+      "titulo": "Irtra llena sus hostales para Semana Santa 2027 en tres días y adelanta cuándo abrirá las reservas para 2028",
       "link": "https://www.prensalibre.com/economia/semana-santa-2027-irtra-agota-reservas-en-tres-dias-y-adelanta-cuando-abrira-las-de-2028/",
       "fecha": "Wed, 30 Dec 2026 21:16:01 +0000",
       "categoria": "Economía",
@@ -713,86 +793,6 @@
       "fecha": "Tue, 29 Dec 2026 10:00:00 +0000",
       "categoria": "Economía",
       "resumen": "Con el respaldo de más de 700 inversionistas, el proyecto vial ofrece una alternativa para mejorar la movilidad, la seguridad y la productividad en la costa sur del país, méritos por los que recibe el reconocimiento Bien Hecho 2026 de Prensa Libre en la categoría empresarial."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Guatemala y su papel en el añejo conflicto entre Cuba y Estados Unidos: el entrenamiento, la finca y el perdón",
-      "link": "https://www.prensalibre.com/guatemala/politica/guatemala-y-su-papel-en-el-anejo-conflicto-entre-cuba-y-estados-unidos-el-entrenamiento-la-finca-y-el-perdon/",
-      "fecha": "Tue, 29 Dec 2026 09:55:00 +0000",
-      "categoria": "Política",
-      "resumen": "Guatemala fue escenario de los preparativos para la invasión de la Bahía de Cochinos, la que hasta ayer fue la mayor operación militar contra la dictadura cubana; un episodio que décadas después motivó una disculpa oficial."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Ataque de Estados Unidos a Cuba: ¿qué impacto podría tener en las exportaciones de Guatemala y las rutas comerciales de la región?",
-      "link": "https://www.prensalibre.com/economia/ataque-de-estados-unidos-a-cuba-que-impacto-podria-tener-en-las-exportaciones-de-guatemala-y-las-rutas-comerciales-de-la-region/",
-      "fecha": "Tue, 29 Dec 2026 06:10:00 +0000",
-      "categoria": "Economía",
-      "resumen": "Guatemala mantiene una histórica relación comercial con Cuba, aunque el intercambio entre ambos países ha disminuido en el último lustro. Se espera que las actividades comerciales y las rutas logísticas marítimas no se vean afectadas."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Antes de que termine el año",
-      "link": "https://www.prensalibre.com/opinion/caricatura/antes-de-que-termine-el-ano/",
-      "fecha": "Tue, 29 Dec 2026 06:07:00 +0000",
-      "categoria": "Caricatura",
-      "resumen": "Caricaturas de Fo"
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Los cubanos merecen una Cuba democrática",
-      "link": "https://www.prensalibre.com/opinion/editorial/los-cubanos-merecen-una-cuba-democratica/",
-      "fecha": "Tue, 29 Dec 2026 06:06:00 +0000",
-      "categoria": "Editorial",
-      "resumen": "La prioridad para Cuba debe ser la renovación institucional y las garantías; no el control de sus riquezas."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "¿Cómo se alcanza la paz?",
-      "link": "https://www.prensalibre.com/opinion/columnasdiarias/como-se-alcanza-la-paz/",
-      "fecha": "Tue, 29 Dec 2026 06:05:00 +0000",
-      "categoria": "Columnas Diarias",
-      "resumen": "Han pasado 30 años desde que se firmó la paz"
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Más allá del salario mínimo",
-      "link": "https://www.prensalibre.com/opinion/columnasdiarias/mas-alla-del-salario-minimo/",
-      "fecha": "Tue, 29 Dec 2026 06:04:00 +0000",
-      "categoria": "Columnas Diarias",
-      "resumen": "El trabajador y el empresario se necesitan; el problema es un Estado que tiene malos administradores."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Hobbes, Aristóteles y una hamaca",
-      "link": "https://www.prensalibre.com/opinion/columnasdiarias/hobbes-aristoteles-y-una-hamaca/",
-      "fecha": "Tue, 29 Dec 2026 06:03:00 +0000",
-      "categoria": "Columnas Diarias",
-      "resumen": "No nacemos educados, tolerantes, respetuosos, solidarios o responsables: nos hacemos."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "La sinfonía oculta en Belén: engranajes del propósito humano",
-      "link": "https://www.prensalibre.com/opinion/plumas-invitadas/la-sinfonia-oculta-en-belen-engranajes-del-proposito-humano/",
-      "fecha": "Tue, 29 Dec 2026 06:02:00 +0000",
-      "categoria": "Plumas invitadas",
-      "resumen": "En este mundo no hay personajes de relleno ni piezas que sobren."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Horóscopo de hoy martes 29 de diciembre de 2026",
-      "link": "https://www.prensalibre.com/vida/horoscopo-de-hoy-martes-29-de-diciembre-de-2026/",
-      "fecha": "Tue, 29 Dec 2026 06:01:00 +0000",
-      "categoria": "Vida",
-      "resumen": "Conozca su horóscopo del día según su signo zodiacal: Aries, Tauro, Géminis, Cáncer, Leo, Virgo, Libra, Escorpio, Sagitario, Capricornio, Acuario, Piscis."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "El Niño: tenemos las herramientas para evitar que se convierta en una crisis",
-      "link": "https://www.prensalibre.com/opinion/plumas-invitadas/el-nino-tenemos-las-herramientas-para-evitar-que-se-convierta-en-una-crisis/",
-      "fecha": "Tue, 29 Dec 2026 06:01:00 +0000",
-      "categoria": "Plumas invitadas",
-      "resumen": "Están en juego los avances de la región contra el hambre."
     }
   ]
 }
