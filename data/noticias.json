@@ -1,7 +1,135 @@
 {
-  "actualizado": "2026-12-31T02:23:21.174Z",
+  "actualizado": "2026-12-31T10:27:08.780Z",
   "total": 99,
   "noticias": [
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Unión Europea aplica ley contra la deforestación: los nuevos desafíos para cinco sectores exportadores de Guatemala",
+      "link": "https://www.prensalibre.com/economia/union-europea-aplica-ley-contra-la-deforestacion-los-nuevos-desafios-para-cinco-sectores-exportadores-de-guatemala/",
+      "fecha": "Thu, 31 Dec 2026 10:00:00 +0000",
+      "categoria": "Economía",
+      "resumen": "Los productores nacionales deberán acreditar el origen de sus mercancías y el cumplimiento de la legislación local para atender las exigencias del mercado comunitario."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Personaje Deportivo 2026: María Alejandra Higueros, el año que la llevó a la cima del taekwondo mundial",
+      "link": "https://www.prensalibre.com/deportes/deporte-nacional/personaje-deportivo-2026-maria-alejandra-higueros-el-ano-que-la-llevo-a-la-cima-del-taekwondo-mundial/",
+      "fecha": "Thu, 31 Dec 2026 10:00:00 +0000",
+      "categoria": "Deporte Nacional",
+      "resumen": "Entre medallas y reconocimientos, María Alejandra Higueros cierra un año memorable tras alcanzar el primer lugar de la clasificación mundial de poomsae freestyle del taekwondo."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Mineduc agiliza la regularización de 506 escuelas para invertir en infraestructura con fondos del Estado",
+      "link": "https://www.prensalibre.com/guatemala/comunitario/mineduc-agiliza-la-regularizacion-de-506-escuelas-para-invertir-en-infraestructura-con-fondos-del-estado/",
+      "fecha": "Thu, 31 Dec 2026 10:00:00 +0000",
+      "categoria": "Comunitario",
+      "resumen": "La falta de certeza jurídica de los terrenos escolares ha limitado la inversión pública en infraestructura educativa. El Mineduc busca superar esa barrera en el 2027."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Partidos políticos piden al TSE priorizar cuatro temas de camino a las elecciones generales del 2027",
+      "link": "https://www.prensalibre.com/guatemala/politica/partidos-politicos-piden-al-tse-priorizar-cuatro-temas-de-camino-a-las-elecciones-generales-del-2027/",
+      "fecha": "Thu, 31 Dec 2026 10:00:00 +0000",
+      "categoria": "Guatemala",
+      "resumen": "La convocatoria para las elecciones generales está prevista para el 22 de enero.  Los partidos políticos advierten al TSE la necesidad de priorizar algunos temas."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Guatemala alcanza récord de remesas familiares en 2026 y proyecta superar los US$28 mil millones en 2027",
+      "link": "https://www.prensalibre.com/economia/guatemala-alcanza-record-de-remesas-familiares-en-2026-y-proyecta-superar-los-us28-mil-millones-en-2027/",
+      "fecha": "Thu, 31 Dec 2026 06:10:00 +0000",
+      "categoria": "Economía",
+      "resumen": "Guatemala estableció un récord en el ingreso de divisas por remesas familiares, al superar los US$26 mil 652 millones hasta el 24 de diciembre. Al cierre del año, estos flujos equivaldrían al 20.2% del producto interno bruto (PIB), informó una fuente oficial."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Año viejo",
+      "link": "https://www.prensalibre.com/opinion/caricatura/ano-viejo/",
+      "fecha": "Thu, 31 Dec 2026 06:07:00 +0000",
+      "categoria": "Caricatura",
+      "resumen": "Caricaturas de Fo"
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "El país al que retornan más de 66 mil migrantes",
+      "link": "https://www.prensalibre.com/opinion/editorial/el-pais-al-que-retornan-mas-de-66-mil-migrantes/",
+      "fecha": "Thu, 31 Dec 2026 06:06:00 +0000",
+      "categoria": "Editorial",
+      "resumen": "Los miles de retornados guatemaltecos implican un desafío para el Estado de Guatemala, en cuanto a su reinserción laboral y económica."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Paz para las niñas y los niños en 2027",
+      "link": "https://www.prensalibre.com/opinion/columnasdiarias/paz-para-las-ninas-y-los-ninos-en-2027/",
+      "fecha": "Thu, 31 Dec 2026 06:05:00 +0000",
+      "categoria": "Columnas Diarias",
+      "resumen": "La paz permite que cada niña y niño vivan como tales, porque la paz es un derecho, no un privilegio."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "La hora de Cuba",
+      "link": "https://www.prensalibre.com/opinion/columnasdiarias/la-hora-de-cuba/",
+      "fecha": "Thu, 31 Dec 2026 06:04:00 +0000",
+      "categoria": "Columnas Diarias",
+      "resumen": "El derecho debe velar por la justicia; no puede justificar crímenes ni violaciones de los derechos individuales."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Imperfecta, pero…",
+      "link": "https://www.prensalibre.com/opinion/columnasdiarias/imperfecta-pero/",
+      "fecha": "Thu, 31 Dec 2026 06:03:00 +0000",
+      "categoria": "Columnas Diarias",
+      "resumen": "Aplicando criterios razonables, pertenecemos a un grupo reducido de naciones democráticas, la cuarta parte de los países del mundo. No debemos despreciar esa posición."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Soberanía como escudo de tiranía",
+      "link": "https://www.prensalibre.com/opinion/columnasdiarias/soberania-como-escudo-de-tirania/",
+      "fecha": "Thu, 31 Dec 2026 06:02:00 +0000",
+      "categoria": "Columnas Diarias",
+      "resumen": "El régimen cubano es un anacronismo desgastado, intolerante y represivo."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Con voz propia en Ginebra",
+      "link": "https://www.prensalibre.com/opinion/columnasdiarias/con-voz-propia-en-ginebra/",
+      "fecha": "Thu, 31 Dec 2026 06:01:00 +0000",
+      "categoria": "Columnas Diarias",
+      "resumen": "Una misión pequeña que aprendió a defender los intereses de Guatemala ante las grandes potencias."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Horóscopo de hoy jueves 31 de diciembre de 2026",
+      "link": "https://www.prensalibre.com/vida/horoscopo-de-hoy-jueves-31-de-diciembre-de-2026/",
+      "fecha": "Thu, 31 Dec 2026 06:01:00 +0000",
+      "categoria": "Vida",
+      "resumen": "Conozca su horóscopo del día según su signo zodiacal: Aries, Tauro, Géminis, Cáncer, Leo, Virgo, Libra, Escorpio, Sagitario, Capricornio, Acuario, Piscis."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Las otras elecciones que tendrán impacto en la justicia y en los derechos humanos en el 2027",
+      "link": "https://www.prensalibre.com/guatemala/politica/las-otras-elecciones-que-tendran-impacto-en-la-justicia-y-en-los-derechos-humanos-en-el-2027/",
+      "fecha": "Thu, 31 Dec 2026 06:01:00 +0000",
+      "categoria": "Guatemala",
+      "resumen": "Además de las elecciones para la renovación del presidente, diputados y alcaldes también se renueva la junta directiva del Cang, el Inacif y la PDH."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Por qué Corea del Sur pasó de ser un país &#8220;exportador de bebés&#8221; a cerrar el año sin autorizar ninguna adopción internacional",
+      "link": "https://www.prensalibre.com/internacional/bbc-news-mundo-internacional/por-que-corea-del-sur-paso-de-ser-un-pais-exportador-de-bebes-a-cerrar-el-ano-sin-autorizar-ninguna-adopcion-internacional/",
+      "fecha": "Thu, 31 Dec 2026 04:58:06 +0000",
+      "categoria": "BBC News Mundo",
+      "resumen": "La revelación de una serie de irregularidades ocurridas en los últimos años ha llevado a las autoridades del país asiático a cerrar las puertas a la adopción de niños por parte de familias extranjeras."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Cartaginés de Amarini Villatoro rescata un empate y definirá el título en casa de Saprissa",
+      "link": "https://www.prensalibre.com/deportes/futbol-nacional/cartagines-de-amarini-villatoro-rescata-un-empate-y-definira-el-titulo-en-casa-de-saprissa/",
+      "fecha": "Thu, 31 Dec 2026 04:29:46 +0000",
+      "categoria": "Fútbol Nacional",
+      "resumen": "Amarini Villatoro mantiene vivo el sueño de conquistar su primer título en Costa Rica, tras el empate 1-1 de Cartaginés ante Saprissa."
+    },
     {
       "fuente": "Prensa Libre",
       "titulo": "¿Trump evalúa nuevos ataques contra Irán? qué detalles revelan medios de EE. UU.",
@@ -665,134 +793,6 @@
       "fecha": "Tue, 29 Dec 2026 18:10:18 +0000",
       "categoria": "Ciencia",
       "resumen": "El primer mes del año ofrecerá varios fenómenos astronómicos, entre ellos una lluvia de meteoros, la Luna llena y la observación de distintos planetas. Conozca los eventos de enero."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Clausura 2027: los objetivos de Pablo De Giovi con el Cobán Imperial y su llamado a la afición",
-      "link": "https://www.prensalibre.com/deportes/futbol-nacional/clausura-2027-los-objetivos-de-pablo-de-giovi-con-el-coban-imperial-y-su-llamado-a-la-aficion/",
-      "fecha": "Tue, 29 Dec 2026 17:35:31 +0000",
-      "categoria": "Fútbol Nacional",
-      "resumen": "Los príncipes azules intensifican su preparación para el Clausura 2027, con la mirada puesta en los primeros puestos de la Liga Nacional."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "3 de los momentos más tensos de la turbulenta relación entre Cuba y EE.UU.",
-      "link": "https://www.prensalibre.com/internacional/bbc-news-mundo-internacional/3-de-los-momentos-mas-tensos-de-la-turbulenta-relacion-entre-cuba-y-ee-uu/",
-      "fecha": "Tue, 29 Dec 2026 17:35:27 +0000",
-      "categoria": "BBC News Mundo",
-      "resumen": "El bombardeo del 28 de diciembre es el último episodio de una turbulenta relación marcada por la tensión desde hace más de un siglo."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Tribunal de Honor del Cang admite denuncia contra Patricia Gámez y pide al TSE registros de Firmes y Calidad",
-      "link": "https://www.prensalibre.com/guatemala/politica/tribunal-de-honor-del-cang-admite-denuncia-contra-patricia-gamez-y-pide-al-tse-registros-de-firmes-y-calidad-breaking/",
-      "fecha": "Tue, 29 Dec 2026 17:23:05 +0000",
-      "categoria": "Política",
-      "resumen": "El tribunal dio nueve días a Patricia Gámez y a la tesorera Karla Díaz para presentar su defensa y pidió al TSE verificar si alguna figura como candidata para las elecciones generales del 2027."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Selección de Brasil: Ancelotti pidió rivales europeos y la Canarinha ya tiene dos pruebas para abrir el 2027",
-      "link": "https://www.prensalibre.com/deportes/futbol-internacional/seleccion-de-brasil-ancelotti-pidio-rivales-europeos-y-la-canarinha-ya-tiene-dos-pruebas-para-abrir-el-2027/",
-      "fecha": "Tue, 29 Dec 2026 17:14:09 +0000",
-      "categoria": "Fútbol Internacional",
-      "resumen": "Brasil inicia un nuevo año con dos exigentes desafíos europeos para fortalecer el proyecto deportivo de Carlo Ancelotti."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Las imágenes satelitales que muestran el antes y el después del ataque de EE.UU. contra Cuba",
-      "link": "https://www.prensalibre.com/internacional/bbc-news-mundo-internacional/las-imagenes-satelitales-que-muestran-el-antes-y-el-despues-del-ataque-de-ee-uu-contra-cuba/",
-      "fecha": "Tue, 29 Dec 2026 16:46:58 +0000",
-      "categoria": "BBC News Mundo",
-      "resumen": "Las imágenes del lugar exacto donde ocurrió el ataque perpetrado por EE.UU. tomadas antes y después permiten visualizar el daño provocado por las explosiones."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Dos personas mueren en ataque armado en la ruta al Pacífico, Villa Nueva",
-      "link": "https://www.prensalibre.com/guatemala/sucesos/ataque-armado-en-la-ruta-al-pacifico-deja-dos-muertos-en-barcena-villa-nueva-breaking/",
-      "fecha": "Tue, 29 Dec 2026 16:14:39 +0000",
-      "categoria": "Sucesos",
-      "resumen": "La PMT informó que hallaron un arma de fuego y un casco de motorista junto a una de las víctimas del ataque en el kilómetro 22 de la ruta al Pacífico, en Bárcena."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Supuesta discusión termina con tres hombres muertos en una vivienda de Champerico",
-      "link": "https://www.prensalibre.com/guatemala/sucesos/supuesta-discusion-termina-con-tres-hombres-muertos-en-una-vivienda-de-champerico-breaking/",
-      "fecha": "Tue, 29 Dec 2026 15:39:07 +0000",
-      "categoria": "Sucesos",
-      "resumen": "Tres hombres, entre ellos dos menores de edad, murieron en un hecho armado en una vivienda de Champerico, Retalhuleu."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Condenan a asesor del Congreso por crimen contra trabajador de entidad bancaria",
-      "link": "https://www.prensalibre.com/guatemala/justicia/condenan-a-asesor-del-congreso-por-crimen-contra-trabajador-de-entidad-bancaria/",
-      "fecha": "Tue, 29 Dec 2026 15:23:08 +0000",
-      "categoria": "Justicia",
-      "resumen": "Los hechos ocurrieron luego de un incidente de tránsito el 14 de octubre de 2026 en la zona 4 de la ciudad de Guatemala."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Ataque armado contra fiscales del Ministerio Público en Suchitepéquez deja dos guardias heridos",
-      "link": "https://www.prensalibre.com/guatemala/sucesos/ataque-armado-contra-fiscales-del-ministerio-publico-en-suchitepequez-deja-un-herido-breaking/",
-      "fecha": "Tue, 29 Dec 2026 15:17:37 +0000",
-      "categoria": "Sucesos",
-      "resumen": "Vehículo en el que se movilizaba personal del Ministerio Público fue atacado en la ruta de San Bernardino a Samayac, Suchitepéquez."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Guatemala figura entre los países afectados por los desastres climáticos más devastadores de 2026",
-      "link": "https://www.prensalibre.com/guatemala/comunitario/guatemala-figura-entre-los-paises-afectados-por-los-desastres-climaticos-mas-devastadores-de-2026/",
-      "fecha": "Tue, 29 Dec 2026 14:00:00 +0000",
-      "categoria": "Comunitario",
-      "resumen": "Un informe internacional destaca las consecuencias de la sequía en Guatemala, donde tres millones de personas afrontan una crisis alimentaria, entre otros efectos del cambio climático."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Análisis BBC: Trump optó por un ataque limitado contra Cuba, pero lo que viene ahora es incierto",
-      "link": "https://www.prensalibre.com/internacional/bbc-news-mundo-internacional/analisis-bbc-trump-opto-por-un-ataque-limitado-contra-cuba-pero-lo-que-viene-ahora-es-incierto/",
-      "fecha": "Tue, 29 Dec 2026 11:57:55 +0000",
-      "categoria": "BBC News Mundo",
-      "resumen": "Los bombardeos del lunes por parte de EE.UU. abren una campaña de presión por una Cuba “libre” que, según analistas, puede derivar en un conflicto largo y sin salida clara."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "3 posibles respuestas de Cuba al ataque de EE.UU.",
-      "link": "https://www.prensalibre.com/internacional/bbc-news-mundo-internacional/3-posibles-respuestas-de-cuba-al-ataque-de-ee-uu/",
-      "fecha": "Tue, 29 Dec 2026 10:57:23 +0000",
-      "categoria": "BBC News Mundo",
-      "resumen": "Según los expertos consultados por BBC Mundo, La Habana tiene escaso margen de maniobra para responder a los bombardeos de Washington."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Ataque de EE. UU. a Cuba: excanciller propone que Guatemala respalde una transición democrática en la isla",
-      "link": "https://www.prensalibre.com/guatemala/politica/los-escenarios-diplomaticos-tras-el-ataque-estadounidense-contra-cuba-y-la-postura-de-guatemala/",
-      "fecha": "Tue, 29 Dec 2026 10:00:00 +0000",
-      "categoria": "Política",
-      "resumen": "Excanciller, Luis Fernando Andrade Falla, cuestiona la postura del presidente Bernardo Arévalo y analiza los cambios en las alianzas internacionales de Cuba tras el ataque estadounidense."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Bien hecho: Club Constelación Quetzal acerca la astronomía a nuevas generaciones",
-      "link": "https://www.prensalibre.com/vida/ciencia/bien-hecho-club-constelacion-quetzal-acerca-la-astronomia-a-nuevas-generaciones/",
-      "fecha": "Tue, 29 Dec 2026 10:00:00 +0000",
-      "categoria": "Ciencia",
-      "resumen": "El Club Constelación Quetzal, fundado por David  y su madre, Pamela López, es un espacio gratuito donde niños y adolescentes aprenden y comparten su pasión por el universo."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "MEM confirma rechazo de oferta por Q375.4 millones para el cierre del campo Xan y prepara nueva licitación",
-      "link": "https://www.prensalibre.com/economia/mem-confirma-rechazo-de-oferta-por-q375-4-millones-para-el-cierre-del-campo-xan-y-prepara-nueva-licitacion/",
-      "fecha": "Tue, 29 Dec 2026 10:00:00 +0000",
-      "categoria": "Economía",
-      "resumen": "La compañía oferente cuestiona la calificación obtenida y sostiene que cumplió con los requisitos, mientras las autoridades defienden la decisión de no adjudicar el concurso."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Bien Hecho 2026: Xochi y la apuesta empresarial por mejorar la movilidad por la costa sur de Guatemala",
-      "link": "https://www.prensalibre.com/economia/bien-hecho-2026-xochi-y-la-apuesta-empresarial-por-mejorar-la-movilidad-por-la-costa-sur-de-guatemala/",
-      "fecha": "Tue, 29 Dec 2026 10:00:00 +0000",
-      "categoria": "Economía",
-      "resumen": "Con el respaldo de más de 700 inversionistas, el proyecto vial ofrece una alternativa para mejorar la movilidad, la seguridad y la productividad en la costa sur del país, méritos por los que recibe el reconocimiento Bien Hecho 2026 de Prensa Libre en la categoría empresarial."
     }
   ]
 }
