@@ -1,7 +1,31 @@
 {
-  "actualizado": "2027-01-01T00:10:00.742Z",
+  "actualizado": "2027-01-01T07:58:31.330Z",
   "total": 99,
   "noticias": [
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Horóscopo de hoy viernes 1 de enero de 2027",
+      "link": "https://www.prensalibre.com/vida/horoscopo-de-hoy-viernes-1-de-enero-de-2027/",
+      "fecha": "Fri, 01 Jan 2027 06:01:00 +0000",
+      "categoria": "Vida",
+      "resumen": "Conozca su horóscopo del día según su signo zodiacal: Aries, Tauro, Géminis, Cáncer, Leo, Virgo, Libra, Escorpio, Sagitario, Capricornio, Acuario, Piscis."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Los expertos que se rebelan ante el pesimismo y creen que la humanidad puede evitar el fin del mundo",
+      "link": "https://www.prensalibre.com/tecnologia-mig/bbc-news-mundo-tecnologia/los-expertos-que-se-rebelan-ante-el-pesimismo-y-creen-que-la-humanidad-puede-evitar-el-fin-del-mundo/",
+      "fecha": "Fri, 01 Jan 2027 04:58:22 +0000",
+      "categoria": "BBC News Mundo",
+      "resumen": "En 2026 surgieron predicciones apocalípticas sobre el fin del mundo. ¿Cuáles son las amenazas reales y dónde es que los expertos encuentran la esperanza?"
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "De Bridgerton a Wednesday: las series que regresan y los nuevos estrenos que marcarán el 2027",
+      "link": "https://www.prensalibre.com/vida/escenario/de-bridgerton-a-wednesday-las-series-que-regresan-y-los-nuevos-estrenos-que-marcaran-el-2027/",
+      "fecha": "Fri, 01 Jan 2027 00:58:18 +0000",
+      "categoria": "Escenario",
+      "resumen": "Las plataformas de streaming se preparan para un año lleno de estrenos que incluirá nuevas temporadas de series favoritas, el regreso de historias conocidas y producciones inéditas."
+    },
     {
       "fuente": "Prensa Libre",
       "titulo": "Impuesto de vehículo 2026: cuánto aumenta la deuda por cada día de atraso",
@@ -769,30 +793,6 @@
       "fecha": "Wed, 30 Dec 2026 01:45:07 +0000",
       "categoria": "Internacional",
       "resumen": "Marco Rubio, secretario de Estado de EE. UU. habló por teléfono con el nieto del expresidente cubano Raúl Castro tras el reciente ataque en Cuba."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Agradecen la lealtad de los ganadores de sus campañas promocionales 2026",
-      "link": "https://www.prensalibre.com/economia/vida-empresarial/agradecen-la-lealtad-de-los-ganadores-de-sus-campanas-promocionales-2026/",
-      "fecha": "Wed, 30 Dec 2026 00:26:16 +0000",
-      "categoria": "Vida Empresarial",
-      "resumen": "BAC realizó la tercera edición de su Cóctel de Ganadores, una velada que sirvió para reconocer el vínculo entre la institución y sus clientes, quienes compartieron cómo el uso cotidiano de sus tarjetas les permitió disfrutar de viajes internacionales, experiencias gastronómicas y eventos exclusivos."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Dos ataques en 40 días: qué casos atiende la fiscalía de Samayac, donde trabaja Cecilio Recinos",
-      "link": "https://www.prensalibre.com/guatemala/justicia/dos-ataques-cecilio-recinos-fiscalia-samayac-breaking/",
-      "fecha": "Wed, 30 Dec 2026 00:23:01 +0000",
-      "categoria": "Justicia",
-      "resumen": "El jefe del Interior planteó esclarecer si los dos ataques contra Cecilio Recinos guardan relación con su labor en la fiscalía de Samayac, Suchitepéquez, o responden a motivos personales."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Ricardo Arjona estrena el videoclip de “Ama de casa”, un adelanto de su álbum De todo un poco",
-      "link": "https://www.prensalibre.com/vida/escenario/ricardo-arjona-estrena-el-videoclip-de-ama-de-casa-un-adelanto-de-su-album-de-todo-un-poco/",
-      "fecha": "Wed, 30 Dec 2026 00:09:24 +0000",
-      "categoria": "Escenario",
-      "resumen": "El cantautor guatemalteco Ricardo Arjona estrenó el videoclip oficial de “Ama de casa”, producción con la que regresa al hotel donde comenzó su historia en México."
     }
   ]
 }
