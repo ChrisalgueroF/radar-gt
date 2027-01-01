@@ -1,7 +1,103 @@
 {
-  "actualizado": "2026-12-31T18:32:18.742Z",
+  "actualizado": "2027-01-01T00:10:00.742Z",
   "total": 99,
   "noticias": [
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Impuesto de vehículo 2026: cuánto aumenta la deuda por cada día de atraso",
+      "link": "https://www.prensalibre.com/economia/impuesto-de-vehiculo-2026-cuanto-aumenta-la-deuda-por-cada-dia-de-atraso/",
+      "fecha": "Fri, 01 Jan 2027 00:01:00 +0000",
+      "categoria": "Economía",
+      "resumen": "Tras vencer el plazo para pagar el impuesto de circulación de vehículos 2026, conozca las multas, los recargos y cómo reducir la sanción por incumplimiento."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Cuaresma y Semana Santa 2027 en Guatemala: cuándo será el Miércoles de Ceniza, el Domingo de Ramos y el Triduo Pascual",
+      "link": "https://www.prensalibre.com/vida/salud-y-familia/cuaresma-y-semana-santa-2027-en-guatemala-cuando-sera-el-miercoles-de-ceniza-el-domingo-de-ramos-y-el-triduo-pascual/",
+      "fecha": "Thu, 31 Dec 2026 23:41:54 +0000",
+      "categoria": "Salud y Familia",
+      "resumen": "Guatemala se prepara para dos de los períodos más significativos para los fieles católicos: la Cuaresma y la Semana Santa. Estas son las fechas clave que debe conocer."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Carrera San Silvestre 2026: González y Aroche conquistan una nueva edición marcada por la velocidad y los disfraces",
+      "link": "https://www.prensalibre.com/deportes/futbol-nacional/carrera-san-silvestre-2026-gonzalez-y-aroche-conquistan-una-nueva-edicion-marcada-por-la-velocidad-y-los-disfraces/",
+      "fecha": "Thu, 31 Dec 2026 21:40:00 +0000",
+      "categoria": "Deportes",
+      "resumen": "Miles de corredores de todas las edades llenaron de color y alegría las calles de la capital, mientras Alberto González y Viviana Aroche se consagraron como los grandes vencedores de la tradicional competencia."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Por qué Trump ha prohibido la venta de coches chinos en EE.UU. hasta 2042",
+      "link": "https://www.prensalibre.com/internacional/bbc-news-mundo-internacional/por-que-trump-ha-prohibido-la-venta-de-coches-chinos-en-ee-uu-hasta-2042/",
+      "fecha": "Thu, 31 Dec 2026 21:27:39 +0000",
+      "categoria": "BBC News Mundo",
+      "resumen": "La nueva ley cierra hasta 2042 el mercado estadounidense a los fabricantes chinos de automóviles, cuya expansión mundial preocupa cada vez más a sus competidores occidentales."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Ciclo escolar 2027 en Guatemala: cuándo comienzan y terminan las clases en los sectores público y privado",
+      "link": "https://www.prensalibre.com/vida/salud-y-familia/ciclo-escolar-2027-en-guatemala-cuando-comienzan-y-terminan-las-clases-en-los-sectores-publico-y-privado/",
+      "fecha": "Thu, 31 Dec 2026 21:06:21 +0000",
+      "categoria": "Salud y Familia",
+      "resumen": "El Ministerio de Educación estableció las fechas de inicio y finalización de clases, los períodos de descanso y el cierre del ciclo escolar 2027 para las distintas modalidades educativas."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Provial refuerza operativos por viajes de Fin de Año en Guatemala: qué rutas tendrán más tránsito",
+      "link": "https://www.prensalibre.com/guatemala/comunitario/provial-refuerza-operativos-por-viajes-de-fin-de-ano-en-guatemala-que-rutas-tendran-mas-transito/",
+      "fecha": "Thu, 31 Dec 2026 20:30:44 +0000",
+      "categoria": "Comunitario",
+      "resumen": "Provial reforzará sus operativos este 31 de diciembre y el 1 de enero en diferentes rutas de Guatemala por aumento de viajes por Fin de Año."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "&#8220;Ni las amenazas ni los peligros han terminado&#8221;: Las advertencias de Díaz-Canel a los cubanos",
+      "link": "https://www.prensalibre.com/internacional/ni-las-amenazas-ni-los-peligros-han-terminado-las-advertencias-de-diaz-canel-a-los-cubanos/",
+      "fecha": "Thu, 31 Dec 2026 20:19:40 +0000",
+      "categoria": "Internacional",
+      "resumen": "Las autoridades de la isla han asegurado que están en \"plena disposición combativa\" para resguardar su territorio."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Un nuevo proyecto residencial en uno de los principales sectores corporativos",
+      "link": "https://www.prensalibre.com/economia/vida-empresarial/un-nuevo-proyecto-residencial-en-uno-de-los-principales-sectores-corporativos/",
+      "fecha": "Thu, 31 Dec 2026 19:49:58 +0000",
+      "categoria": "Vida Empresarial",
+      "resumen": "Una propuesta que combina amplitud habitacional, diseño arquitectónico y espacios orientados al bienestar, Decaterra, desarrolladora con más de 20 años de experiencia en el mercado inmobiliario guatemalteco, presenta Torre Sevilla."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Quemaduras durante las fiestas de Año Nuevo: cómo actuar en casa y a qué números de emergencia llamar",
+      "link": "https://www.prensalibre.com/vida/salud-y-familia/quemaduras-durante-las-fiestas-de-ano-nuevo-como-actuar-en-casa-y-a-que-numeros-de-emergencia-llamar/",
+      "fecha": "Thu, 31 Dec 2026 19:22:49 +0000",
+      "categoria": "Salud y Familia",
+      "resumen": "Durante las celebraciones de Año Nuevo, el uso de pirotecnia y la manipulación de alimentos y líquidos calientes pueden representar riesgos, principalmente para los niños."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Cuáles son las carreteras de Guatemala que más accidentes registraron en 2026, según Provial",
+      "link": "https://www.prensalibre.com/guatemala/comunitario/cuales-son-las-carreteras-de-guatemala-que-mas-accidentes-registraron-en-2026-segun-provial/",
+      "fecha": "Thu, 31 Dec 2026 19:17:23 +0000",
+      "categoria": "Comunitario",
+      "resumen": "Provial detalló cuántos accidentes han registrado en las principales rutas de Guatemala a lo largo del 2026."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Caso Lívingston: cómo la desaparición de Ángel Chub, repartidor de agua, desencadenó disturbios y un linchamiento bajo estado de sitio",
+      "link": "https://www.prensalibre.com/guatemala/sucesos/caso-livingston-como-la-desaparicion-de-angel-chub-repartidor-de-agua-desencadeno-disturbios-y-un-linchamiento-bajo-estado-de-sitio-breaking/",
+      "fecha": "Thu, 31 Dec 2026 19:02:00 +0000",
+      "categoria": "Sucesos",
+      "resumen": "Un cartel convocó a vecinos para buscar al trabajador desaparecido el 29 de diciembre. Reportes policiales documentan dos capturas, agresiones y daños al juzgado local."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Endrick estará fuera por una fractura y Courtois es duda para los próximos partidos del Real Madrid",
+      "link": "https://www.prensalibre.com/deportes/futbol-internacional/endrick-estara-fuera-por-una-fractura-y-courtois-es-duda-para-los-proximos-partidos-del-real-madrid/",
+      "fecha": "Thu, 31 Dec 2026 18:36:55 +0000",
+      "categoria": "Fútbol Internacional",
+      "resumen": "Las lesiones golpean al Real Madrid, que pierde a Endrick por una fractura y mantiene la incertidumbre sobre la recuperación de Courtois."
+    },
     {
       "fuente": "Prensa Libre",
       "titulo": "Comunicaciones suma un nuevo refuerzo nacional y apuesta por Kevin Ramírez para el Clausura 2027",
@@ -697,102 +793,6 @@
       "fecha": "Wed, 30 Dec 2026 00:09:24 +0000",
       "categoria": "Escenario",
       "resumen": "El cantautor guatemalteco Ricardo Arjona estrenó el videoclip oficial de “Ama de casa”, producción con la que regresa al hotel donde comenzó su historia en México."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "¿Persistirá el frío en el país? Insivumeh revela las condiciones para Año Nuevo",
-      "link": "https://www.prensalibre.com/guatemala/comunitario/persistira-el-frio-en-el-pais-insivumeh-revela-las-condiciones-para-ano-nuevo/",
-      "fecha": "Tue, 29 Dec 2026 23:42:50 +0000",
-      "categoria": "Comunitario",
-      "resumen": "Especialista Cleofas Culajay  comparte el pronóstico del clima para este 31 de diciembre del 2026 y el 1 de enero de 2027."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Ataque en restaurante de la zona 9: Ministro plantea que los atacantes habrían sido comensales",
-      "link": "https://www.prensalibre.com/guatemala/justicia/ataque-en-restaurante-de-la-zona-9-ministro-plantea-que-los-atacantes-habrian-sido-comensales-breaking/",
-      "fecha": "Tue, 29 Dec 2026 23:42:06 +0000",
-      "categoria": "Justicia",
-      "resumen": "Marco Antonio Villeda planteó que los disparos pudieron provenir de otros comensales. La Policía revisa las cámaras del restaurante donde resultaron heridas cuatro personas."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Incendio y accidentes: hechos en Guatemala afectan la movilidad en el sur este 29 de diciembre",
-      "link": "https://www.prensalibre.com/guatemala/sucesos/incendio-y-accidentes-hechos-en-guatemala-afectan-la-movilidad-en-el-sur-en-este-29-de-diciembre-breaking/",
-      "fecha": "Tue, 29 Dec 2026 23:27:45 +0000",
-      "categoria": "Sucesos",
-      "resumen": "Las autoridades de tránsito y cuerpos de socorro han informado de numerosos incidentes que podrían afectar la movilidad vehicular de Guatemala en este 29 de diciembre."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Cómo dos aviones F-16 colisionaron en un aeropuerto de Arizona y qué detalles revelaron las autoridades",
-      "link": "https://www.prensalibre.com/internacional/como-dos-aviones-f-16-colisionaron-en-un-aeropuerto-de-arizona-y-que-detalles-revelaron-las-autoridades/",
-      "fecha": "Tue, 29 Dec 2026 22:49:03 +0000",
-      "categoria": "Internacional",
-      "resumen": "Dos aviones de combate F-16 colisionaron este 29 de diciembre en un aeropuerto de Arizona."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Jose Rubén Zamora deberá enfrentar juicio por supuesta obstrucción a la justicia",
-      "link": "https://www.prensalibre.com/guatemala/justicia/jose-ruben-zamora-debera-enfrentar-juicio-por-obstruccion-a-la-justicia/",
-      "fecha": "Tue, 29 Dec 2026 22:33:00 +0000",
-      "categoria": "Justicia",
-      "resumen": "Juez rechaza la solicitud de sobreseimiento de la defensa de Zamora al considerar que existen elementos suficientes para discutir el caso en debate oral y público."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Cartaginés vs. Saprissa: fecha, hora y dónde ver la final de ida en Guatemala",
-      "link": "https://www.prensalibre.com/deportes/futbol-nacional/cartagines-vs-saprissa-fecha-hora-y-donde-ver-la-final-de-ida-en-guatemala/",
-      "fecha": "Tue, 29 Dec 2026 21:49:46 +0000",
-      "categoria": "Fútbol Nacional",
-      "resumen": "El Cartaginés, dirigido por Amarini Villatoro, recibe al Saprissa en el primer duelo de la gran final del futbol costarricense."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Caso Sean “Diddy” Combs: adelantan la fecha de su salida de prisión tras su traslado a otro centro penitenciario",
-      "link": "https://www.prensalibre.com/vida/escenario/caso-sean-diddy-combs-adelantan-la-fecha-de-su-salida-de-prision-tras-su-traslado-a-otro-centro-penitenciario/",
-      "fecha": "Tue, 29 Dec 2026 21:47:43 +0000",
-      "categoria": "Escenario",
-      "resumen": "La fecha de salida de prisión de Sean “Diddy” Combs volvió a modificarse tras su traslado a otro centro penitenciario y los señalamientos sobre supuestos privilegios."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "El niño de 11 años elegido como líder budista de Mongolia que provoca la ira de China",
-      "link": "https://www.prensalibre.com/internacional/bbc-news-mundo-internacional/el-nino-de-11-anos-elegido-como-lider-budista-de-mongolia-que-provoca-la-ira-de-china/",
-      "fecha": "Tue, 29 Dec 2026 21:44:34 +0000",
-      "categoria": "BBC News Mundo",
-      "resumen": "En 2023, el Dalái Lama reconoció públicamente al niño como el último miembro del linaje Bogd."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "¿Está obligado Mauricio Tapia a salir campeón con Municipal en el Clausura 2027?",
-      "link": "https://www.prensalibre.com/deportes/futbol-nacional/esta-obligado-mauricio-tapia-a-salir-campeon-con-municipal-en-el-clausura-2027/",
-      "fecha": "Tue, 29 Dec 2026 21:40:00 +0000",
-      "categoria": "Fútbol Nacional",
-      "resumen": "El técnico argentino Mauricio Tapia llega a Municipal con una misión clara: conquistar el Clausura 2027 y responder a la exigencia roja."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "PNC analiza el perfil de las víctimas para esclarecer el ataque en un restaurante de la zona 9",
-      "link": "https://www.prensalibre.com/guatemala/justicia/pnc-analiza-el-perfil-de-las-victimas-para-esclarecer-el-ataque-en-un-restaurante-de-la-zona-9-breaking/",
-      "fecha": "Tue, 29 Dec 2026 21:37:20 +0000",
-      "categoria": "Justicia",
-      "resumen": "La Policía localizó dos vehículos abandonados, uno con reporte de robo. Según Gobernación, en los automotores había armas, municiones y chalecos antibalas."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "SAT: ¿pagará el impuesto de circulación de vehículos con tarjeta? Así funciona y esto debe saber sobre las cuotas y recargos",
-      "link": "https://www.prensalibre.com/economia/sat-pagara-el-impuesto-de-circulacion-de-vehiculos-con-tarjeta-asi-funciona-y-esto-debe-saber-sobre-las-cuotas-y-recargos/",
-      "fecha": "Tue, 29 Dec 2026 21:15:00 +0000",
-      "categoria": "Economía",
-      "resumen": "La SAT habilitó el pago de impuestos con tarjetas de crédito y débito. Conozca cómo funciona el servicio, sus modalidades y posibles recargos."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Partidos políticos hacen fila frente al TSE, pero lugar en las papeletas se definirá por sorteo",
-      "link": "https://www.prensalibre.com/guatemala/politica/partidos-politicos-hacen-fila-frente-al-tse-pero-lugar-en-las-papeletas-se-definira-por-sorteo-breaking/",
-      "fecha": "Tue, 29 Dec 2026 20:58:52 +0000",
-      "categoria": "Política",
-      "resumen": "Mientras algunos partidos políticos hacen fila en el Registro de Ciudadanos, el TSE anunció que habrá un sorteo para definir el lugar que las organizaciones políticas tendrán en las papeletas."
     }
   ]
 }
