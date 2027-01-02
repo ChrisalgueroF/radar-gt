@@ -1,7 +1,31 @@
 {
-  "actualizado": "2027-01-02T03:13:26.030Z",
+  "actualizado": "2027-01-02T11:13:38.219Z",
   "total": 99,
   "noticias": [
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Espanyol vs. Barcelona: Día, hora y posibles alineaciones del derbi",
+      "link": "https://www.prensalibre.com/guatemala/espanyol-vs-barcelona-dia-hora-y-posibles-alineaciones-del-derbi/",
+      "fecha": "Sat, 02 Jan 2027 10:00:00 +0000",
+      "categoria": "Guatemala",
+      "resumen": "El Espanyol buscará aprovechar su buen momento y romper la racha de doce victorias consecutivas del Barcelona, que llega al derbi como líder de LaLiga y con Lamine Yamal de regreso."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Por qué Trump vuelve a ordenar un ataque contra Irán y por qué ahora, días después del ataque contra Cuba",
+      "link": "https://www.prensalibre.com/internacional/bbc-news-mundo-internacional/por-que-trump-vuelve-a-ordenar-un-ataque-contra-iran-y-por-que-ahora-dias-despues-del-ataque-contra-cuba/",
+      "fecha": "Sat, 02 Jan 2027 08:52:39 +0000",
+      "categoria": "BBC News Mundo",
+      "resumen": "El incremento de operaciones militares en el extranjero se produce a días de que el mandatario pierda el control de las dos cámaras en el Capitolio."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Horóscopo de hoy sábado 2 de enero de 2027",
+      "link": "https://www.prensalibre.com/vida/horoscopo-de-hoy-sabado-2-de-enero-de-2027/",
+      "fecha": "Sat, 02 Jan 2027 06:01:00 +0000",
+      "categoria": "Vida",
+      "resumen": "Conozca su horóscopo del día según su signo zodiacal: Aries, Tauro, Géminis, Cáncer, Leo, Virgo, Libra, Escorpio, Sagitario, Capricornio, Acuario, Piscis."
+    },
     {
       "fuente": "Prensa Libre",
       "titulo": "Irán lanza &#8220;decenas de misiles&#8221; a Israel que hacen sonar las alarmas antiaéreas",
@@ -769,30 +793,6 @@
       "fecha": "Wed, 30 Dec 2026 23:21:23 +0000",
       "categoria": "Justicia",
       "resumen": "La orden de captura contra Joviel Acevedo, confirmada por fuentes judiciales, se dictó en un expediente por lavado de dinero que permanece bajo reserva judicial."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "LeBron James cumple 42 años con una misión pendiente y lejos de despedirse de la NBA",
-      "link": "https://www.prensalibre.com/deportes/deporte-internacional/lebron-james-cumple-42-anos-con-una-mision-pendiente-y-lejos-de-despedirse-de-la-nba/",
-      "fecha": "Wed, 30 Dec 2026 22:43:36 +0000",
-      "categoria": "Deporte Internacional",
-      "resumen": "LeBron James celebra sus 42 años en la élite de la NBA, con cuatro anillos en su palmarés y el desafío de conquistar su quinto campeonato."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "&#8220;No estamos dispuestos a rendirnos y arrodillarnos ante el imperio&#8221;: el desafío del presidente Díaz-Canel a EE.UU. tras el ataque contra Cuba",
-      "link": "https://www.prensalibre.com/internacional/bbc-news-mundo-internacional/no-estamos-dispuestos-a-rendirnos-y-arrodillarnos-ante-el-imperio-el-desafio-del-presidente-diaz-canel-a-ee-uu-tras-el-ataque-contra-cuba/",
-      "fecha": "Wed, 30 Dec 2026 22:27:11 +0000",
-      "categoria": "BBC News Mundo",
-      "resumen": "En un programa de la radio estatal, el presidente cubano adoptó una postura desafiante dos días después de que el ejército estadounidense lanzara un ataque contra un astillero en La Habana."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "¿Cuba ha negociado o dialogado con EE. UU.? qué han dicho las autoridades tras el ataque en La Habana",
-      "link": "https://www.prensalibre.com/internacional/cuba-ha-negociado-o-dialogado-con-ee-uu-que-han-dicho-las-autoridades-tras-el-ataque-en-la-habana/",
-      "fecha": "Wed, 30 Dec 2026 22:12:38 +0000",
-      "categoria": "Internacional",
-      "resumen": "Funcionarios de Cuba han mencionado si la isla ha negociado o dialogado con Estados Unidos tras el ataque en La Habana ocurrido el pasado 28 de diciembre."
     }
   ]
 }
