@@ -1,13 +1,93 @@
 {
-  "actualizado": "2027-01-02T11:13:38.219Z",
+  "actualizado": "2027-01-02T18:04:09.992Z",
   "total": 99,
   "noticias": [
     {
       "fuente": "Prensa Libre",
+      "titulo": "Petróleo repunta en cinco días y  amenaza con llegar a US$115 el barril en los próximos días, según analistas",
+      "link": "https://www.prensalibre.com/internacional/petroleo-repunta-en-cinco-dias-y-amenaza-con-llegar-a-us115-el-barril-en-los-proximos-dias-segun-analistas/",
+      "fecha": "Sat, 02 Jan 2027 17:42:00 +0000",
+      "categoria": "Internacional",
+      "resumen": "De los ataques contra Cuba a la ofensiva contra Irán, cinco días de tensiones geopolíticas han sacudido los mercados internacionales del petróleo."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "“Lograremos una victoria total”: 10 frases de Donald Trump sobre Irán, Venezuela y Groenlandia",
+      "link": "https://www.prensalibre.com/internacional/trump-acusa-a-iran-de-mentir-10-frases-de-su-conferencia-sobre-la-guerra-venezuela-y-groenlandia-breaking/",
+      "fecha": "Sat, 02 Jan 2027 17:36:30 +0000",
+      "categoria": "Internacional",
+      "resumen": "El presidente de Estados Unidos justificó la reanudación de los ataques contra Irán y se refirió a los demócratas, Venezuela, Groenlandia y el petróleo mundial."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Amarini Villatoro desafía al equipo más laureado de Costa Rica en busca de una corona histórica",
+      "link": "https://www.prensalibre.com/deportes/futbol-nacional/amarini-villatoro-desafia-al-equipo-mas-laureado-de-costa-rica-en-busca-de-una-corona-historica/",
+      "fecha": "Sat, 02 Jan 2027 17:27:33 +0000",
+      "categoria": "Fútbol Nacional",
+      "resumen": "Amarini Villatoro afronta el desafío más importante de su etapa en Costa Rica, con el sueño de coronarse campeón ante Saprissa."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Liberación de tortugas marinas: cómo participar en la experiencia y apadrinar un nido de tortugas parlama",
+      "link": "https://www.prensalibre.com/vida/escenario/liberacion-de-tortugas-marinas-como-participar-en-la-experiencia-y-apadrinar-un-nido-de-tortugas-parlama/",
+      "fecha": "Sat, 02 Jan 2027 17:14:49 +0000",
+      "categoria": "Escenario",
+      "resumen": "Inicie el año con una actividad que contribuye a la conservación de las tortugas marinas. El Centro de Conservación Marina brinda la oportunidad de participar en su liberación."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Saprissa vs. Cartaginés: día, horario y dónde ver la final en la que Amarini Villatoro busca el título",
+      "link": "https://www.prensalibre.com/deportes/futbol-nacional/saprissa-vs-cartagines-dia-horario-y-donde-ver-la-final-en-la-que-amarini-villatoro-busca-el-titulo/",
+      "fecha": "Sat, 02 Jan 2027 17:02:32 +0000",
+      "categoria": "Fútbol Nacional",
+      "resumen": "Tras el empate 1-1 en la ida, Amarini Villatoro buscará llevar al Cartaginés a la conquista de su quinto título de Liga frente al Saprissa. Día, hora y dónde ver el partido, aquí."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "La Casa Blanca afirma que los drones que tiene Cuba son &#8220;baratos, accesibles y mortíferos&#8221;",
+      "link": "https://www.prensalibre.com/internacional/la-casa-blanca-afirma-que-los-drones-que-tiene-cuba-son-baratos-accesibles-y-mortiferos/",
+      "fecha": "Sat, 02 Jan 2027 16:55:18 +0000",
+      "categoria": "Internacional",
+      "resumen": "El portavoz de la Casa Blanca, Mike Waltz, subrayó que los drones con los que se ha hecho el Ejército cubano son \"baratos, accesibles y mortíferos\" y que Donald Trump, actuó de manera \"responsable\" al ordenar atacar cuatro almacenes en La Habana que contenían este tipo de aeronaves."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Clausura 2027: Guastatoya apuesta por un viejo conocido de la Liga Nacional para fortalecer su ataque",
+      "link": "https://www.prensalibre.com/deportes/futbol-nacional/clausura-2027-guastatoya-apuesta-por-un-viejo-conocido-de-la-liga-nacional-para-fortalecer-su-ataque/",
+      "fecha": "Sat, 02 Jan 2027 16:47:23 +0000",
+      "categoria": "Fútbol Nacional",
+      "resumen": "El atacante sudamericano, de 29 años, regresa a la Liga Nacional tras su paso por el Rubio Ñu de Paraguay y buscará aportar experiencia y goles al conjunto pecho amarillo."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Trump acusa a Irán de mentir y de seguir desarrollando armas nucleares",
+      "link": "https://www.prensalibre.com/internacional/trump-acusa-a-iran-de-mentir-y-de-seguir-desarrollando-armas-nucleares-breaking/",
+      "fecha": "Sat, 02 Jan 2027 15:02:08 +0000",
+      "categoria": "Internacional",
+      "resumen": "En conferencia de prensa, el mandatario de EE. UU. justificó los ataques a Irán y dijo que el país persa ha intentado matar a miembros de su gabinete."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "En directo: Oriente Medio afronta nueva escalada por ataques de EE. UU. e Israel contra Irán",
+      "link": "https://www.prensalibre.com/internacional/en-directo-oriente-medio-afronta-nueva-escalada-por-ataques-de-ee-uu-e-israel-contra-iran-breaking/",
+      "fecha": "Sat, 02 Jan 2027 13:44:18 +0000",
+      "categoria": "Internacional",
+      "resumen": "Se multiplican las condenas y los llamamientos internacionales a frenar la escalada, que ya deja decenas de muertos y heridos."
+    },
+    {
+      "fuente": "Prensa Libre",
+      "titulo": "Cinco bebés nacidos en las primeras horas del 2027 reciben obsequios de la Maratón de la Cigüeña de Prensa Libre",
+      "link": "https://www.prensalibre.com/guatemala/comunitario/cinco-bebes-nacidos-en-las-primeras-horas-del-2027-reciben-obsequios-de-la-maraton-de-la-ciguena-de-prensa-libre/",
+      "fecha": "Sat, 02 Jan 2027 12:00:00 +0000",
+      "categoria": "Comunitario",
+      "resumen": "En la edición 70 de la Maratón de la Cigüeña entregó obsequios a cinco madres que dieron a luz durante las primeras horas del 1 de enero del 2027 en el Hospital Roosevelt."
+    },
+    {
+      "fuente": "Prensa Libre",
       "titulo": "Espanyol vs. Barcelona: Día, hora y posibles alineaciones del derbi",
-      "link": "https://www.prensalibre.com/guatemala/espanyol-vs-barcelona-dia-hora-y-posibles-alineaciones-del-derbi/",
+      "link": "https://www.prensalibre.com/deportes/futbol-internacional/espanyol-vs-barcelona-dia-hora-y-posibles-alineaciones-del-derbi/",
       "fecha": "Sat, 02 Jan 2027 10:00:00 +0000",
-      "categoria": "Guatemala",
+      "categoria": "Fútbol Internacional",
       "resumen": "El Espanyol buscará aprovechar su buen momento y romper la racha de doce victorias consecutivas del Barcelona, que llega al derbi como líder de LaLiga y con Lamine Yamal de regreso."
     },
     {
@@ -713,86 +793,6 @@
       "fecha": "Thu, 31 Dec 2026 06:02:00 +0000",
       "categoria": "Columnas Diarias",
       "resumen": "El régimen cubano es un anacronismo desgastado, intolerante y represivo."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Con voz propia en Ginebra",
-      "link": "https://www.prensalibre.com/opinion/columnasdiarias/con-voz-propia-en-ginebra/",
-      "fecha": "Thu, 31 Dec 2026 06:01:00 +0000",
-      "categoria": "Columnas Diarias",
-      "resumen": "Una misión pequeña que aprendió a defender los intereses de Guatemala ante las grandes potencias."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Horóscopo de hoy jueves 31 de diciembre de 2026",
-      "link": "https://www.prensalibre.com/vida/horoscopo-de-hoy-jueves-31-de-diciembre-de-2026/",
-      "fecha": "Thu, 31 Dec 2026 06:01:00 +0000",
-      "categoria": "Vida",
-      "resumen": "Conozca su horóscopo del día según su signo zodiacal: Aries, Tauro, Géminis, Cáncer, Leo, Virgo, Libra, Escorpio, Sagitario, Capricornio, Acuario, Piscis."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Las otras elecciones que tendrán impacto en la justicia y en los derechos humanos en el 2027",
-      "link": "https://www.prensalibre.com/guatemala/politica/las-otras-elecciones-que-tendran-impacto-en-la-justicia-y-en-los-derechos-humanos-en-el-2027/",
-      "fecha": "Thu, 31 Dec 2026 06:01:00 +0000",
-      "categoria": "Guatemala",
-      "resumen": "Además de las elecciones para la renovación del presidente, diputados y alcaldes también se renueva la junta directiva del Cang, el Inacif y la PDH."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Por qué Corea del Sur pasó de ser un país &#8220;exportador de bebés&#8221; a cerrar el año sin autorizar ninguna adopción internacional",
-      "link": "https://www.prensalibre.com/internacional/bbc-news-mundo-internacional/por-que-corea-del-sur-paso-de-ser-un-pais-exportador-de-bebes-a-cerrar-el-ano-sin-autorizar-ninguna-adopcion-internacional/",
-      "fecha": "Thu, 31 Dec 2026 04:58:06 +0000",
-      "categoria": "BBC News Mundo",
-      "resumen": "La revelación de una serie de irregularidades ocurridas en los últimos años ha llevado a las autoridades del país asiático a cerrar las puertas a la adopción de niños por parte de familias extranjeras."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Cartaginés de Amarini Villatoro rescata un empate y definirá el título en casa de Saprissa",
-      "link": "https://www.prensalibre.com/deportes/futbol-nacional/cartagines-de-amarini-villatoro-rescata-un-empate-y-definira-el-titulo-en-casa-de-saprissa/",
-      "fecha": "Thu, 31 Dec 2026 04:29:46 +0000",
-      "categoria": "Fútbol Nacional",
-      "resumen": "Amarini Villatoro mantiene vivo el sueño de conquistar su primer título en Costa Rica, tras el empate 1-1 de Cartaginés ante Saprissa."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "¿Trump evalúa nuevos ataques contra Irán? qué detalles revelan medios de EE. UU.",
-      "link": "https://www.prensalibre.com/internacional/trump-evalua-nuevos-ataques-contra-iran-que-detalles-revelan-medios-de-ee-uu/",
-      "fecha": "Thu, 31 Dec 2026 01:00:01 +0000",
-      "categoria": "Internacional",
-      "resumen": "Medios de EE. UU. informaron que Trump sopesa la posibilidad de reanudar operaciones militares de gran escala contra Irán."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Por qué Trump declaró la Ruta 66 como sendero histórico de EE. UU.",
-      "link": "https://www.prensalibre.com/internacional/por-que-trump-declaro-la-ruta-66-como-sendero-historico-de-ee-uu/",
-      "fecha": "Thu, 31 Dec 2026 00:08:09 +0000",
-      "categoria": "Internacional",
-      "resumen": "El presidente de Estados Unidos, Donald Trump, firmó este miércoles un proyecto de ley para designar la legendaria Ruta 66 como sendero histórico de EE.UU."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "Deportaciones desde EE. UU. y México al país crecieron 32%, detalla Migración",
-      "link": "https://www.prensalibre.com/guatemala/migrantes/deportaciones-desde-ee-uu-y-mexico-al-pais-crecieron-32-detalla-migracion/",
-      "fecha": "Wed, 30 Dec 2026 23:27:13 +0000",
-      "categoria": "Migrantes",
-      "resumen": "Repunte responde a las medidas migratorias adoptadas en Estados Unidos y México, así como a las llamadas autodeportaciones."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "¿Qué récord histórico consiguió Luis Enrique en el futbol francés durante el 2026?",
-      "link": "https://www.prensalibre.com/deportes/futbol-internacional/que-record-historico-consiguio-luis-enrique-en-el-futbol-frances-durante-el-2026/",
-      "fecha": "Wed, 30 Dec 2026 23:22:54 +0000",
-      "categoria": "Fútbol Internacional",
-      "resumen": "El París Saint-Germain cierra un 2026 histórico, con cinco títulos conquistados y nuevos récords bajo la dirección de Luis Enrique."
-    },
-    {
-      "fuente": "Prensa Libre",
-      "titulo": "¿Qué se sabe de Joviel Acevedo tras el allanamiento en la Casa del Maestro y la orden de captura?",
-      "link": "https://www.prensalibre.com/guatemala/justicia/joviel-acevedo-orden-captura-steg-lavado-dinero-breaking/",
-      "fecha": "Wed, 30 Dec 2026 23:21:23 +0000",
-      "categoria": "Justicia",
-      "resumen": "La orden de captura contra Joviel Acevedo, confirmada por fuentes judiciales, se dictó en un expediente por lavado de dinero que permanece bajo reserva judicial."
     }
   ]
 }
